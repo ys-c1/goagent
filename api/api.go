@@ -5,6 +5,7 @@ import (
 	"fmt"
 
 	"goagent/internal/chunk"
+	"goagent/internal/jsonout"
 	"goagent/internal/model"
 	"goagent/internal/prompt"
 	"goagent/internal/retrieve"
@@ -14,14 +15,14 @@ import (
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
+	Doc      = model.Doc
+	Chunk    = model.Chunk
+	Hit      = model.Hit
+	Call     = model.Call
+	Result   = model.Result
+	Index    = retrieve.Index
 	Registry = tools.Registry
-	Context = prompt.Context
+	Context  = prompt.Context
 )
 
 // Options 是所有可调参数的唯一入口。
@@ -94,8 +95,20 @@ func Ask(d Doc, question string, tmpl string, opt Options) (string, []Hit, int, 
 // ParseStream 解析 SSE 行。
 func ParseStream(lines []string) string { return stream.Join(stream.ParseSSE(lines)) }
 
-// ParseJSON 取结构化输出。
+// ParseJSON 取结构化输出（宽松：兼容原 ExtractJSON 行为）。
 func ParseJSON(s string) (map[string]any, error) { return stream.ExtractJSON(s) }
+
+// ParseJSONStrict 要求整段文本就是 JSON，任何前后缀都会失败。
+func ParseJSONStrict(s string) (map[string]any, error) { return jsonout.Strict(s) }
+
+// ParseJSONTolerant 按“格式 × 围栏”十条容错规则解析，返回命中的规则 ID。
+func ParseJSONTolerant(s string) (map[string]any, string, error) {
+	obj, rule, err := jsonout.TolerantWithRule(s)
+	if err != nil {
+		return nil, "", err
+	}
+	return obj, rule.ID, nil
+}
 
 // CountTokens 估 token。
 func CountTokens(s string) int { return chunk.EstimateTokens(s) }
