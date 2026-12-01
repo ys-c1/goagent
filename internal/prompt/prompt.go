@@ -10,9 +10,12 @@ import (
 )
 
 // Context 是一段可裁剪的上下文，Priority 越大越先保留。
+// Key 是调用方自带的关联键（如命中切片下标），Trim 按值复制时原样带回，
+// 便于预算裁剪后把保留的上下文映射回原始命中（重复文本也不会串号）。
 type Context struct {
 	Text     string
 	Priority int
+	Key      int
 }
 
 // Fill 把 {{key}} 槽位替换成值，未提供的槽位原样保留。
