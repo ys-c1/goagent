@@ -57,13 +57,18 @@ func terms(s string) []string {
 	return out
 }
 
-// NewIndex 建索引。
+// NewIndex 建索引，切词用 terms（按语言分流：CJK 二元组 + 拉丁词）。
 func NewIndex(chunks []model.Chunk) *Index {
+	return newIndex(chunks, terms)
+}
+
+// newIndex 用指定切词函数建索引，供粒度对比实验复用。
+func newIndex(chunks []model.Chunk, tok func(string) []string) *Index {
 	ix := &Index{chunks: chunks, df: map[string]int{}}
 	total := 0
 	for _, c := range chunks {
 		tf := map[string]int{}
-		for _, t := range terms(c.Text) {
+		for _, t := range tok(c.Text) {
 			tf[t]++
 		}
 		ix.tf = append(ix.tf, tf)
@@ -95,8 +100,13 @@ func (ix *Index) idf(t string) float64 {
 
 // Search 返回前 k 条，按 BM25 排序。
 func (ix *Index) Search(query string, k int) []model.Hit {
+	return ix.search(query, k, terms)
+}
+
+// search 用指定切词函数检索，供粒度对比实验复用。
+func (ix *Index) search(query string, k int, tok func(string) []string) []model.Hit {
 	const k1, b = 1.2, 0.75
-	q := terms(query)
+	q := tok(query)
 	scores := make([]float64, len(ix.chunks))
 	for i, c := range ix.chunks {
 		var s float64

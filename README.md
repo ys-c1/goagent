@@ -9,6 +9,7 @@ RAG 知识增强骨架：切分、召回、重排、提示词预算、流式解�
 - `internal/stream/` SSE 增量解析、结构化输出抽取
 - `internal/tools/` 工具注册与多步编排（含人工确认）
 - `cmd/goagent/` 命令行演示
+- `docs/granularity-analysis.md` 中英混写切词粒度分析（空召/规模二维约束与可行域，实验在 `internal/retrieve/granularity_test.go`）
 
 ```
 make test
