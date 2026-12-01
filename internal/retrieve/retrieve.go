@@ -93,24 +93,28 @@ func (ix *Index) idf(t string) float64 {
 	return math.Log(1 + (n-df+0.5)/(df+0.5))
 }
 
+// bm25Score 计算块 i 对查询词项 q 的 BM25-lite 分数（k1=1.2, b=0.75）。
+func (ix *Index) bm25Score(i int, q []string) float64 {
+	const k1, b = 1.2, 0.75
+	var s float64
+	dl := float64(ix.length[i])
+	for _, t := range q {
+		f := float64(ix.tf[i][t])
+		if f == 0 {
+			continue
+		}
+		den := f + k1*(1-b+b*dl/max(ix.avgLen, 1))
+		s += ix.idf(t) * f * (k1 + 1) / den
+	}
+	return s
+}
+
 // Search 返回前 k 条，按 BM25 排序。
 func (ix *Index) Search(query string, k int) []model.Hit {
-	const k1, b = 1.2, 0.75
 	q := terms(query)
 	scores := make([]float64, len(ix.chunks))
-	for i, c := range ix.chunks {
-		var s float64
-		dl := float64(ix.length[i])
-		for _, t := range q {
-			f := float64(ix.tf[i][t])
-			if f == 0 {
-				continue
-			}
-			den := f + k1*(1-b+b*dl/max(ix.avgLen, 1))
-			s += ix.idf(t) * f * (k1 + 1) / den
-		}
-		_ = c
-		scores[i] = s
+	for i := range ix.chunks {
+		scores[i] = ix.bm25Score(i, q)
 	}
 	idx := make([]int, len(scores))
 	for i := range idx {
