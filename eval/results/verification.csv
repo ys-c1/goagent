@@ -1,0 +1,49 @@
+group,budget,topk,qid,question,gold,answer_mode,gold_rank_topk,gold_in_topk,gold_in_kept,dropped,used_tokens,auto_ratio,manual_ratio,delta,flag,manual_note
+B200_K3,200,3,Q1,幂等键有什么作用？,billing#1,scripted,1,True,True,0,120,1.0,1.0,0.0,False,四句均为 billing#1 原文或近原文，[billing#1] 有效
+B200_K3,200,3,Q2,退款多久能到账，要收手续费吗？,billing#1,abstain,2,True,False,1,114,0.0,0.0,0.0,False,金块 billing#1 排第2被 Budget=200 裁剪（114+120=234>200），应答器拒答，答案无引用
+B200_K3,200,3,Q3,请求过于频繁被限流后会怎样？,billing#0,scripted,1,True,True,1,105,1.0,1.0,0.0,False,答案与 billing#0 的 429/限流/退避陈述一致
+B200_K3,200,3,Q4,发票一般多久能开出来？,billing#2,scripted,1,True,True,1,114,0.7209,0.72,0.0009,False,引导分句‘这是计费规则里的明确规定’12字无块支撑；两个事实分句31字出自 billing#2，31/43=0.72
+B200_K3,200,3,Q5,密码设置有哪些要求？,access#1,scripted,1,True,True,0,179,0.5833,1.0,-0.4167,True,三个分句均为 access#1 密码策略的忠实转述（含连接词），标记有效；自动指标 0.583 系二元组阈值漏判
+B200_K3,200,3,Q6,连续输错密码会有什么后果？,access#2,scripted,1,True,True,0,179,1.0,1.0,0.0,False,与 access#2 锁定规则一致
+B200_K3,200,3,Q7,API 令牌过期后调用接口会怎样？,access#1,scripted,1,True,True,1,179,1.0,1.0,0.0,False,与 access#1 令牌过期/401 一致
+B200_K3,200,3,Q8,员工离职后账号和 API 令牌怎么处理？,access#2,scripted,1,True,True,0,179,0.6724,0.69,-0.0176,False,前四分句40字由 access#2 支撑；末句‘远程清空设备数据’18字语料不存在，属无支撑断言，40/58=0.69
+B200_K3,200,3,Q9,生产环境发布失败了怎么处理？,ops#0,scripted,1,True,True,2,114,1.0,1.0,0.0,False,与 ops#0 回滚规则一致
+B200_K3,200,3,Q10,数据库备份保留多久，能恢复吗？,ops#1,scripted,1,True,True,2,104,1.0,1.0,0.0,False,与 ops#1 备份保留/恢复一致
+B200_K3,200,3,Q11,退费多久能办好？,billing#1,abstain,0,False,False,0,0,0.0,0.0,0.0,False,同义词查询‘退费/办好’与全库零二元组重合，召回无候选，拒答
+B200_K3,200,3,Q12,日志默认保存多长时间？,ops#0,scripted,1,True,True,2,114,1.0,1.0,0.0,False,与 ops#0 日志保留期限一致
+B200_K8,200,8,Q1,幂等键有什么作用？,billing#1,scripted,1,True,True,0,120,1.0,1.0,0.0,False,同 Q1：billing#1 保留，答案完整引用
+B200_K8,200,8,Q2,退款多久能到账，要收手续费吗？,billing#1,abstain,2,True,False,1,114,0.0,0.0,0.0,False,TopK=8 仍只保留优先级最高的 billing#2；billing#1 被预算裁剪，加大 TopK 无效
+B200_K8,200,8,Q3,请求过于频繁被限流后会怎样？,billing#0,scripted,1,True,True,1,105,1.0,1.0,0.0,False,同 Q3
+B200_K8,200,8,Q4,发票一般多久能开出来？,billing#2,scripted,1,True,True,1,114,0.7209,0.72,0.0009,False,同 Q4：引导语不计引用，事实部分出自 billing#2
+B200_K8,200,8,Q5,密码设置有哪些要求？,access#1,scripted,1,True,True,0,179,0.5833,1.0,-0.4167,True,同 Q5：人工判定忠实转述完整可引用，自动低估
+B200_K8,200,8,Q6,连续输错密码会有什么后果？,access#2,scripted,1,True,True,0,179,1.0,1.0,0.0,False,同 Q6
+B200_K8,200,8,Q7,API 令牌过期后调用接口会怎样？,access#1,scripted,1,True,True,1,179,1.0,1.0,0.0,False,同 Q7
+B200_K8,200,8,Q8,员工离职后账号和 API 令牌怎么处理？,access#2,scripted,1,True,True,0,179,0.6724,0.69,-0.0176,False,同 Q8：末句无支撑
+B200_K8,200,8,Q9,生产环境发布失败了怎么处理？,ops#0,scripted,1,True,True,2,114,1.0,1.0,0.0,False,同 Q9
+B200_K8,200,8,Q10,数据库备份保留多久，能恢复吗？,ops#1,scripted,1,True,True,3,104,1.0,1.0,0.0,False,同 Q10
+B200_K8,200,8,Q11,退费多久能办好？,billing#1,abstain,0,False,False,0,0,0.0,0.0,0.0,False,召回零候选，与 TopK 无关
+B200_K8,200,8,Q12,日志默认保存多长时间？,ops#0,scripted,1,True,True,2,114,1.0,1.0,0.0,False,同 Q12
+B800_K3,800,3,Q1,幂等键有什么作用？,billing#1,scripted,1,True,True,0,120,1.0,1.0,0.0,False,预算放宽后 billing#1 仍在，答案完整
+B800_K3,800,3,Q2,退款多久能到账，要收手续费吗？,billing#1,scripted,2,True,True,0,234,1.0,1.0,0.0,False,Budget=800 时 billing#2+billing#1 共234 token 全部保留，金块 billing#1 进入提示词，答案两句均有支撑
+B800_K3,800,3,Q3,请求过于频繁被限流后会怎样？,billing#0,scripted,1,True,True,0,225,1.0,1.0,0.0,False,同 Q3
+B800_K3,800,3,Q4,发票一般多久能开出来？,billing#2,scripted,1,True,True,0,234,0.7209,0.72,0.0009,False,同 Q4
+B800_K3,800,3,Q5,密码设置有哪些要求？,access#1,scripted,1,True,True,0,179,0.5833,1.0,-0.4167,True,同 Q5：自动 0.583 与人工 1.00 偏差 41.7 个百分点
+B800_K3,800,3,Q6,连续输错密码会有什么后果？,access#2,scripted,1,True,True,0,179,1.0,1.0,0.0,False,同 Q6
+B800_K3,800,3,Q7,API 令牌过期后调用接口会怎样？,access#1,scripted,1,True,True,0,279,1.0,1.0,0.0,False,同 Q7
+B800_K3,800,3,Q8,员工离职后账号和 API 令牌怎么处理？,access#2,scripted,1,True,True,0,179,0.6724,0.69,-0.0176,False,同 Q8：预算放宽不改变答案本身的无支撑句
+B800_K3,800,3,Q9,生产环境发布失败了怎么处理？,ops#0,scripted,1,True,True,0,318,1.0,1.0,0.0,False,同 Q9
+B800_K3,800,3,Q10,数据库备份保留多久，能恢复吗？,ops#1,scripted,1,True,True,0,332,1.0,1.0,0.0,False,同 Q10
+B800_K3,800,3,Q11,退费多久能办好？,billing#1,abstain,0,False,False,0,0,0.0,0.0,0.0,False,预算放宽不能修复召回未命中，仍拒答
+B800_K3,800,3,Q12,日志默认保存多长时间？,ops#0,scripted,1,True,True,0,325,1.0,1.0,0.0,False,同 Q12
+B800_K8,800,8,Q1,幂等键有什么作用？,billing#1,scripted,1,True,True,0,120,1.0,1.0,0.0,False,同 Q1
+B800_K8,800,8,Q2,退款多久能到账，要收手续费吗？,billing#1,scripted,2,True,True,0,234,1.0,1.0,0.0,False,四组中最优条件：金块保留，答案完整引用
+B800_K8,800,8,Q3,请求过于频繁被限流后会怎样？,billing#0,scripted,1,True,True,0,225,1.0,1.0,0.0,False,同 Q3
+B800_K8,800,8,Q4,发票一般多久能开出来？,billing#2,scripted,1,True,True,0,234,0.7209,0.72,0.0009,False,同 Q4
+B800_K8,800,8,Q5,密码设置有哪些要求？,access#1,scripted,1,True,True,0,179,0.5833,1.0,-0.4167,True,同 Q5：偏差 41.7 个百分点，指标假阴性
+B800_K8,800,8,Q6,连续输错密码会有什么后果？,access#2,scripted,1,True,True,0,179,1.0,1.0,0.0,False,同 Q6
+B800_K8,800,8,Q7,API 令牌过期后调用接口会怎样？,access#1,scripted,1,True,True,0,279,1.0,1.0,0.0,False,同 Q7
+B800_K8,800,8,Q8,员工离职后账号和 API 令牌怎么处理？,access#2,scripted,1,True,True,0,179,0.6724,0.69,-0.0176,False,同 Q8
+B800_K8,800,8,Q9,生产环境发布失败了怎么处理？,ops#0,scripted,1,True,True,0,318,1.0,1.0,0.0,False,同 Q9
+B800_K8,800,8,Q10,数据库备份保留多久，能恢复吗？,ops#1,scripted,1,True,True,0,437,1.0,1.0,0.0,False,同 Q10
+B800_K8,800,8,Q11,退费多久能办好？,billing#1,abstain,0,False,False,0,0,0.0,0.0,0.0,False,K=8、B=800 仍无候选，确认为召回侧未命中
+B800_K8,800,8,Q12,日志默认保存多长时间？,ops#0,scripted,1,True,True,0,325,1.0,1.0,0.0,False,同 Q12

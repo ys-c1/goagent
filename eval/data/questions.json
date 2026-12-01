@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Q1",
+    "text": "幂等键有什么作用？",
+    "gold_chunk_ids": ["billing#1"],
+    "answer_template": "幂等键由客户端生成，有效期二十四小时；所有重试请求都必须携带它，缺少幂等键的重试可能导致重复扣费。[{cite}]",
+    "expect": "easy-strong-match"
+  },
+  {
+    "id": "Q2",
+    "text": "退款多久能到账，要收手续费吗？",
+    "gold_chunk_ids": ["billing#1"],
+    "answer_template": "退款会在审核通过后的三个工作日内原路退回，退款不收取任何手续费。[{cite}]",
+    "expect": "weak-time-vocab-match"
+  },
+  {
+    "id": "Q3",
+    "text": "请求过于频繁被限流后会怎样？",
+    "gold_chunk_ids": ["billing#0"],
+    "answer_template": "请求超限后网关返回 429 状态码，触发限流时客户端应退避后重试。[{cite}]",
+    "expect": "partial-vocab-match"
+  },
+  {
+    "id": "Q4",
+    "text": "发票一般多久能开出来？",
+    "gold_chunk_ids": ["billing#2"],
+    "answer_template": "这是计费规则里的明确规定：发票在账单确认后十个工作日内开具，电子发票会发送到账户绑定的邮箱。[{cite}]",
+    "expect": "lead-in-metric-gap"
+  },
+  {
+    "id": "Q5",
+    "text": "密码设置有哪些要求？",
+    "gold_chunk_ids": ["access#1"],
+    "answer_template": "密码长度至少十二位，并且必须同时包含字母、数字和符号。[{cite}]",
+    "expect": "easy-strong-match"
+  },
+  {
+    "id": "Q6",
+    "text": "连续输错密码会有什么后果？",
+    "gold_chunk_ids": ["access#2"],
+    "answer_template": "连续五次密码错误会锁定账号，锁定时长三十分钟；锁定期间即使密码正确也无法登录。[{cite}]",
+    "expect": "easy-strong-match"
+  },
+  {
+    "id": "Q7",
+    "text": "API 令牌过期后调用接口会怎样？",
+    "gold_chunk_ids": ["access#1"],
+    "answer_template": "令牌可以设置过期时间，令牌过期后调用接口会返回 401。[{cite}]",
+    "expect": "easy-strong-match"
+  },
+  {
+    "id": "Q8",
+    "text": "员工离职后账号和 API 令牌怎么处理？",
+    "gold_chunk_ids": ["access#2"],
+    "answer_template": "员工离职后，管理员应立即停用其账号；账号停用后，该账号下的全部 API 令牌会同时失效。管理员还可以远程清空该员工的设备数据。[{cite}]",
+    "expect": "unsupported-clause-metric-blindspot"
+  },
+  {
+    "id": "Q9",
+    "text": "生产环境发布失败了怎么处理？",
+    "gold_chunk_ids": ["ops#0"],
+    "answer_template": "发布失败时流水线会自动回滚到上一个健康版本，回滚通常在两分钟内完成。[{cite}]",
+    "expect": "easy-strong-match"
+  },
+  {
+    "id": "Q10",
+    "text": "数据库备份保留多久，能恢复吗？",
+    "gold_chunk_ids": ["ops#1"],
+    "answer_template": "备份保留三十天，并支持按时间点恢复数据。[{cite}]",
+    "expect": "easy-strong-match"
+  },
+  {
+    "id": "Q11",
+    "text": "退费多久能办好？",
+    "gold_chunk_ids": ["billing#1"],
+    "answer_template": "退费一般在审核通过后三个工作日内原路退回，不收取手续费。[{cite}]",
+    "expect": "synonym-retrieval-miss"
+  },
+  {
+    "id": "Q12",
+    "text": "日志默认保存多长时间？",
+    "gold_chunk_ids": ["ops#0"],
+    "answer_template": "应用日志默认保留七天，归档日志保留九十天。[{cite}]",
+    "expect": "easy-strong-match"
+  }
+]

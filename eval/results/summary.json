@@ -1,0 +1,571 @@
+{
+  "n_questions": 12,
+  "n_chunks": 9,
+  "chunk_size": 120,
+  "overlap": 24,
+  "flag_threshold": 0.1,
+  "group_summary": [
+    {
+      "group": "B200_K3",
+      "budget": 200,
+      "topk": 3,
+      "auto_mean_cite_ratio": 0.748,
+      "scripted": 10,
+      "abstain": 2,
+      "gold_in_topk": 11,
+      "gold_in_kept": 10,
+      "dropped_total": 10,
+      "manual_mean": 0.7842,
+      "mae": 0.0363,
+      "flag_count": 1
+    },
+    {
+      "group": "B200_K8",
+      "budget": 200,
+      "topk": 8,
+      "auto_mean_cite_ratio": 0.748,
+      "scripted": 10,
+      "abstain": 2,
+      "gold_in_topk": 11,
+      "gold_in_kept": 10,
+      "dropped_total": 11,
+      "manual_mean": 0.7842,
+      "mae": 0.0363,
+      "flag_count": 1
+    },
+    {
+      "group": "B800_K3",
+      "budget": 800,
+      "topk": 3,
+      "auto_mean_cite_ratio": 0.8314,
+      "scripted": 11,
+      "abstain": 1,
+      "gold_in_topk": 11,
+      "gold_in_kept": 11,
+      "dropped_total": 0,
+      "manual_mean": 0.8675,
+      "mae": 0.0363,
+      "flag_count": 1
+    },
+    {
+      "group": "B800_K8",
+      "budget": 800,
+      "topk": 8,
+      "auto_mean_cite_ratio": 0.8314,
+      "scripted": 11,
+      "abstain": 1,
+      "gold_in_topk": 11,
+      "gold_in_kept": 11,
+      "dropped_total": 0,
+      "manual_mean": 0.8675,
+      "mae": 0.0363,
+      "flag_count": 1
+    }
+  ],
+  "config_summary": [
+    {
+      "config": "bm25",
+      "config_label": "纯 BM25 排序（WBM25=1.0）",
+      "group": "B200_K3",
+      "budget": 200,
+      "topk": 3,
+      "mean_cite_ratio": 0.748,
+      "zero_ratio_questions": 2,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.8333,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 10
+    },
+    {
+      "config": "bm25",
+      "config_label": "纯 BM25 排序（WBM25=1.0）",
+      "group": "B200_K8",
+      "budget": 200,
+      "topk": 8,
+      "mean_cite_ratio": 0.748,
+      "zero_ratio_questions": 2,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.8333,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 11
+    },
+    {
+      "config": "bm25",
+      "config_label": "纯 BM25 排序（WBM25=1.0）",
+      "group": "B800_K3",
+      "budget": 800,
+      "topk": 3,
+      "mean_cite_ratio": 0.8314,
+      "zero_ratio_questions": 1,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.9167,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 0
+    },
+    {
+      "config": "bm25",
+      "config_label": "纯 BM25 排序（WBM25=1.0）",
+      "group": "B800_K8",
+      "budget": 800,
+      "topk": 8,
+      "mean_cite_ratio": 0.8314,
+      "zero_ratio_questions": 1,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.9167,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 0
+    },
+    {
+      "config": "fusion",
+      "config_label": "BM25+长度惩罚融合（仓库默认 WBM25=0.7）",
+      "group": "B200_K3",
+      "budget": 200,
+      "topk": 3,
+      "mean_cite_ratio": 0.748,
+      "zero_ratio_questions": 2,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.8333,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 10
+    },
+    {
+      "config": "fusion",
+      "config_label": "BM25+长度惩罚融合（仓库默认 WBM25=0.7）",
+      "group": "B200_K8",
+      "budget": 200,
+      "topk": 8,
+      "mean_cite_ratio": 0.748,
+      "zero_ratio_questions": 2,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.8333,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 11
+    },
+    {
+      "config": "fusion",
+      "config_label": "BM25+长度惩罚融合（仓库默认 WBM25=0.7）",
+      "group": "B800_K3",
+      "budget": 800,
+      "topk": 3,
+      "mean_cite_ratio": 0.8314,
+      "zero_ratio_questions": 1,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.9167,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 0
+    },
+    {
+      "config": "fusion",
+      "config_label": "BM25+长度惩罚融合（仓库默认 WBM25=0.7）",
+      "group": "B800_K8",
+      "budget": 800,
+      "topk": 8,
+      "mean_cite_ratio": 0.8314,
+      "zero_ratio_questions": 1,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.9167,
+      "mrr_topk": 0.875,
+      "mean_gold_rank": 1.09,
+      "dropped_total": 0
+    },
+    {
+      "config": "length",
+      "config_label": "长度先验重排（WBM25=0.0，查询信号仅用于候选过滤）",
+      "group": "B200_K3",
+      "budget": 200,
+      "topk": 3,
+      "mean_cite_ratio": 0.4981,
+      "zero_ratio_questions": 5,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.5833,
+      "mrr_topk": 0.6667,
+      "mean_gold_rank": 1.73,
+      "dropped_total": 10
+    },
+    {
+      "config": "length",
+      "config_label": "长度先验重排（WBM25=0.0，查询信号仅用于候选过滤）",
+      "group": "B200_K8",
+      "budget": 200,
+      "topk": 8,
+      "mean_cite_ratio": 0.4981,
+      "zero_ratio_questions": 5,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.5833,
+      "mrr_topk": 0.6667,
+      "mean_gold_rank": 1.73,
+      "dropped_total": 11
+    },
+    {
+      "config": "length",
+      "config_label": "长度先验重排（WBM25=0.0，查询信号仅用于候选过滤）",
+      "group": "B800_K3",
+      "budget": 800,
+      "topk": 3,
+      "mean_cite_ratio": 0.8314,
+      "zero_ratio_questions": 1,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.9167,
+      "mrr_topk": 0.6667,
+      "mean_gold_rank": 1.73,
+      "dropped_total": 0
+    },
+    {
+      "config": "length",
+      "config_label": "长度先验重排（WBM25=0.0，查询信号仅用于候选过滤）",
+      "group": "B800_K8",
+      "budget": 800,
+      "topk": 8,
+      "mean_cite_ratio": 0.8314,
+      "zero_ratio_questions": 1,
+      "gold_recall_topk": 0.9167,
+      "gold_kept_rate": 0.9167,
+      "mrr_topk": 0.6667,
+      "mean_gold_rank": 1.73,
+      "dropped_total": 0
+    }
+  ],
+  "budget_sweep": [
+    {
+      "qid": "Q1",
+      "gold": "billing#1",
+      "rerank_order": [
+        "billing#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 120,
+      "kept_at_200": [
+        "billing#1"
+      ],
+      "used_at_200": 120,
+      "kept_at_800": [
+        "billing#1"
+      ],
+      "used_at_800": 120,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q2",
+      "gold": "billing#1",
+      "rerank_order": [
+        "billing#2",
+        "billing#1"
+      ],
+      "gold_rank": 2,
+      "min_budget_for_gold": 234,
+      "kept_at_200": [
+        "billing#2"
+      ],
+      "used_at_200": 114,
+      "kept_at_800": [
+        "billing#2",
+        "billing#1"
+      ],
+      "used_at_800": 234,
+      "gold_at_200": false,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q3",
+      "gold": "billing#0",
+      "rerank_order": [
+        "billing#0",
+        "billing#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 105,
+      "kept_at_200": [
+        "billing#0"
+      ],
+      "used_at_200": 105,
+      "kept_at_800": [
+        "billing#0",
+        "billing#1"
+      ],
+      "used_at_800": 225,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q4",
+      "gold": "billing#2",
+      "rerank_order": [
+        "billing#2",
+        "billing#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 114,
+      "kept_at_200": [
+        "billing#2"
+      ],
+      "used_at_200": 114,
+      "kept_at_800": [
+        "billing#2",
+        "billing#1"
+      ],
+      "used_at_800": 234,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q5",
+      "gold": "access#1",
+      "rerank_order": [
+        "access#1",
+        "access#2"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 107,
+      "kept_at_200": [
+        "access#1",
+        "access#2"
+      ],
+      "used_at_200": 179,
+      "kept_at_800": [
+        "access#1",
+        "access#2"
+      ],
+      "used_at_800": 179,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q6",
+      "gold": "access#2",
+      "rerank_order": [
+        "access#2",
+        "access#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 72,
+      "kept_at_200": [
+        "access#2",
+        "access#1"
+      ],
+      "used_at_200": 179,
+      "kept_at_800": [
+        "access#2",
+        "access#1"
+      ],
+      "used_at_800": 179,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q7",
+      "gold": "access#1",
+      "rerank_order": [
+        "access#1",
+        "access#2",
+        "ops#2"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 107,
+      "kept_at_200": [
+        "access#1",
+        "access#2"
+      ],
+      "used_at_200": 179,
+      "kept_at_800": [
+        "access#1",
+        "access#2",
+        "ops#2"
+      ],
+      "used_at_800": 279,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q8",
+      "gold": "access#2",
+      "rerank_order": [
+        "access#2",
+        "access#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 72,
+      "kept_at_200": [
+        "access#2",
+        "access#1"
+      ],
+      "used_at_200": 179,
+      "kept_at_800": [
+        "access#2",
+        "access#1"
+      ],
+      "used_at_800": 179,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q9",
+      "gold": "ops#0",
+      "rerank_order": [
+        "ops#0",
+        "ops#2",
+        "ops#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 114,
+      "kept_at_200": [
+        "ops#0"
+      ],
+      "used_at_200": 114,
+      "kept_at_800": [
+        "ops#0",
+        "ops#2",
+        "ops#1"
+      ],
+      "used_at_800": 318,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q10",
+      "gold": "ops#1",
+      "rerank_order": [
+        "ops#1",
+        "ops#0",
+        "billing#2",
+        "billing#0"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 104,
+      "kept_at_200": [
+        "ops#1"
+      ],
+      "used_at_200": 104,
+      "kept_at_800": [
+        "ops#1",
+        "ops#0",
+        "billing#2",
+        "billing#0"
+      ],
+      "used_at_800": 437,
+      "gold_at_200": true,
+      "gold_at_800": true
+    },
+    {
+      "qid": "Q11",
+      "gold": "billing#1",
+      "rerank_order": [],
+      "gold_rank": 0,
+      "min_budget_for_gold": null,
+      "kept_at_200": [],
+      "used_at_200": 0,
+      "kept_at_800": [],
+      "used_at_800": 0,
+      "gold_at_200": false,
+      "gold_at_800": false
+    },
+    {
+      "qid": "Q12",
+      "gold": "ops#0",
+      "rerank_order": [
+        "ops#0",
+        "ops#1",
+        "access#1"
+      ],
+      "gold_rank": 1,
+      "min_budget_for_gold": 114,
+      "kept_at_200": [
+        "ops#0"
+      ],
+      "used_at_200": 114,
+      "kept_at_800": [
+        "ops#0",
+        "ops#1",
+        "access#1"
+      ],
+      "used_at_800": 325,
+      "gold_at_200": true,
+      "gold_at_800": true
+    }
+  ],
+  "flags": [
+    {
+      "group": "B200_K3",
+      "budget": 200,
+      "topk": 3,
+      "qid": "Q5",
+      "question": "密码设置有哪些要求？",
+      "gold": "access#1",
+      "answer_mode": "scripted",
+      "gold_rank_topk": 1,
+      "gold_in_topk": true,
+      "gold_in_kept": true,
+      "dropped": 0,
+      "used_tokens": 179,
+      "auto_ratio": 0.5833,
+      "manual_ratio": 1.0,
+      "delta": -0.4167,
+      "flag": true,
+      "manual_note": "三个分句均为 access#1 密码策略的忠实转述（含连接词），标记有效；自动指标 0.583 系二元组阈值漏判"
+    },
+    {
+      "group": "B200_K8",
+      "budget": 200,
+      "topk": 8,
+      "qid": "Q5",
+      "question": "密码设置有哪些要求？",
+      "gold": "access#1",
+      "answer_mode": "scripted",
+      "gold_rank_topk": 1,
+      "gold_in_topk": true,
+      "gold_in_kept": true,
+      "dropped": 0,
+      "used_tokens": 179,
+      "auto_ratio": 0.5833,
+      "manual_ratio": 1.0,
+      "delta": -0.4167,
+      "flag": true,
+      "manual_note": "同 Q5：人工判定忠实转述完整可引用，自动低估"
+    },
+    {
+      "group": "B800_K3",
+      "budget": 800,
+      "topk": 3,
+      "qid": "Q5",
+      "question": "密码设置有哪些要求？",
+      "gold": "access#1",
+      "answer_mode": "scripted",
+      "gold_rank_topk": 1,
+      "gold_in_topk": true,
+      "gold_in_kept": true,
+      "dropped": 0,
+      "used_tokens": 179,
+      "auto_ratio": 0.5833,
+      "manual_ratio": 1.0,
+      "delta": -0.4167,
+      "flag": true,
+      "manual_note": "同 Q5：自动 0.583 与人工 1.00 偏差 41.7 个百分点"
+    },
+    {
+      "group": "B800_K8",
+      "budget": 800,
+      "topk": 8,
+      "qid": "Q5",
+      "question": "密码设置有哪些要求？",
+      "gold": "access#1",
+      "answer_mode": "scripted",
+      "gold_rank_topk": 1,
+      "gold_in_topk": true,
+      "gold_in_kept": true,
+      "dropped": 0,
+      "used_tokens": 179,
+      "auto_ratio": 0.5833,
+      "manual_ratio": 1.0,
+      "delta": -0.4167,
+      "flag": true,
+      "manual_note": "同 Q5：偏差 41.7 个百分点，指标假阴性"
+    }
+  ]
+}
