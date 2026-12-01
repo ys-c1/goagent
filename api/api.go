@@ -5,6 +5,7 @@ import (
 	"fmt"
 
 	"goagent/internal/chunk"
+	"goagent/internal/cite"
 	"goagent/internal/model"
 	"goagent/internal/prompt"
 	"goagent/internal/retrieve"
@@ -14,14 +15,14 @@ import (
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
+	Doc      = model.Doc
+	Chunk    = model.Chunk
+	Hit      = model.Hit
+	Call     = model.Call
+	Result   = model.Result
+	Index    = retrieve.Index
 	Registry = tools.Registry
-	Context = prompt.Context
+	Context  = prompt.Context
 )
 
 // Options 是所有可调参数的唯一入口。
@@ -76,19 +77,30 @@ func Ask(d Doc, question string, tmpl string, opt Options) (string, []Hit, int, 
 	}
 	ctxs := make([]Context, 0, len(hits))
 	for i, h := range hits {
-		ctxs = append(ctxs, Context{Text: h.Chunk.Text, Priority: len(hits) - i})
+		ctxs = append(ctxs, Context{No: h.Chunk.No, Text: h.Chunk.Text, Priority: len(hits) - i})
 	}
 	kept, dropped := prompt.Trim(ctxs, opt.Budget)
+	byNo := make(map[int]Hit, len(hits))
+	for _, h := range hits {
+		byNo[h.Chunk.No] = h
+	}
 	top := make([]Hit, 0, len(kept))
 	for _, k := range kept {
-		for _, h := range hits {
-			if h.Chunk.Text == k.Text {
-				top = append(top, h)
-				break
-			}
+		if h, ok := byNo[k.No]; ok {
+			top = append(top, h)
 		}
 	}
 	return prompt.Build(tmpl, top, question), top, dropped, nil
+}
+
+// CiteMap 在渲染前一次性建立块号→渲染位置映射。
+// 引用回查走 Map.Ref，不要拿块号直接当位置下标。
+func CiteMap(hits []Hit) *cite.Map {
+	refs := make([]cite.Ref, 0, len(hits))
+	for _, h := range hits {
+		refs = append(refs, cite.Ref{No: h.Chunk.No, Text: h.Chunk.Text})
+	}
+	return cite.Build(refs)
 }
 
 // ParseStream 解析 SSE 行。

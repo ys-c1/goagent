@@ -22,12 +22,13 @@ type Chunk struct {
 	Text  string
 	Start int // 字节偏移
 	End   int
+	No    int // 稳定块号（1-based），切分时分配；重排不改它
 }
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
+	Chunk  Chunk
+	BM25   float64
 	Rerank float64
 }
 

@@ -40,6 +40,7 @@ func Split(d model.Doc, size, overlap int) ([]model.Chunk, error) {
 			Text:  string(r[start:end]),
 			Start: start,
 			End:   end,
+			No:    len(out) + 1,
 		})
 		if end == len(r) {
 			break

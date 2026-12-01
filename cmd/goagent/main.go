@@ -5,12 +5,17 @@ import (
 	"os"
 
 	"goagent/api"
+	"goagent/internal/cite"
 )
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Fprintln(os.Stderr, "usage: goagent demo")
+		fmt.Fprintln(os.Stderr, "usage: goagent demo|cite")
 		os.Exit(2)
+	}
+	if os.Args[1] == "cite" {
+		fmt.Print(cite.Report())
+		return
 	}
 	doc := api.Doc{ID: "kb", Text: "计费规则按租户隔离。租户超限时返回 429。重试必须带幂等键，否则可能重复扣费。日志保留三十天。"}
 	tmpl := "参考资料：\n{{context}}\n问题：{{question}}\n请给出结论并标注引用。"

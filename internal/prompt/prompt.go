@@ -2,6 +2,7 @@
 package prompt
 
 import (
+	"fmt"
 	"sort"
 	"strings"
 
@@ -10,7 +11,9 @@ import (
 )
 
 // Context 是一段可裁剪的上下文，Priority 越大越先保留。
+// No 是块的稳定编号，裁剪与重排都不改它。
 type Context struct {
+	No       int
 	Text     string
 	Priority int
 }
@@ -25,6 +28,7 @@ func Fill(tmpl string, vars map[string]string) string {
 }
 
 // Trim 按优先级保留上下文，直到预算用尽；返回保留集与丢弃数。
+// 返回顺序保持优先级顺序，即最终渲染顺序。
 func Trim(ctxs []Context, budget int) ([]Context, int) {
 	cp := append([]Context(nil), ctxs...)
 	sort.SliceStable(cp, func(a, b int) bool { return cp[a].Priority > cp[b].Priority })
@@ -41,18 +45,20 @@ func Trim(ctxs []Context, budget int) ([]Context, int) {
 	return kept, len(cp) - len(kept)
 }
 
-// Build 组装最终提示词，引用块按给定顺序拼接并编号。
+// Build 组装最终提示词。引用固定写成块编号（Chunk.No），
+// hits 的切片顺序即可见重排顺序；重排只改顺序，不改编号。
 func Build(tmpl string, hits []model.Hit, question string) string {
 	var b strings.Builder
 	for i, h := range hits {
-		b.WriteString("[")
-		b.WriteString(strings.Repeat(" ", 0))
-		b.WriteString(strings.TrimSpace(h.Chunk.ID))
-		b.WriteString("] ")
-		b.WriteString(h.Chunk.Text)
+		no := h.Chunk.No
+		if no == 0 { // 未编号的块只可能来自手工构造，退回位置编号
+			no = i + 1
+		}
+		fmt.Fprintf(&b, "[%d] %s", no, h.Chunk.Text)
 		if i != len(hits)-1 {
 			b.WriteString("\n")
 		}
 	}
+	// 编号即块号，渲染顺序由调用方给定的 hits 顺序决定。
 	return Fill(tmpl, map[string]string{"context": b.String(), "question": question})
 }
