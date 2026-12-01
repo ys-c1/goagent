@@ -18,6 +18,9 @@ type Index struct {
 	avgLen float64
 }
 
+// Terms 暴露分词结果，供评测与调试复用，保证查询与索引口径一致。
+func Terms(s string) []string { return terms(s) }
+
 func terms(s string) []string {
 	s = strings.ToLower(s)
 	var out []string
@@ -94,14 +97,17 @@ func (ix *Index) idf(t string) float64 {
 }
 
 // Search 返回前 k 条，按 BM25 排序。
-func (ix *Index) Search(query string, k int) []model.Hit {
+func (ix *Index) Search(query string, k int) []model.Hit { return ix.ExpandedSearch(terms(query), k) }
+
+// ExpandedSearch 用给定的检索词直接算 BM25，不做分词。
+// 空词、无命中的词不计分；分数为 0 的块不进结果。
+func (ix *Index) ExpandedSearch(terms []string, k int) []model.Hit {
 	const k1, b = 1.2, 0.75
-	q := terms(query)
 	scores := make([]float64, len(ix.chunks))
 	for i, c := range ix.chunks {
 		var s float64
 		dl := float64(ix.length[i])
-		for _, t := range q {
+		for _, t := range terms {
 			f := float64(ix.tf[i][t])
 			if f == 0 {
 				continue
