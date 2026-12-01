@@ -1,0 +1,98 @@
+{
+  "n_samples": 2000,
+  "n_operating_points": 23,
+  "n_ties_removed": 1,
+  "n_pareto_front": 12,
+  "n_support_chain": 6,
+  "n_nonconvex_pareto": 6,
+  "n_inner": 11,
+  "dimensionality": [
+    {
+      "metric": "条件准确率 A",
+      "min": 0.619,
+      "max": 0.9090909090909092,
+      "range": 0.2900909090909092,
+      "mean": 0.7837845916760923,
+      "std": 0.09713412126313604,
+      "cv": 0.12392961318034917
+    },
+    {
+      "metric": "拒答率 R",
+      "min": 0.0,
+      "max": 0.99,
+      "range": 0.99,
+      "mean": 0.4761875,
+      "std": 0.35373156158737584,
+      "cv": 0.7428409220892523
+    }
+  ],
+  "corr_A_R": 0.962774185295249,
+  "scale_flip_changes": 2,
+  "breakpoints_analytic": [
+    0.337096675649892,
+    0.3535567517390668,
+    0.4595065085352311,
+    0.5536487771277349,
+    0.6083454576738995
+  ],
+  "breakpoints_monotone": true,
+  "breakpoints_empirical_match": true,
+  "saturation_w_below": 0.337096675649892,
+  "saturation_w_above": 0.6083454576738995,
+  "boot_front_size_min_max": [
+    10,
+    18
+  ],
+  "boot_chain_size_min_max": [
+    3,
+    10
+  ],
+  "weight_groups": [
+    {
+      "w_accuracy": 0.1,
+      "weight_label": "1:9",
+      "point_id": "A-t00",
+      "on_frontier": true,
+      "on_support_chain": true,
+      "identifiable_w_lower": 0.0,
+      "identifiable_w_upper": 0.337096675649892
+    },
+    {
+      "w_accuracy": 0.3,
+      "weight_label": "3:7",
+      "point_id": "A-t00",
+      "on_frontier": true,
+      "on_support_chain": true,
+      "identifiable_w_lower": 0.0,
+      "identifiable_w_upper": 0.337096675649892
+    },
+    {
+      "w_accuracy": 0.5,
+      "weight_label": "5:5",
+      "point_id": "A-t50",
+      "on_frontier": true,
+      "on_support_chain": true,
+      "identifiable_w_lower": 0.4595065085352311,
+      "identifiable_w_upper": 0.5536487771277349
+    },
+    {
+      "w_accuracy": 0.7,
+      "weight_label": "7:3",
+      "point_id": "A-t85",
+      "on_frontier": true,
+      "on_support_chain": true,
+      "identifiable_w_lower": 0.6083454576738995,
+      "identifiable_w_upper": 1.0
+    },
+    {
+      "w_accuracy": 0.9,
+      "weight_label": "9:1",
+      "point_id": "A-t85",
+      "on_frontier": true,
+      "on_support_chain": true,
+      "identifiable_w_lower": 0.6083454576738995,
+      "identifiable_w_upper": 1.0
+    }
+  ],
+  "control_inner_count": 3
+}

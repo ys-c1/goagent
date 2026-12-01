@@ -1,0 +1,5 @@
+w_accuracy,modal_point,modal_share,n_distinct_picks
+0.1,A-t00,1.0,1
+0.3,A-t00,0.98,5
+0.5,A-t50,0.638,3
+0.7,A-t85,0.434,9

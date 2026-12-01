@@ -1,0 +1,12 @@
+method,param,point_id,on_frontier,R_gap_pp,A_gap_pp,dominators
+raw_linear_A_minus_R,w=0.1,A-t00,True,0.0,0.0,
+raw_linear_A_minus_R,w=0.3,A-t00,True,0.0,0.0,
+raw_linear_A_minus_R,w=0.5,A-t00,True,0.0,0.0,
+raw_linear_A_minus_R,w=0.7,A-t40,True,0.0,0.0,
+raw_linear_A_minus_R,w=0.9,A-t85,True,0.0,0.0,
+wrong_sign_A_plus_R,w=0.3,A-t95,False,9.450000000000003,0.909090909090915,A-t85
+wrong_sign_A_plus_R,w=0.5,A-t95,False,9.450000000000003,0.909090909090915,A-t85
+wrong_sign_A_plus_R,w=0.7,A-t95,False,9.450000000000003,0.909090909090915,A-t85
+single_metric_max_C,-,A-t00,True,0.0,0.0,
+single_metric_min_R,-,A-t00,True,0.0,0.0,
+hard_R_cap_30pct_then_max_A,R<=0.30,A-t40,True,0.0,0.0,
