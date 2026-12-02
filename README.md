@@ -9,8 +9,10 @@ RAG 知识增强骨架：切分、召回、重排、提示词预算、流式解�
 - `internal/stream/` SSE 增量解析、结构化输出抽取
 - `internal/tools/` 工具注册与多步编排（含人工确认）
 - `cmd/goagent/` 命令行演示
+- `experiment/numeric/` 数值条件对照实验（文本匹配失效 vs 结构化过滤，见该目录 README）
 
 ```
 make test
 go run ./cmd/goagent demo
+go run ./experiment/numeric/cmd/exp artifacts/numeric
 ```

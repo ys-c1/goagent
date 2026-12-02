@@ -83,6 +83,9 @@ func NewIndex(chunks []model.Chunk) *Index {
 	return ix
 }
 
+// ChunkCount 返回索引中的块数，供实验侧无截断检索使用。
+func (ix *Index) ChunkCount() int { return len(ix.chunks) }
+
 // idf 用经典 BM25 形式，df 越大权重越低。
 func (ix *Index) idf(t string) float64 {
 	n := float64(len(ix.chunks))
