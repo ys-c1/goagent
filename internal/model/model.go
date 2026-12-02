@@ -26,8 +26,8 @@ type Chunk struct {
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
+	Chunk  Chunk
+	BM25   float64
 	Rerank float64
 }
 
@@ -55,4 +55,31 @@ type Delta struct {
 	Index int
 	Text  string
 	Final bool
+}
+
+// SegmentKind 是输入段的种类，共四种；截断优先级的集合大小与它相等。
+type SegmentKind int
+
+const (
+	SegSystem     SegmentKind = iota // 系统/角色设定
+	SegOutputFmt                     // 输出格式约束（硬约束）
+	SegBackground                    // 背景资料与检索块
+	SegQuestion                      // 用户问题
+	NumSegmentKinds
+)
+
+// String 返回中文名。
+func (k SegmentKind) String() string {
+	switch k {
+	case SegSystem:
+		return "system"
+	case SegOutputFmt:
+		return "output_format"
+	case SegBackground:
+		return "background"
+	case SegQuestion:
+		return "question"
+	default:
+		return "unknown"
+	}
 }

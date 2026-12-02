@@ -14,14 +14,24 @@ import (
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
+	Doc      = model.Doc
+	Chunk    = model.Chunk
+	Hit      = model.Hit
+	Call     = model.Call
+	Result   = model.Result
+	Index    = retrieve.Index
 	Registry = tools.Registry
-	Context = prompt.Context
+	Context  = prompt.Context
+	Segment  = prompt.Segment
+	SegKind  = model.SegmentKind
+)
+
+// 输入段种类。
+const (
+	SegSystem     = model.SegSystem
+	SegOutputFmt  = model.SegOutputFmt
+	SegBackground = model.SegBackground
+	SegQuestion   = model.SegQuestion
 )
 
 // Options 是所有可调参数的唯一入口。

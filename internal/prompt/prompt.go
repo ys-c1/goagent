@@ -1,4 +1,4 @@
-// Package prompt 管槽位替换与上下文预算裁剪。
+// Package prompt 管槽位替换、上下文预算裁剪。
 package prompt
 
 import (
