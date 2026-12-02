@@ -1,0 +1,258 @@
+{
+  "query": "这个功能怎么用啊",
+  "gold": [
+    "dash-board"
+  ],
+  "full_top10": [
+    {
+      "rank": 1,
+      "chunk_id": "faq-general#0",
+      "doc_id": "faq-general",
+      "title": "常见问题汇总",
+      "score": 17.766403260585346,
+      "qshare_narrow": 0,
+      "qshare_morph": 0.4875335445162967,
+      "relevant": false
+    },
+    {
+      "rank": 2,
+      "chunk_id": "security-audit#1",
+      "doc_id": "security-audit",
+      "title": "审计日志",
+      "score": 4.989916014207578,
+      "qshare_narrow": 0,
+      "qshare_morph": 0,
+      "relevant": false
+    },
+    {
+      "rank": 3,
+      "chunk_id": "mobile-app#0",
+      "doc_id": "mobile-app",
+      "title": "移动端 App",
+      "score": 3.480924116872063,
+      "qshare_narrow": 0,
+      "qshare_morph": 0.3566352348367922,
+      "relevant": false
+    },
+    {
+      "rank": 4,
+      "chunk_id": "faq-general#4",
+      "doc_id": "faq-general",
+      "title": "常见问题汇总",
+      "score": 2.5670248778948688,
+      "qshare_narrow": 0,
+      "qshare_morph": 0,
+      "relevant": false
+    },
+    {
+      "rank": 5,
+      "chunk_id": "dash-board#0",
+      "doc_id": "dash-board",
+      "title": "智能看板功能使用指南",
+      "score": 2.3096670809000712,
+      "qshare_narrow": 0,
+      "qshare_morph": 0,
+      "relevant": true
+    },
+    {
+      "rank": 6,
+      "chunk_id": "data-backup#1",
+      "doc_id": "data-backup",
+      "title": "数据备份与恢复",
+      "score": 2.1233956585445712,
+      "qshare_narrow": 0,
+      "qshare_morph": 0,
+      "relevant": false
+    },
+    {
+      "rank": 7,
+      "chunk_id": "dash-board#2",
+      "doc_id": "dash-board",
+      "title": "智能看板功能使用指南",
+      "score": 2.018733357322192,
+      "qshare_narrow": 0,
+      "qshare_morph": 0,
+      "relevant": true
+    },
+    {
+      "rank": 8,
+      "chunk_id": "notify-center#0",
+      "doc_id": "notify-center",
+      "title": "通知设置",
+      "score": 1.6297995048097618,
+      "qshare_narrow": 0,
+      "qshare_morph": 1,
+      "relevant": false
+    },
+    {
+      "rank": 9,
+      "chunk_id": "api-webhook#1",
+      "doc_id": "api-webhook",
+      "title": "Webhook 配置",
+      "score": 1.6105302361059826,
+      "qshare_narrow": 0,
+      "qshare_morph": 1,
+      "relevant": false
+    },
+    {
+      "rank": 10,
+      "chunk_id": "tool-search#1",
+      "doc_id": "tool-search",
+      "title": "全局搜索使用说明",
+      "score": 1.466083264358502,
+      "qshare_narrow": 0,
+      "qshare_morph": 1,
+      "relevant": false
+    }
+  ],
+  "qonly_top10": [
+    {
+      "chunk_id": "faq-general#0",
+      "doc_id": "faq-general",
+      "title": "常见问题汇总",
+      "score": 8.661717554939065
+    },
+    {
+      "chunk_id": "notify-center#0",
+      "doc_id": "notify-center",
+      "title": "通知设置",
+      "score": 1.6297995048097618
+    },
+    {
+      "chunk_id": "api-webhook#1",
+      "doc_id": "api-webhook",
+      "title": "Webhook 配置",
+      "score": 1.6105302361059826
+    },
+    {
+      "chunk_id": "tool-search#1",
+      "doc_id": "tool-search",
+      "title": "全局搜索使用说明",
+      "score": 1.466083264358502
+    },
+    {
+      "chunk_id": "mobile-app#0",
+      "doc_id": "mobile-app",
+      "title": "移动端 App",
+      "score": 1.2414201898697217
+    },
+    {
+      "chunk_id": "api-webhook#2",
+      "doc_id": "api-webhook",
+      "title": "Webhook 配置",
+      "score": 1.2339233557998306
+    },
+    {
+      "chunk_id": "api-key#0",
+      "doc_id": "api-key",
+      "title": "API 密钥管理",
+      "score": 1.2265165237396716
+    },
+    {
+      "chunk_id": "support-contact#0",
+      "doc_id": "support-contact",
+      "title": "联系客服与工单",
+      "score": 1.1838779664766188
+    },
+    {
+      "chunk_id": "bill-plan#0",
+      "doc_id": "bill-plan",
+      "title": "套餐与升级",
+      "score": 1.1703163605814686
+    },
+    {
+      "chunk_id": "data-export#2",
+      "doc_id": "data-export",
+      "title": "报表导出",
+      "score": 1.1703163605814686
+    }
+  ],
+  "contentonly_top10": [
+    {
+      "chunk_id": "faq-general#0",
+      "doc_id": "faq-general",
+      "title": "常见问题汇总",
+      "score": 9.104685705646283
+    },
+    {
+      "chunk_id": "security-audit#1",
+      "doc_id": "security-audit",
+      "title": "审计日志",
+      "score": 4.989916014207578
+    },
+    {
+      "chunk_id": "faq-general#4",
+      "doc_id": "faq-general",
+      "title": "常见问题汇总",
+      "score": 2.5670248778948688
+    },
+    {
+      "chunk_id": "dash-board#0",
+      "doc_id": "dash-board",
+      "title": "智能看板功能使用指南",
+      "score": 2.3096670809000712
+    },
+    {
+      "chunk_id": "mobile-app#0",
+      "doc_id": "mobile-app",
+      "title": "移动端 App",
+      "score": 2.239503927002341
+    },
+    {
+      "chunk_id": "data-backup#1",
+      "doc_id": "data-backup",
+      "title": "数据备份与恢复",
+      "score": 2.1233956585445712
+    },
+    {
+      "chunk_id": "dash-board#2",
+      "doc_id": "dash-board",
+      "title": "智能看板功能使用指南",
+      "score": 2.018733357322192
+    }
+  ],
+  "contributions": [
+    {
+      "term": "这个",
+      "tf": 1,
+      "idf": 3.7534179752515073,
+      "score": 3.7389197942312227,
+      "is_q_morph": false
+    },
+    {
+      "term": "能怎",
+      "tf": 1,
+      "idf": 3.7534179752515073,
+      "score": 3.7389197942312227,
+      "is_q_morph": true
+    },
+    {
+      "term": "么用",
+      "tf": 1,
+      "idf": 3.7534179752515073,
+      "score": 3.7389197942312227,
+      "is_q_morph": true
+    },
+    {
+      "term": "个功",
+      "tf": 1,
+      "idf": 3.242592351485517,
+      "score": 3.2300673166514526,
+      "is_q_morph": false
+    },
+    {
+      "term": "功能",
+      "tf": 1,
+      "idf": 2.1439800628174073,
+      "score": 2.1356985947636065,
+      "is_q_morph": false
+    },
+    {
+      "term": "怎么",
+      "tf": 1,
+      "idf": 1.1884686177899706,
+      "score": 1.1838779664766188,
+      "is_q_morph": true
+    }
+  ]
+}

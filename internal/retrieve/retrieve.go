@@ -9,6 +9,12 @@ import (
 	"goagent/internal/model"
 )
 
+// BM25 参数（与经典 BM25 一致）。
+const (
+	k1 = 1.2
+	b  = 0.75
+)
+
 // Index 是块级倒排索引。
 type Index struct {
 	chunks []model.Chunk
@@ -18,7 +24,9 @@ type Index struct {
 	avgLen float64
 }
 
-func terms(s string) []string {
+// Terms 是查询/文档共用的分词器：小写化后，
+// CJK 连续串按二元组切分（单字串保留单字），拉丁字母串按整词切分。
+func Terms(s string) []string {
 	s = strings.ToLower(s)
 	var out []string
 	var cjk []rune
@@ -63,7 +71,7 @@ func NewIndex(chunks []model.Chunk) *Index {
 	total := 0
 	for _, c := range chunks {
 		tf := map[string]int{}
-		for _, t := range terms(c.Text) {
+		for _, t := range Terms(c.Text) {
 			tf[t]++
 		}
 		ix.tf = append(ix.tf, tf)
@@ -93,41 +101,67 @@ func (ix *Index) idf(t string) float64 {
 	return math.Log(1 + (n-df+0.5)/(df+0.5))
 }
 
-// Search 返回前 k 条，按 BM25 排序。
-func (ix *Index) Search(query string, k int) []model.Hit {
-	const k1, b = 1.2, 0.75
-	q := terms(query)
-	scores := make([]float64, len(ix.chunks))
+// TermScore 是单个查询词项对某个块的 BM25 贡献分解。
+type TermScore struct {
+	Term  string  `json:"term"`
+	TF    int     `json:"tf"`
+	IDF   float64 `json:"idf"`
+	Score float64 `json:"score"`
+}
+
+// ScoredChunk 是一个块的总分与逐词贡献（Score == 各 Terms.Score 之和）。
+type ScoredChunk struct {
+	Chunk model.Chunk `json:"chunk"`
+	Score float64     `json:"score"`
+	Terms []TermScore `json:"terms"`
+}
+
+// Score 用与 Search 完全相同的 BM25-lite 公式计算给定词项对所有块的分数，
+// 并保留逐词贡献，供打分归因与消融实验使用。查询词项允许重复（与原 Search 一致）。
+func (ix *Index) Score(qterms []string) []ScoredChunk {
+	out := make([]ScoredChunk, len(ix.chunks))
 	for i, c := range ix.chunks {
-		var s float64
+		sc := ScoredChunk{Chunk: c}
 		dl := float64(ix.length[i])
-		for _, t := range q {
+		for _, t := range qterms {
 			f := float64(ix.tf[i][t])
 			if f == 0 {
 				continue
 			}
+			idf := ix.idf(t)
 			den := f + k1*(1-b+b*dl/max(ix.avgLen, 1))
-			s += ix.idf(t) * f * (k1 + 1) / den
+			contrib := idf * f * (k1 + 1) / den
+			sc.Score += contrib
+			sc.Terms = append(sc.Terms, TermScore{Term: t, TF: int(f), IDF: idf, Score: contrib})
 		}
-		_ = c
-		scores[i] = s
+		out[i] = sc
 	}
-	idx := make([]int, len(scores))
+	return out
+}
+
+// TopK 按分数稳定降序返回前 k 个正分块；排序与截断语义与 Search 一致。
+func TopK(sc []ScoredChunk, k int) []model.Hit {
+	idx := make([]int, len(sc))
 	for i := range idx {
 		idx[i] = i
 	}
-	sort.SliceStable(idx, func(a, b int) bool { return scores[idx[a]] > scores[idx[b]] })
+	sort.SliceStable(idx, func(a, b int) bool { return sc[idx[a]].Score > sc[idx[b]].Score })
 	if k <= 0 || k > len(idx) {
 		k = len(idx)
 	}
 	out := make([]model.Hit, 0, k)
 	for _, i := range idx[:k] {
-		if scores[i] <= 0 {
+		if sc[i].Score <= 0 {
 			continue
 		}
-		out = append(out, model.Hit{Chunk: ix.chunks[i], BM25: scores[i]})
+		out = append(out, model.Hit{Chunk: sc[i].Chunk, BM25: sc[i].Score})
 	}
 	return out
+}
+
+// Search 返回前 k 条，按 BM25 排序。
+func (ix *Index) Search(query string, k int) []model.Hit {
+	return TopK(ix.Score(Terms(query)), k)
 }
 
 func max(a, b float64) float64 {

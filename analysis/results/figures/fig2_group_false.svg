@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+<rect width="860" height="440" fill="#fcfcfb"/>
+<text x="430.0" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">图2 四组问句类型的人工标注误召条数（K=10，每组 10 条问句 / 100 槽位）</text>
+<line x1="80" y1="370.0" x2="800" y2="370.0" stroke="#e1e0d9"/>
+<text x="70" y="374.0" text-anchor="end" font-size="11" fill="#898781">0</text>
+<line x1="80" y1="310.0" x2="800" y2="310.0" stroke="#e1e0d9"/>
+<text x="70" y="314.0" text-anchor="end" font-size="11" fill="#898781">20</text>
+<line x1="80" y1="250.0" x2="800" y2="250.0" stroke="#e1e0d9"/>
+<text x="70" y="254.0" text-anchor="end" font-size="11" fill="#898781">40</text>
+<line x1="80" y1="190.0" x2="800" y2="190.0" stroke="#e1e0d9"/>
+<text x="70" y="194.0" text-anchor="end" font-size="11" fill="#898781">60</text>
+<line x1="80" y1="130.0" x2="800" y2="130.0" stroke="#e1e0d9"/>
+<text x="70" y="134.0" text-anchor="end" font-size="11" fill="#898781">80</text>
+<line x1="80" y1="70.0" x2="800" y2="70.0" stroke="#e1e0d9"/>
+<text x="70" y="74.0" text-anchor="end" font-size="11" fill="#898781">100</text>
+<line x1="80" y1="370" x2="800" y2="370" stroke="#c3c2b7" stroke-width="1.5"/>
+<text x="24" y="220.0" font-size="12" fill="#52514e" transform="rotate(-90 24 220.0)" text-anchor="middle">误召条数（人工金标）</text>
+<rect x="113.0" y="148.0" width="34" height="222.0" rx="3" fill="#2a78d6"><title>G1 方式方法型（怎么/如何）｜M0 无停用词｜人工误召 74 条</title></rect>
+<text x="130.0" y="142.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">74</text>
+<rect x="153.0" y="148.0" width="34" height="222.0" rx="3" fill="#eb6834"><title>G1 方式方法型（怎么/如何）｜M1 旧虚词表(54)｜人工误召 74 条</title></rect>
+<text x="170.0" y="142.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">74</text>
+<rect x="193.0" y="160.0" width="34" height="210.0" rx="3" fill="#1baf7a"><title>G1 方式方法型（怎么/如何）｜M2 规则词表(200)｜人工误召 70 条</title></rect>
+<text x="210.0" y="154.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">70</text>
+<text x="170.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">G1</text>
+<text x="170.0" y="410" text-anchor="middle" font-size="11" fill="#898781">R1</text>
+<rect x="293.0" y="139.0" width="34" height="231.0" rx="3" fill="#2a78d6"><title>G2 原因内容型（为什么/什么/哪/谁）｜M0 无停用词｜人工误召 77 条</title></rect>
+<text x="310.0" y="133.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">77</text>
+<rect x="333.0" y="139.0" width="34" height="231.0" rx="3" fill="#eb6834"><title>G2 原因内容型（为什么/什么/哪/谁）｜M1 旧虚词表(54)｜人工误召 77 条</title></rect>
+<text x="350.0" y="133.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">77</text>
+<rect x="373.0" y="175.0" width="34" height="195.0" rx="3" fill="#1baf7a"><title>G2 原因内容型（为什么/什么/哪/谁）｜M2 规则词表(200)｜人工误召 65 条</title></rect>
+<text x="390.0" y="169.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">65</text>
+<text x="350.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">G2</text>
+<text x="350.0" y="410" text-anchor="middle" font-size="11" fill="#898781">R2+R3/R4</text>
+<rect x="473.0" y="142.0" width="34" height="228.0" rx="3" fill="#2a78d6"><title>G3 数量时间型（多少/多久/几）｜M0 无停用词｜人工误召 76 条</title></rect>
+<text x="490.0" y="136.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">76</text>
+<rect x="513.0" y="142.0" width="34" height="228.0" rx="3" fill="#eb6834"><title>G3 数量时间型（多少/多久/几）｜M1 旧虚词表(54)｜人工误召 76 条</title></rect>
+<text x="530.0" y="136.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">76</text>
+<rect x="553.0" y="187.0" width="34" height="183.0" rx="3" fill="#1baf7a"><title>G3 数量时间型（多少/多久/几）｜M2 规则词表(200)｜人工误召 61 条</title></rect>
+<text x="570.0" y="181.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">61</text>
+<text x="530.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">G3</text>
+<text x="530.0" y="410" text-anchor="middle" font-size="11" fill="#898781">R5</text>
+<rect x="653.0" y="163.0" width="34" height="207.0" rx="3" fill="#2a78d6"><title>G4 语气反复问型（吗/呢/是不是/能不能）｜M0 无停用词｜人工误召 69 条</title></rect>
+<text x="670.0" y="157.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">69</text>
+<rect x="693.0" y="163.0" width="34" height="207.0" rx="3" fill="#eb6834"><title>G4 语气反复问型（吗/呢/是不是/能不能）｜M1 旧虚词表(54)｜人工误召 69 条</title></rect>
+<text x="710.0" y="157.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">69</text>
+<rect x="733.0" y="175.0" width="34" height="195.0" rx="3" fill="#1baf7a"><title>G4 语气反复问型（吗/呢/是不是/能不能）｜M2 规则词表(200)｜人工误召 65 条</title></rect>
+<text x="750.0" y="169.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">65</text>
+<text x="710.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">G4</text>
+<text x="710.0" y="410" text-anchor="middle" font-size="11" fill="#898781">R6+R7</text>
+<rect x="120" y="40" width="14" height="14" rx="3" fill="#2a78d6"/><text x="140" y="52" font-size="12.5" fill="#52514e">M0 无停用词</text>
+<rect x="370" y="40" width="14" height="14" rx="3" fill="#eb6834"/><text x="390" y="52" font-size="12.5" fill="#52514e">M1 旧虚词表(54)</text>
+<rect x="620" y="40" width="14" height="14" rx="3" fill="#1baf7a"/><text x="640" y="52" font-size="12.5" fill="#52514e">M2 规则词表(200)</text>
+</svg>

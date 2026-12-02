@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="520" viewBox="0 0 820 520" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+<rect width="820" height="520" fill="#fcfcfb"/>
+<text x="410.0" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">图1 疑问词占比越高，疑问项对排序得分的主导越强（24 个控制变体，真实 BM25）</text>
+<line x1="90" y1="400.0" x2="690" y2="400.0" stroke="#e1e0d9"/>
+<text x="80" y="404.0" text-anchor="end" font-size="11" fill="#898781">0.0</text>
+<line x1="90" y1="336.0" x2="690" y2="336.0" stroke="#e1e0d9"/>
+<text x="80" y="340.0" text-anchor="end" font-size="11" fill="#898781">0.2</text>
+<line x1="90" y1="272.0" x2="690" y2="272.0" stroke="#e1e0d9"/>
+<text x="80" y="276.0" text-anchor="end" font-size="11" fill="#898781">0.4</text>
+<line x1="90" y1="208.0" x2="690" y2="208.0" stroke="#e1e0d9"/>
+<text x="80" y="212.0" text-anchor="end" font-size="11" fill="#898781">0.6</text>
+<line x1="90" y1="144.0" x2="690" y2="144.0" stroke="#e1e0d9"/>
+<text x="80" y="148.0" text-anchor="end" font-size="11" fill="#898781">0.8</text>
+<line x1="90" y1="80.0" x2="690" y2="80.0" stroke="#e1e0d9"/>
+<text x="80" y="84.0" text-anchor="end" font-size="11" fill="#898781">1.0</text>
+<line x1="90.0" y1="80" x2="90.0" y2="400" stroke="#e1e0d9"/>
+<text x="90.0" y="418" text-anchor="middle" font-size="11" fill="#898781">0.00</text>
+<line x1="240.0" y1="80" x2="240.0" y2="400" stroke="#e1e0d9"/>
+<text x="240.0" y="418" text-anchor="middle" font-size="11" fill="#898781">0.25</text>
+<line x1="390.0" y1="80" x2="390.0" y2="400" stroke="#e1e0d9"/>
+<text x="390.0" y="418" text-anchor="middle" font-size="11" fill="#898781">0.50</text>
+<line x1="540.0" y1="80" x2="540.0" y2="400" stroke="#e1e0d9"/>
+<text x="540.0" y="418" text-anchor="middle" font-size="11" fill="#898781">0.75</text>
+<line x1="690.0" y1="80" x2="690.0" y2="400" stroke="#e1e0d9"/>
+<text x="690.0" y="418" text-anchor="middle" font-size="11" fill="#898781">1.00</text>
+<line x1="90" y1="400" x2="690" y2="400" stroke="#c3c2b7" stroke-width="1.5"/>
+<line x1="90" y1="80" x2="90" y2="400" stroke="#c3c2b7" stroke-width="1.5"/>
+<text x="390.0" y="442" text-anchor="middle" font-size="13" fill="#52514e">疑问词在问句中的字数占比（词级最长匹配）</text>
+<text x="26" y="240.0" font-size="13" fill="#52514e" transform="rotate(-90 26 240.0)" text-anchor="middle">top10 命中块中疑问项 BM25 得分占比</text>
+<line x1="90.0" y1="400.0" x2="690.0" y2="152.0" stroke="#0b0b0b" stroke-width="2" stroke-dasharray="7 5" opacity="0.8"/>
+<rect x="104" y="92" width="250" height="52" rx="6" fill="#fcfcfb" stroke="#e1e0d9"/>
+<text x="116" y="113" font-size="12.5" font-weight="700" fill="#0b0b0b">全变体 Pearson r=0.85（n=24）</text>
+<text x="116" y="133" font-size="12" fill="#52514e">L 控制梯度内 r=0.89（n=8，单调叠加）</text>
+<circle cx="90.0" cy="400.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X01 [A-导出报表] 导出报表｜占比 0.00｜疑问得分占比 0.00</title></circle>
+<circle cx="290.0" cy="334.6" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X02 [A-导出报表] 怎么导出报表｜占比 0.33｜疑问得分占比 0.20</title></circle>
+<circle cx="290.0" cy="338.6" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X03 [A-导出报表] 如何导出报表｜占比 0.33｜疑问得分占比 0.19</title></circle>
+<circle cx="290.0" cy="334.6" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X04 [A-导出报表] 报表怎么导出｜占比 0.33｜疑问得分占比 0.20</title></circle>
+<circle cx="240.0" cy="365.6" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X05 [A-导出报表] 怎样才能导出报表｜占比 0.25｜疑问得分占比 0.11</title></circle>
+<circle cx="423.3" cy="334.6" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X06 [A-导出报表] 请问怎么导出报表啊｜占比 0.56｜疑问得分占比 0.20</title></circle>
+<circle cx="290.0" cy="400.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X07 [A-导出报表] 有没有办法导出报表｜占比 0.33｜疑问得分占比 0.00</title></circle>
+<circle cx="210.0" cy="276.4" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X08 [A-导出报表] 导出报表的方法是什么｜占比 0.20｜疑问得分占比 0.39</title></circle>
+<circle cx="315.0" cy="245.4" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X09 [A-导出报表] 为什么要导出报表｜占比 0.38｜疑问得分占比 0.48</title></circle>
+<circle cx="240.0" cy="345.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X10 [A-导出报表] 导出报表需要多久｜占比 0.25｜疑问得分占比 0.17</title></circle>
+<circle cx="290.0" cy="359.7" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X11 [A-导出报表] 报表导出怎么操作呢｜占比 0.33｜疑问得分占比 0.13</title></circle>
+<circle cx="290.0" cy="331.7" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X12 [A-导出报表] 怎样可以导出报表吗｜占比 0.33｜疑问得分占比 0.21</title></circle>
+<circle cx="505.4" cy="278.1" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X13 [A-导出报表] 如何怎样怎么导出报表呢啊吧｜占比 0.69｜疑问得分占比 0.38</title></circle>
+<text x="515.4" y="268.1" text-anchor="start" font-size="11.5" font-weight="700" fill="#52514e">X13</text>
+<circle cx="261.4" cy="360.2" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X14 [A-导出报表] 导出报表怎么弄｜占比 0.29｜疑问得分占比 0.12</title></circle>
+<circle cx="690.0" cy="80.0" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>X15 [A-导出报表] 怎么｜占比 1.00｜疑问得分占比 1.00</title></circle>
+<text x="678.0" y="68.0" text-anchor="end" font-size="11.5" font-weight="700" fill="#52514e">X15</text>
+<circle cx="240.0" cy="346.5" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>X16 [B-智能看板] 智能看板怎么新建｜占比 0.25｜疑问得分占比 0.17</title></circle>
+<circle cx="90.0" cy="400.0" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L0 [L-看板疑问梯度] 智能看板｜占比 0.00｜疑问得分占比 0.00</title></circle>
+<text x="100.0" y="390.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#52514e">L0</text>
+<circle cx="261.4" cy="326.1" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L1 [L-看板疑问梯度] 智能看板怎么用｜占比 0.29｜疑问得分占比 0.23</title></circle>
+<circle cx="315.0" cy="326.1" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L2 [L-看板疑问梯度] 智能看板怎么用啊｜占比 0.38｜疑问得分占比 0.23</title></circle>
+<circle cx="390.0" cy="346.5" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L3 [L-看板疑问梯度] 智能看板怎么呢啊｜占比 0.50｜疑问得分占比 0.17</title></circle>
+<circle cx="450.0" cy="294.6" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L4 [L-看板疑问梯度] 智能看板如何怎么呢啊｜占比 0.60｜疑问得分占比 0.33</title></circle>
+<circle cx="505.4" cy="294.6" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L5 [L-看板疑问梯度] 智能看板如何怎样怎么呢啊吧｜占比 0.69｜疑问得分占比 0.33</title></circle>
+<circle cx="563.7" cy="211.3" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L6 [L-看板疑问梯度] 智能看板为什么什么如何怎样怎么吗呢吧啊｜占比 0.79｜疑问得分占比 0.59</title></circle>
+<circle cx="690.0" cy="80.0" r="7" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>L7 [L-看板疑问梯度] 怎么如何怎样什么为什么吗呢吧啊｜占比 1.00｜疑问得分占比 1.00</title></circle>
+<text x="700.0" y="100.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#52514e">L7</text>
+<circle cx="60" cy="486" r="6" fill="#2a78d6"/><text x="74" y="490" font-size="12" fill="#52514e">A 族 · 导出报表意图</text>
+<circle cx="250" cy="486" r="6" fill="#eb6834"/><text x="264" y="490" font-size="12" fill="#52514e">B 族 · 看板变体</text>
+<circle cx="420" cy="486" r="6" fill="#1baf7a"/><text x="434" y="490" font-size="12" fill="#52514e">L 族 · 看板疑问梯度</text>
+<line x1="614" y1="486" x2="636" y2="486" stroke="#0b0b0b" stroke-width="2" stroke-dasharray="6 4"/><text x="644" y="490" font-size="12" fill="#52514e">虚线 · 线性拟合</text>
+</svg>

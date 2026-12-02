@@ -1,0 +1,4403 @@
+{
+  "variants": [
+    {
+      "id": "X01",
+      "family": "A-导出报表",
+      "text": "导出报表",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0,
+      "q_morph_ratio": 0,
+      "qshare_agg10": 0,
+      "overlap_q_only_at10": 0,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": null,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ],
+      "top_qonly": [],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X02",
+      "family": "A-导出报表",
+      "text": "怎么导出报表",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.3333333333333333,
+      "q_morph_ratio": 0.3333333333333333,
+      "qshare_agg10": 0.20423631654612937,
+      "overlap_q_only_at10": 0.2,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": 0.6426894386432724,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 1,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.542080994353293
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 5.9987589615895915
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.5223058876409032
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.893783617715192
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.866405932307709
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X03",
+      "family": "A-导出报表",
+      "text": "如何导出报表",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.3333333333333333,
+      "q_morph_ratio": 0.3333333333333333,
+      "qshare_agg10": 0.19175645531411795,
+      "overlap_q_only_at10": 0.2,
+      "overlap_content_only_at10": 0.9,
+      "spearman_full_qonly": 0.5946933355554512,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 1,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 12.464931570382284
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 3.1224712911301644
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "security-audit#0",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 2.769454932749632
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.950695426482225
+        },
+        {
+          "chunk_id": "faq-general#4",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.6978477900167177
+        },
+        {
+          "chunk_id": "api-idempotent#1",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 1.566902138037328
+        },
+        {
+          "chunk_id": "data-backup#0",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 1.5087224116192561
+        },
+        {
+          "chunk_id": "acc-member#1",
+          "doc_id": "acc-member",
+          "title": "成员与角色管理",
+          "score": 1.4460799389048362
+        },
+        {
+          "chunk_id": "acc-sso#0",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 1.4291263312841544
+        },
+        {
+          "chunk_id": "api-webhook#0",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.4291263312841544
+        },
+        {
+          "chunk_id": "tenant-isolate#0",
+          "doc_id": "tenant-isolate",
+          "title": "租户隔离与多租户架构",
+          "score": 1.4291263312841544
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.4125656398915911
+        },
+        {
+          "chunk_id": "bill-invoice#0",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.4044283938329025
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X04",
+      "family": "A-导出报表",
+      "text": "报表怎么导出",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.3333333333333333,
+      "q_morph_ratio": 0.3333333333333333,
+      "qshare_agg10": 0.20423631654612937,
+      "overlap_q_only_at10": 0.2,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": 0.6426894386432724,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 1,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.542080994353293
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 5.9987589615895915
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.5223058876409032
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.893783617715192
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.866405932307709
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X05",
+      "family": "A-导出报表",
+      "text": "怎样才能导出报表",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.25,
+      "q_morph_ratio": 0.125,
+      "qshare_agg10": 0.10755149626487769,
+      "overlap_q_only_at10": 0.1,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": 0.2879178284608929,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 6.2036468546027965
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "api-idempotent#1",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 3.5829835028792596
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 2.864886504681342
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 4.256869347939775
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "api-idempotent#1",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 3.5829835028792596
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 2.864886504681342
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        }
+      ]
+    },
+    {
+      "id": "X06",
+      "family": "A-导出报表",
+      "text": "请问怎么导出报表啊",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.5555555555555556,
+      "q_morph_ratio": 0.3333333333333333,
+      "qshare_agg10": 0.20423631654612937,
+      "overlap_q_only_at10": 0.2,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": 0.6426894386432724,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 1,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.542080994353293
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 5.9987589615895915
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.5223058876409032
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.893783617715192
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.866405932307709
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X07",
+      "family": "A-导出报表",
+      "text": "有没有办法导出报表",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.3333333333333333,
+      "q_morph_ratio": 0,
+      "qshare_agg10": 0,
+      "overlap_q_only_at10": 0,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": null,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ],
+      "top_qonly": [],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X08",
+      "family": "A-导出报表",
+      "text": "导出报表的方法是什么",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.2,
+      "q_morph_ratio": 0.2,
+      "qshare_agg10": 0.3863058719590035,
+      "overlap_q_only_at10": 0.5,
+      "overlap_content_only_at10": 0.7,
+      "spearman_full_qonly": 0.7876815527838898,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 4,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 8.935588431447524
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 6.28396549799287
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.709066724874124
+        },
+        {
+          "chunk_id": "support-contact#1",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.602401622884527
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.53909356996077
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.793829267411211
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 3.6454181052676615
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.8877375781363
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.709066724874124
+        },
+        {
+          "chunk_id": "support-contact#1",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.602401622884527
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 1.8718460734159834
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.6728488452227308
+        },
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.5994748763791253
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 1.569962925357096
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.5508859681182832
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.4293109171127436
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.4213522875474636
+        },
+        {
+          "chunk_id": "sec-password#1",
+          "doc_id": "sec-password",
+          "title": "密码安全策略",
+          "score": 1.4213522875474636
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X09",
+      "family": "A-导出报表",
+      "text": "为什么要导出报表",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.375,
+      "q_morph_ratio": 0.25,
+      "qshare_agg10": 0.4832058242197701,
+      "overlap_q_only_at10": 0.6,
+      "overlap_content_only_at10": 0.6,
+      "spearman_full_qonly": 0.8100268984312755,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 8,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 8.935588431447524
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 8.347913123790963
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 4.821735916962263
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.53909356996077
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 3.9091419572791963
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 3.8370142810742722
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.793829267411211
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 3.7660895929436586
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 3.6454181052676615
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 3.9091419572791963
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 3.8370142810742722
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 3.7660895929436586
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 3.4932585429108367
+        },
+        {
+          "chunk_id": "sec-password#1",
+          "doc_id": "sec-password",
+          "title": "密码安全策略",
+          "score": 3.4738075260705417
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 3.2733176630229415
+        },
+        {
+          "chunk_id": "tenant-isolate#1",
+          "doc_id": "tenant-isolate",
+          "title": "租户隔离与多租户架构",
+          "score": 3.18964072977013
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.6728488452227308
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.5508859681182832
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.4789994082226718
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X10",
+      "family": "A-导出报表",
+      "text": "导出报表需要多久",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.25,
+      "q_morph_ratio": 0.25,
+      "qshare_agg10": 0.17180750566807296,
+      "overlap_q_only_at10": 0.4,
+      "overlap_content_only_at10": 0.9,
+      "spearman_full_qonly": 0.6016762911445459,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 2,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "bill-invoice#0",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 4.911515688151807
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.800264223469047
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 3.8935550133260444
+        },
+        {
+          "chunk_id": "security-audit#0",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 3.0331786580783215
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 2.864886504681342
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9340194987310075
+        },
+        {
+          "chunk_id": "data-backup#0",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 1.826303079250917
+        },
+        {
+          "chunk_id": "bill-invoice#0",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.7000555440093343
+        },
+        {
+          "chunk_id": "bill-refund#1",
+          "doc_id": "bill-refund",
+          "title": "退款政策",
+          "score": 1.7000555440093343
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.6903182721195906
+        },
+        {
+          "chunk_id": "support-contact#1",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.6711745668564915
+        },
+        {
+          "chunk_id": "bill-refund#0",
+          "doc_id": "bill-refund",
+          "title": "退款政策",
+          "score": 1.6162597027934587
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.5901337726545102
+        },
+        {
+          "chunk_id": "security-audit#0",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.5165893290391608
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "bill-invoice#0",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 3.211460144142473
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 2.864886504681342
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        }
+      ]
+    },
+    {
+      "id": "X11",
+      "family": "A-导出报表",
+      "text": "报表导出怎么操作呢",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.3333333333333333,
+      "q_morph_ratio": 0.3333333333333333,
+      "qshare_agg10": 0.12583006361770374,
+      "overlap_q_only_at10": 0.2,
+      "overlap_content_only_at10": 0.9,
+      "spearman_full_qonly": 0.4944154524725898,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 10,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 5.9987589615895915
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 5.724446820129015
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.794006524115245
+        },
+        {
+          "chunk_id": "security-audit#0",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 4.574268453287865
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.5223058876409032
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 3.2691797665363382
+        },
+        {
+          "chunk_id": "acc-member#0",
+          "doc_id": "acc-member",
+          "title": "成员与角色管理",
+          "score": 2.997270087091822
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 2.877815646351721
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "security-audit#0",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 4.574268453287865
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.5541304595475465
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 3.6101285576386264
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 3.2691797665363382
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 2.877815646351721
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        }
+      ]
+    },
+    {
+      "id": "X12",
+      "family": "A-导出报表",
+      "text": "怎样可以导出报表吗",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.3333333333333333,
+      "q_morph_ratio": 0.2222222222222222,
+      "qshare_agg10": 0.21329317367486783,
+      "overlap_q_only_at10": 0.4,
+      "overlap_content_only_at10": 0.8,
+      "spearman_full_qonly": 0.618444743550143,
+      "gold_rank_full": 2,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 2,
+      "top_full": [
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 10.531033909542266
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 6.840195874290079
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "acc-login#2",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.7474522940813673
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "faq-general#4",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.2839924539139145
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "acc-login#2",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.7474522940813673
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.554829412528634
+        },
+        {
+          "chunk_id": "faq-general#4",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.2839924539139145
+        },
+        {
+          "chunk_id": "acc-2fa#2",
+          "doc_id": "acc-2fa",
+          "title": "两步验证与验证码",
+          "score": 2.0295756919147943
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.900222906400053
+        },
+        {
+          "chunk_id": "faq-general#2",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.8261577116568872
+        },
+        {
+          "chunk_id": "bill-refund#0",
+          "doc_id": "bill-refund",
+          "title": "退款政策",
+          "score": 1.7961539034126262
+        },
+        {
+          "chunk_id": "acc-2fa#1",
+          "doc_id": "acc-2fa",
+          "title": "两步验证与验证码",
+          "score": 1.7390099654014621
+        },
+        {
+          "chunk_id": "acc-login#1",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 1.685389939821897
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 7.976204497013632
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.939972967890026
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X13",
+      "family": "A-导出报表",
+      "text": "如何怎样怎么导出报表呢啊吧",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.6923076923076923,
+      "q_morph_ratio": 0.6153846153846154,
+      "qshare_agg10": 0.3808705575638855,
+      "overlap_q_only_at10": 0.4,
+      "overlap_content_only_at10": 0.7,
+      "spearman_full_qonly": 0.7031265463350559,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 1,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 8.87174405932485
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.542080994353293
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 5.9987589615895915
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.306349257606783
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.5223058876409032
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "security-audit#0",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 2.769454932749632
+        },
+        {
+          "chunk_id": "faq-general#3",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.4677599848410887
+        },
+        {
+          "chunk_id": "api-key#1",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 2.388830642779044
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.866405932307709
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.5964436063682097
+        },
+        {
+          "chunk_id": "faq-general#3",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.4677599848410887
+        },
+        {
+          "chunk_id": "api-key#1",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 2.388830642779044
+        },
+        {
+          "chunk_id": "acc-login#1",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.302898211967236
+        },
+        {
+          "chunk_id": "faq-general#4",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.6978477900167177
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "api-idempotent#1",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 1.566902138037328
+        },
+        {
+          "chunk_id": "data-backup#0",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 1.5087224116192561
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X14",
+      "family": "A-导出报表",
+      "text": "导出报表怎么弄",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 0.2857142857142857,
+      "q_morph_ratio": 0.2857142857142857,
+      "qshare_agg10": 0.12444823545288373,
+      "overlap_q_only_at10": 0.2,
+      "overlap_content_only_at10": 1,
+      "spearman_full_qonly": 0.6307713457747086,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 10,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 5.9987589615895915
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 3.845991422627053
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.5223058876409032
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.893783617715192
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 7.51423614390006
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.854654580880126
+        },
+        {
+          "chunk_id": "data-backup#1",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 4.329372377190502
+        },
+        {
+          "chunk_id": "data-export#1",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.86624472473804
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 2.6756750620455847
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.4330914110799866
+        },
+        {
+          "chunk_id": "data-retention#1",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 2.255033347890689
+        },
+        {
+          "chunk_id": "api-rateLimit#1",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 1.9467775066630222
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.709905651238573
+        },
+        {
+          "chunk_id": "bill-invoice#1",
+          "doc_id": "bill-invoice",
+          "title": "发票与账单",
+          "score": 1.6903182721195906
+        }
+      ]
+    },
+    {
+      "id": "X15",
+      "family": "A-导出报表",
+      "text": "怎么",
+      "intent": [
+        "data-export"
+      ],
+      "q_word_ratio": 1,
+      "q_morph_ratio": 1,
+      "qshare_agg10": 1,
+      "overlap_q_only_at10": 1,
+      "overlap_content_only_at10": 0,
+      "spearman_full_qonly": 1,
+      "gold_rank_full": 10,
+      "gold_rank_qonly": 10,
+      "gold_rank_contentonly": 999,
+      "top_full": [
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": []
+    },
+    {
+      "id": "X16",
+      "family": "B-智能看板",
+      "text": "智能看板怎么新建",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.25,
+      "q_morph_ratio": 0.25,
+      "qshare_agg10": 0.1671700224098565,
+      "overlap_q_only_at10": 0.3,
+      "overlap_content_only_at10": 0.8,
+      "spearman_full_qonly": 0.732487291520103,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.350184398241888
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 3.019922812532851
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.9394312864337513
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L0",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0,
+      "q_morph_ratio": 0,
+      "qshare_agg10": 0,
+      "overlap_q_only_at10": 0,
+      "overlap_content_only_at10": 0.8,
+      "spearman_full_qonly": null,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ],
+      "top_qonly": [],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L1",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板怎么用",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.2857142857142857,
+      "q_morph_ratio": 0.2857142857142857,
+      "qshare_agg10": 0.2308317876511853,
+      "overlap_q_only_at10": 0.3,
+      "overlap_content_only_at10": 0.8,
+      "spearman_full_qonly": 0.7422773367819662,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.922797760707842
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.350184398241888
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 3.019922812532851
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.9394312864337513
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.922797760707842
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板怎么用啊",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.375,
+      "q_morph_ratio": 0.375,
+      "qshare_agg10": 0.2308317876511853,
+      "overlap_q_only_at10": 0.3,
+      "overlap_content_only_at10": 0.8,
+      "spearman_full_qonly": 0.7422773367819662,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.922797760707842
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.350184398241888
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 3.019922812532851
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.9394312864337513
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 4.922797760707842
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板怎么呢啊",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.5,
+      "q_morph_ratio": 0.5,
+      "qshare_agg10": 0.1671700224098565,
+      "overlap_q_only_at10": 0.3,
+      "overlap_content_only_at10": 0.8,
+      "spearman_full_qonly": 0.732487291520103,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.350184398241888
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 3.019922812532851
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.9394312864337513
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.2414201898697217
+        },
+        {
+          "chunk_id": "api-webhook#2",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.2339233557998306
+        },
+        {
+          "chunk_id": "api-key#0",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 1.2265165237396716
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 1.1838779664766188
+        },
+        {
+          "chunk_id": "bill-plan#0",
+          "doc_id": "bill-plan",
+          "title": "套餐与升级",
+          "score": 1.1703163605814686
+        },
+        {
+          "chunk_id": "data-export#2",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.1703163605814686
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板如何怎么呢啊",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.6,
+      "q_morph_ratio": 0.6,
+      "qshare_agg10": 0.32940374750286666,
+      "overlap_q_only_at10": 0.4,
+      "overlap_content_only_at10": 0.6,
+      "spearman_full_qonly": 0.7436136991867376,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.350184398241888
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 3.290143127222257
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 3.019922812532851
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.9394312864337513
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.5964436063682097
+        },
+        {
+          "chunk_id": "faq-general#3",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.4677599848410887
+        },
+        {
+          "chunk_id": "api-key#1",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 2.388830642779044
+        },
+        {
+          "chunk_id": "acc-login#1",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.302898211967236
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.5964436063682097
+        },
+        {
+          "chunk_id": "faq-general#3",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.4677599848410887
+        },
+        {
+          "chunk_id": "api-key#1",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 2.388830642779044
+        },
+        {
+          "chunk_id": "acc-login#1",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.302898211967236
+        },
+        {
+          "chunk_id": "faq-general#4",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.6978477900167177
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "api-idempotent#1",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 1.566902138037328
+        },
+        {
+          "chunk_id": "data-backup#0",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 1.5087224116192561
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板如何怎样怎么呢啊吧",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.6923076923076923,
+      "q_morph_ratio": 0.6153846153846154,
+      "qshare_agg10": 0.32940374750286666,
+      "overlap_q_only_at10": 0.4,
+      "overlap_content_only_at10": 0.6,
+      "spearman_full_qonly": 0.7436136991867376,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 3.350184398241888
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 3.290143127222257
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 3.019922812532851
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.9394312864337513
+        },
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.5964436063682097
+        },
+        {
+          "chunk_id": "faq-general#3",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.4677599848410887
+        },
+        {
+          "chunk_id": "api-key#1",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 2.388830642779044
+        },
+        {
+          "chunk_id": "acc-login#1",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.302898211967236
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "faq-general#0",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.5964436063682097
+        },
+        {
+          "chunk_id": "faq-general#3",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 2.4677599848410887
+        },
+        {
+          "chunk_id": "api-key#1",
+          "doc_id": "api-key",
+          "title": "API 密钥管理",
+          "score": 2.388830642779044
+        },
+        {
+          "chunk_id": "acc-login#1",
+          "doc_id": "acc-login",
+          "title": "账号登录与密码找回",
+          "score": 2.302898211967236
+        },
+        {
+          "chunk_id": "faq-general#4",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 1.6978477900167177
+        },
+        {
+          "chunk_id": "notify-center#0",
+          "doc_id": "notify-center",
+          "title": "通知设置",
+          "score": 1.6297995048097618
+        },
+        {
+          "chunk_id": "api-webhook#1",
+          "doc_id": "api-webhook",
+          "title": "Webhook 配置",
+          "score": 1.6105302361059826
+        },
+        {
+          "chunk_id": "api-idempotent#1",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 1.566902138037328
+        },
+        {
+          "chunk_id": "data-backup#0",
+          "doc_id": "data-backup",
+          "title": "数据备份与恢复",
+          "score": 1.5087224116192561
+        },
+        {
+          "chunk_id": "tool-search#1",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.466083264358502
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "family": "L-看板疑问梯度",
+      "text": "智能看板为什么什么如何怎样怎么吗呢吧啊",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 0.7894736842105263,
+      "q_morph_ratio": 0.6842105263157895,
+      "qshare_agg10": 0.5896453650160794,
+      "overlap_q_only_at10": 0.7,
+      "overlap_content_only_at10": 0.5,
+      "spearman_full_qonly": 0.7983474718657562,
+      "gold_rank_full": 1,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 1,
+      "top_full": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 6.451956334478455
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 6.132847702317184
+        },
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 6.066673840733046
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 5.6609069990962
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 5.637935666359642
+        },
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 5.508616833658322
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 5.406977206431368
+        },
+        {
+          "chunk_id": "sec-password#1",
+          "doc_id": "sec-password",
+          "title": "密码安全策略",
+          "score": 4.8951598136180055
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 6.066673840733046
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 5.637935666359642
+        },
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 5.508616833658322
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 5.406977206431368
+        },
+        {
+          "chunk_id": "sec-password#1",
+          "doc_id": "sec-password",
+          "title": "密码安全策略",
+          "score": 4.8951598136180055
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 4.61263698721992
+        },
+        {
+          "chunk_id": "tenant-isolate#1",
+          "doc_id": "tenant-isolate",
+          "title": "租户隔离与多租户架构",
+          "score": 4.4947225783438185
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 4.343192126106288
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.200212490519719
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.141876782921963
+        }
+      ],
+      "top_content_only": [
+        {
+          "chunk_id": "dash-board#0",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 12.67601347881671
+        },
+        {
+          "chunk_id": "dash-board#2",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 9.178907317741718
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 2.1087642083721665
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 1.9326352117974654
+        },
+        {
+          "chunk_id": "tool-search#0",
+          "doc_id": "tool-search",
+          "title": "全局搜索使用说明",
+          "score": 1.9008819760661075
+        },
+        {
+          "chunk_id": "security-audit#1",
+          "doc_id": "security-audit",
+          "title": "审计日志",
+          "score": 1.8701552867702873
+        },
+        {
+          "chunk_id": "mobile-app#1",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 1.8502168098728349
+        },
+        {
+          "chunk_id": "dash-board#1",
+          "doc_id": "dash-board",
+          "title": "智能看板功能使用指南",
+          "score": 1.8115886607395923
+        }
+      ]
+    },
+    {
+      "id": "L7",
+      "family": "L-看板疑问梯度",
+      "text": "怎么如何怎样什么为什么吗呢吧啊",
+      "intent": [
+        "dash-board"
+      ],
+      "q_word_ratio": 1,
+      "q_morph_ratio": 0.8666666666666667,
+      "qshare_agg10": 1,
+      "overlap_q_only_at10": 1,
+      "overlap_content_only_at10": 0,
+      "spearman_full_qonly": 1,
+      "gold_rank_full": 999,
+      "gold_rank_qonly": 999,
+      "gold_rank_contentonly": 999,
+      "top_full": [
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 6.066673840733046
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 5.637935666359642
+        },
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 5.508616833658322
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 5.406977206431368
+        },
+        {
+          "chunk_id": "sec-password#1",
+          "doc_id": "sec-password",
+          "title": "密码安全策略",
+          "score": 4.8951598136180055
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 4.61263698721992
+        },
+        {
+          "chunk_id": "tenant-isolate#1",
+          "doc_id": "tenant-isolate",
+          "title": "租户隔离与多租户架构",
+          "score": 4.4947225783438185
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 4.343192126106288
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.200212490519719
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.141876782921963
+        }
+      ],
+      "top_qonly": [
+        {
+          "chunk_id": "faq-general#1",
+          "doc_id": "faq-general",
+          "title": "常见问题汇总",
+          "score": 6.066673840733046
+        },
+        {
+          "chunk_id": "api-idempotent#0",
+          "doc_id": "api-idempotent",
+          "title": "幂等与重试",
+          "score": 5.637935666359642
+        },
+        {
+          "chunk_id": "api-rateLimit#0",
+          "doc_id": "api-rateLimit",
+          "title": "限流与 429",
+          "score": 5.508616833658322
+        },
+        {
+          "chunk_id": "acc-sso#1",
+          "doc_id": "acc-sso",
+          "title": "单点登录 SSO 配置",
+          "score": 5.406977206431368
+        },
+        {
+          "chunk_id": "sec-password#1",
+          "doc_id": "sec-password",
+          "title": "密码安全策略",
+          "score": 4.8951598136180055
+        },
+        {
+          "chunk_id": "data-retention#0",
+          "doc_id": "data-retention",
+          "title": "数据保留策略",
+          "score": 4.61263698721992
+        },
+        {
+          "chunk_id": "tenant-isolate#1",
+          "doc_id": "tenant-isolate",
+          "title": "租户隔离与多租户架构",
+          "score": 4.4947225783438185
+        },
+        {
+          "chunk_id": "mobile-app#0",
+          "doc_id": "mobile-app",
+          "title": "移动端 App",
+          "score": 4.343192126106288
+        },
+        {
+          "chunk_id": "data-export#0",
+          "doc_id": "data-export",
+          "title": "报表导出",
+          "score": 4.200212490519719
+        },
+        {
+          "chunk_id": "support-contact#0",
+          "doc_id": "support-contact",
+          "title": "联系客服与工单",
+          "score": 4.141876782921963
+        }
+      ],
+      "top_content_only": []
+    }
+  ]
+}
