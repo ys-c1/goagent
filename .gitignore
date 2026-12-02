@@ -1,1 +1,5 @@
 build/
+
+# Python 实验包缓存
+experiments/negation/__pycache__/
+*.pyc
