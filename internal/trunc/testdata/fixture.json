@@ -1,0 +1,80 @@
+{
+  "full": "{\"field\": \"order_id   \", \"value\": \"ORD-4781886026                \"}\n{\"field\": \"customer_id\", \"value\": \"CUS-16001331                  \"}\n{\"field\": \"amount     \", \"value\": \"23019.39                      \"}\n{\"field\": \"currency   \", \"value\": \"EUR                           \"}\n{\"field\": \"status     \", \"value\": \"SHIPPED                       \"}\n{\"field\": \"created_at \", \"value\": \"2026-02-18T11:08:54Z          \"}\n",
+  "spans": {
+    "order_id": {
+      "block": [
+        0,
+        68
+      ],
+      "value": [
+        35,
+        49
+      ]
+    },
+    "customer_id": {
+      "block": [
+        68,
+        136
+      ],
+      "value": [
+        103,
+        115
+      ]
+    },
+    "amount": {
+      "block": [
+        136,
+        204
+      ],
+      "value": [
+        171,
+        179
+      ]
+    },
+    "currency": {
+      "block": [
+        204,
+        272
+      ],
+      "value": [
+        239,
+        242
+      ]
+    },
+    "status": {
+      "block": [
+        272,
+        340
+      ],
+      "value": [
+        307,
+        314
+      ]
+    },
+    "created_at": {
+      "block": [
+        340,
+        408
+      ],
+      "value": [
+        375,
+        395
+      ]
+    }
+  },
+  "markers": {
+    "0.25": "{\"field\": \"order_id   \", \"value\": \"ORD-4781886026                \"}\n{\"field\": \"customer_id\", \"value\": \n[TRUNCATED marker=on cut=102 total=408] tool result truncated at char 102/408; content after this point is unavailable; missing fields must be re-fetched.",
+    "0.5": "{\"field\": \"order_id   \", \"value\": \"ORD-4781886026                \"}\n{\"field\": \"customer_id\", \"value\": \"CUS-16001331                  \"}\n{\"field\": \"amount     \", \"value\": \"23019.39                      \"}\n\n[TRUNCATED marker=on cut=204 total=408] tool result truncated at char 204/408; content after this point is unavailable; missing fields must be re-fetched.",
+    "0.8": "{\"field\": \"order_id   \", \"value\": \"ORD-4781886026                \"}\n{\"field\": \"customer_id\", \"value\": \"CUS-16001331                  \"}\n{\"field\": \"amount     \", \"value\": \"23019.39                      \"}\n{\"field\": \"currency   \", \"value\": \"EUR                           \"}\n{\"field\": \"status     \", \"value\": \"SHIPPED            \n[TRUNCATED marker=on cut=326 total=408] tool result truncated at char 326/408; content after this point is unavailable; missing fields must be re-fetched.",
+    "0.95": "{\"field\": \"order_id   \", \"value\": \"ORD-4781886026                \"}\n{\"field\": \"customer_id\", \"value\": \"CUS-16001331                  \"}\n{\"field\": \"amount     \", \"value\": \"23019.39                      \"}\n{\"field\": \"currency   \", \"value\": \"EUR                           \"}\n{\"field\": \"status     \", \"value\": \"SHIPPED                       \"}\n{\"field\": \"created_at \", \"value\": \"2026-02-18T11\n[TRUNCATED marker=on cut=388 total=408] tool result truncated at char 388/408; content after this point is unavailable; missing fields must be re-fetched."
+  },
+  "cuts": {
+    "0.25": 102,
+    "0.5": 204,
+    "0.8": 326,
+    "0.95": 388
+  },
+  "block_w": 68,
+  "head_len": 35,
+  "value_slot": 30
+}
