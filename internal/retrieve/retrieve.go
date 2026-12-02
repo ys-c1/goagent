@@ -95,10 +95,36 @@ func (ix *Index) idf(t string) float64 {
 
 // Search 返回前 k 条，按 BM25 排序。
 func (ix *Index) Search(query string, k int) []model.Hit {
+	idx, scores := ix.rankScores(query)
+	out := make([]model.Hit, 0, k)
+	for _, i := range idx[:min(k, len(idx))] {
+		if scores[i] <= 0 {
+			continue
+		}
+		out = append(out, model.Hit{Chunk: ix.chunks[i], BM25: scores[i]})
+		if len(out) == k {
+			break
+		}
+	}
+	return out
+}
+
+// RankAll 返回全部块按 BM25 降序（含 0 分块），用于秩分布检验。
+func (ix *Index) RankAll(query string) []model.Hit {
+	idx, scores := ix.rankScores(query)
+	out := make([]model.Hit, 0, len(idx))
+	for _, i := range idx {
+		out = append(out, model.Hit{Chunk: ix.chunks[i], BM25: scores[i]})
+	}
+	return out
+}
+
+// rankScores 计算每个块的 BM25 分并返回按分数降序的块下标。
+func (ix *Index) rankScores(query string) ([]int, []float64) {
 	const k1, b = 1.2, 0.75
 	q := terms(query)
 	scores := make([]float64, len(ix.chunks))
-	for i, c := range ix.chunks {
+	for i := range ix.chunks {
 		var s float64
 		dl := float64(ix.length[i])
 		for _, t := range q {
@@ -109,7 +135,6 @@ func (ix *Index) Search(query string, k int) []model.Hit {
 			den := f + k1*(1-b+b*dl/max(ix.avgLen, 1))
 			s += ix.idf(t) * f * (k1 + 1) / den
 		}
-		_ = c
 		scores[i] = s
 	}
 	idx := make([]int, len(scores))
@@ -117,17 +142,7 @@ func (ix *Index) Search(query string, k int) []model.Hit {
 		idx[i] = i
 	}
 	sort.SliceStable(idx, func(a, b int) bool { return scores[idx[a]] > scores[idx[b]] })
-	if k <= 0 || k > len(idx) {
-		k = len(idx)
-	}
-	out := make([]model.Hit, 0, k)
-	for _, i := range idx[:k] {
-		if scores[i] <= 0 {
-			continue
-		}
-		out = append(out, model.Hit{Chunk: ix.chunks[i], BM25: scores[i]})
-	}
-	return out
+	return idx, scores
 }
 
 func max(a, b float64) float64 {
@@ -135,6 +150,100 @@ func max(a, b float64) float64 {
 		return a
 	}
 	return b
+}
+
+// Terms 导出分词结果，供评测与兜底模块复用同一份词项切分。
+func Terms(s string) []string { return terms(s) }
+
+// Len 返回索引块数。
+func (ix *Index) Len() int { return len(ix.chunks) }
+
+// TermDF 返回词项的文档（块）频率。
+func (ix *Index) TermDF(t string) int { return ix.df[t] }
+
+// TermIDF 返回词项的 IDF；未登录词为 0。
+func (ix *Index) TermIDF(t string) float64 { return ix.idf(t) }
+
+// TermExplain 描述查询中一个词项的索引统计。
+type TermExplain struct {
+	Term string  `json:"term"`
+	DF   int     `json:"df"`
+	IDF  float64 `json:"idf"`
+}
+
+// TermContrib 描述某个词项在单个块上的 BM25 贡献。
+type TermContrib struct {
+	Term         string  `json:"term"`
+	TF           int     `json:"tf"`
+	IDF          float64 `json:"idf"`
+	Contribution float64 `json:"contribution"`
+}
+
+// HitExplain 是一条命中及其逐词项打分解释。
+type HitExplain struct {
+	ChunkID string        `json:"chunk_id"`
+	DocID   string        `json:"doc_id"`
+	Text    string        `json:"text"`
+	BM25    float64       `json:"bm25"`
+	Terms   []TermContrib `json:"terms"`
+}
+
+// Explain 复算查询打分并返回前 k 条命中的逐词项贡献，用于展示“噪声分从哪来”。
+func (ix *Index) Explain(query string, k int) struct {
+	Terms []TermExplain `json:"terms"`
+	Hits  []HitExplain  `json:"hits"`
+} {
+	q := terms(query)
+	termStats := make([]TermExplain, 0, len(q))
+	seen := map[string]bool{}
+	for _, t := range q {
+		if seen[t] {
+			continue
+		}
+		seen[t] = true
+		termStats = append(termStats, TermExplain{Term: t, DF: ix.df[t], IDF: ix.idf(t)})
+	}
+	type scored struct {
+		i     int
+		score float64
+		cont  []TermContrib
+	}
+	const k1, b = 1.2, 0.75
+	var rows []scored
+	for i := range ix.chunks {
+		var s float64
+		var cont []TermContrib
+		dl := float64(ix.length[i])
+		for _, t := range q {
+			f := float64(ix.tf[i][t])
+			if f == 0 {
+				continue
+			}
+			idf := ix.idf(t)
+			den := f + k1*(1-b+b*dl/max(ix.avgLen, 1))
+			c := idf * f * (k1 + 1) / den
+			s += c
+			cont = append(cont, TermContrib{Term: t, TF: ix.tf[i][t], IDF: idf, Contribution: c})
+		}
+		if s > 0 {
+			rows = append(rows, scored{i: i, score: s, cont: cont})
+		}
+	}
+	sort.SliceStable(rows, func(a, b int) bool { return rows[a].score > rows[b].score })
+	if k > len(rows) || k <= 0 {
+		k = len(rows)
+	}
+	hits := make([]HitExplain, 0, k)
+	for _, r := range rows[:k] {
+		c := ix.chunks[r.i]
+		hits = append(hits, HitExplain{
+			ChunkID: c.ID, DocID: c.DocID, Text: c.Text, BM25: r.score, Terms: r.cont,
+		})
+	}
+	return struct {
+		Terms []TermExplain `json:"terms"`
+		Hits  []HitExplain  `json:"hits"`
+	}{Terms: termStats, Hits: hits}
 }
 
 // Rerank 用 BM25 与长度惩罚的加权和重排。wBM25 取 0 时只按长度。

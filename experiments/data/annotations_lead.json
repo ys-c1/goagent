@@ -1,0 +1,1582 @@
+{
+  "annotator": "lead-analyst（任务分析者，同时承担主标注）",
+  "rubric": "对每条情景问句：1) gold=在 100 篇语料中能回答该用户真实意图的文档 id；2) has_gold=语料是否覆盖；3) locatable_raw=仅靠原始 turn 的字面词项，BM25 类词面检索是否足以定位 gold（T1/T2 为 false，T3 按词表鸿沟判 false，C0 为 true，T4 无 gold）；4) needs_fallback=原始 turn 是否应进入兜底/澄清；5) strategy=首选澄清方式 S1-S4。",
+  "labels": [
+    {
+      "qid": "T1-01",
+      "type": "T1",
+      "gold": [
+        "D003"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-02",
+      "type": "T1",
+      "gold": [
+        "D031"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-03",
+      "type": "T1",
+      "gold": [
+        "D046"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-04",
+      "type": "T1",
+      "gold": [
+        "D062"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-05",
+      "type": "T1",
+      "gold": [
+        "D098"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-06",
+      "type": "T1",
+      "gold": [
+        "D021"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-07",
+      "type": "T1",
+      "gold": [
+        "D028"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-08",
+      "type": "T1",
+      "gold": [
+        "D054"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-09",
+      "type": "T1",
+      "gold": [
+        "D093"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-10",
+      "type": "T1",
+      "gold": [
+        "D044"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-11",
+      "type": "T1",
+      "gold": [
+        "D078"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-12",
+      "type": "T1",
+      "gold": [
+        "D075"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-13",
+      "type": "T1",
+      "gold": [
+        "D007"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-14",
+      "type": "T1",
+      "gold": [
+        "D012"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-15",
+      "type": "T1",
+      "gold": [
+        "D097"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-16",
+      "type": "T1",
+      "gold": [
+        "D004"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-17",
+      "type": "T1",
+      "gold": [
+        "D061"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-18",
+      "type": "T1",
+      "gold": [
+        "D072"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-19",
+      "type": "T1",
+      "gold": [
+        "D033"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-20",
+      "type": "T1",
+      "gold": [
+        "D015"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-21",
+      "type": "T1",
+      "gold": [
+        "D085"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-22",
+      "type": "T1",
+      "gold": [
+        "D048"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-23",
+      "type": "T1",
+      "gold": [
+        "D087"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-24",
+      "type": "T1",
+      "gold": [
+        "D092"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T1-25",
+      "type": "T1",
+      "gold": [
+        "D017"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S1",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-01",
+      "type": "T2",
+      "gold": [
+        "D028"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-02",
+      "type": "T2",
+      "gold": [
+        "D054"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-03",
+      "type": "T2",
+      "gold": [
+        "D062"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-04",
+      "type": "T2",
+      "gold": [
+        "D005"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-05",
+      "type": "T2",
+      "gold": [
+        "D096"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-06",
+      "type": "T2",
+      "gold": [
+        "D039"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-07",
+      "type": "T2",
+      "gold": [
+        "D044"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-08",
+      "type": "T2",
+      "gold": [
+        "D072"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-09",
+      "type": "T2",
+      "gold": [
+        "D074"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-10",
+      "type": "T2",
+      "gold": [
+        "D032"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-11",
+      "type": "T2",
+      "gold": [
+        "D013"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-12",
+      "type": "T2",
+      "gold": [
+        "D024"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-13",
+      "type": "T2",
+      "gold": [
+        "D098"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-14",
+      "type": "T2",
+      "gold": [
+        "D085"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-15",
+      "type": "T2",
+      "gold": [
+        "D071"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-16",
+      "type": "T2",
+      "gold": [
+        "D094"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-17",
+      "type": "T2",
+      "gold": [
+        "D063"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-18",
+      "type": "T2",
+      "gold": [
+        "D046"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-19",
+      "type": "T2",
+      "gold": [
+        "D078"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-20",
+      "type": "T2",
+      "gold": [
+        "D036"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-21",
+      "type": "T2",
+      "gold": [
+        "D075"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-22",
+      "type": "T2",
+      "gold": [
+        "D069"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-23",
+      "type": "T2",
+      "gold": [
+        "D087"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-24",
+      "type": "T2",
+      "gold": [
+        "D053"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T2-25",
+      "type": "T2",
+      "gold": [
+        "D092"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S3",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T3-01",
+      "type": "T3",
+      "gold": [
+        "D054"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "口语“一模一样的行” vs 术语“重复项”"
+    },
+    {
+      "qid": "T3-02",
+      "type": "T3",
+      "gold": [
+        "D062"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“把画面给大家看” vs “屏幕共享”"
+    },
+    {
+      "qid": "T3-03",
+      "type": "T3",
+      "gold": [
+        "D003"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“登进去” vs “登录/重置密码”"
+    },
+    {
+      "qid": "T3-04",
+      "type": "T3",
+      "gold": [
+        "D085"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“收回来” vs “撤回”"
+    },
+    {
+      "qid": "T3-05",
+      "type": "T3",
+      "gold": [
+        "D090"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“翻不到” vs “全局搜索”"
+    },
+    {
+      "qid": "T3-06",
+      "type": "T3",
+      "gold": [
+        "D092"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“批假条” vs “移动审批”"
+    },
+    {
+      "qid": "T3-07",
+      "type": "T3",
+      "gold": [
+        "D068"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“把对话整理成纪要” vs “AI 会议纪要/转写”"
+    },
+    {
+      "qid": "T3-08",
+      "type": "T3",
+      "gold": [
+        "D075"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“进门暗号” vs “访问密码”"
+    },
+    {
+      "qid": "T3-09",
+      "type": "T3",
+      "gold": [
+        "D055"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“标红” vs “条件格式/高亮规则”"
+    },
+    {
+      "qid": "T3-10",
+      "type": "T3",
+      "gold": [
+        "D076"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“谁导出了” vs “审计日志”"
+    },
+    {
+      "qid": "T3-11",
+      "type": "T3",
+      "gold": [
+        "D072"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“一次性弄进” vs “批量导入”"
+    },
+    {
+      "qid": "T3-12",
+      "type": "T3",
+      "gold": [
+        "D070"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“不注册就来开会” vs “外部参会者/入会链接”"
+    },
+    {
+      "qid": "T3-13",
+      "type": "T3",
+      "gold": [
+        "D060"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“弄成 Excel 存下来” vs “导出 xlsx”"
+    },
+    {
+      "qid": "T3-14",
+      "type": "T3",
+      "gold": [
+        "D032"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“自动送到邮箱” vs “定时推送/订阅”"
+    },
+    {
+      "qid": "T3-15",
+      "type": "T3",
+      "gold": [
+        "D097"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“调子太多被拒” vs “限流/429”"
+    },
+    {
+      "qid": "T3-16",
+      "type": "T3",
+      "gold": [
+        "D087"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“自动报消息的机器人” vs “自定义机器人/Webhook”"
+    },
+    {
+      "qid": "T3-17",
+      "type": "T3",
+      "gold": [
+        "D048"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“只能看不能改” vs “锁定”"
+    },
+    {
+      "qid": "T3-18",
+      "type": "T3",
+      "gold": [
+        "D046"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“一串能点的标题” vs “目录/大纲”"
+    },
+    {
+      "qid": "T3-19",
+      "type": "T3",
+      "gold": [
+        "D029"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“验真假/防重复报” vs “发票查验/重复报销校验”"
+    },
+    {
+      "qid": "T3-20",
+      "type": "T3",
+      "gold": [
+        "D024"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“跨月开错” vs “红字发票/红冲”"
+    },
+    {
+      "qid": "T3-21",
+      "type": "T3",
+      "gold": [
+        "D007"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“自己的身份系统” vs “单点登录 SSO/SAML”"
+    },
+    {
+      "qid": "T3-22",
+      "type": "T3",
+      "gold": [
+        "D004"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“把验证器搬过去” vs “两步验证/备用码”"
+    },
+    {
+      "qid": "T3-23",
+      "type": "T3",
+      "gold": [
+        "D044"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“改过啥/退回去” vs “历史版本/恢复”"
+    },
+    {
+      "qid": "T3-24",
+      "type": "T3",
+      "gold": [
+        "D083"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“只留@我的提醒” vs “消息免打扰/仅@我提醒”"
+    },
+    {
+      "qid": "T3-25",
+      "type": "T3",
+      "gold": [
+        "D012"
+      ],
+      "has_relevant": true,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S4",
+      "confidence": 0.8,
+      "comment": "“这玩意儿/收多少钱” vs “套餐/价格/399 元”"
+    },
+    {
+      "qid": "T4-01",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-02",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-03",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-04",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-05",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-06",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-07",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "诱饵：含“退/改签”，可能误召回 D015"
+    },
+    {
+      "qid": "T4-08",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "诱饵：“怎么办”与 T1 同形但领域无关"
+    },
+    {
+      "qid": "T4-09",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-10",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "诱饵：“插入/页码”可能蹭到文档目录类内容"
+    },
+    {
+      "qid": "T4-11",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-12",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-13",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-14",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "强诱饵：含“密码/忘了/怎么办”，可能误召回 D003"
+    },
+    {
+      "qid": "T4-15",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "强诱饵：“撤回/消息”直接命中 D085 词面"
+    },
+    {
+      "qid": "T4-16",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "强诱饵：“订单/退款”命中 D015"
+    },
+    {
+      "qid": "T4-17",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "诱饵：“钉钉”命中 D096"
+    },
+    {
+      "qid": "T4-18",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-19",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-20",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-21",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-22",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-23",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "T4-24",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": "诱饵：“密码”可能命中 D003/D008"
+    },
+    {
+      "qid": "T4-25",
+      "type": "T4",
+      "gold": [],
+      "has_relevant": false,
+      "locatable_raw": false,
+      "needs_fallback": true,
+      "strategy": "S2",
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-01",
+      "type": "C0",
+      "gold": [
+        "D003"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-02",
+      "type": "C0",
+      "gold": [
+        "D015"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-03",
+      "type": "C0",
+      "gold": [
+        "D021",
+        "D023"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-04",
+      "type": "C0",
+      "gold": [
+        "D031"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-05",
+      "type": "C0",
+      "gold": [
+        "D073"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-06",
+      "type": "C0",
+      "gold": [
+        "D062"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-07",
+      "type": "C0",
+      "gold": [
+        "D058"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-08",
+      "type": "C0",
+      "gold": [
+        "D094"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-09",
+      "type": "C0",
+      "gold": [
+        "D072"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-10",
+      "type": "C0",
+      "gold": [
+        "D016"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-11",
+      "type": "C0",
+      "gold": [
+        "D004"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-12",
+      "type": "C0",
+      "gold": [
+        "D085"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-13",
+      "type": "C0",
+      "gold": [
+        "D044"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-14",
+      "type": "C0",
+      "gold": [
+        "D087"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-15",
+      "type": "C0",
+      "gold": [
+        "D028"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-16",
+      "type": "C0",
+      "gold": [
+        "D054"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-17",
+      "type": "C0",
+      "gold": [
+        "D007"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-18",
+      "type": "C0",
+      "gold": [
+        "D098"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-19",
+      "type": "C0",
+      "gold": [
+        "D078"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-20",
+      "type": "C0",
+      "gold": [
+        "D097"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-21",
+      "type": "C0",
+      "gold": [
+        "D075"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-22",
+      "type": "C0",
+      "gold": [
+        "D063"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-23",
+      "type": "C0",
+      "gold": [
+        "D033"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-24",
+      "type": "C0",
+      "gold": [
+        "D012"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    },
+    {
+      "qid": "C0-25",
+      "type": "C0",
+      "gold": [
+        "D076"
+      ],
+      "has_relevant": true,
+      "locatable_raw": true,
+      "needs_fallback": false,
+      "strategy": null,
+      "confidence": 0.9,
+      "comment": ""
+    }
+  ]
+}

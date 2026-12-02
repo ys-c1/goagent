@@ -1,0 +1,881 @@
+{
+  "instruction": "你是独立标注员。请阅读 corpus.json 的 100 篇文档，对 annotate_input.json 中每条问句（含情景 scenario 与对话历史 history_user）独立给出：gold（能回答该意图的文档 id 列表，无覆盖则空数组）、has_relevant、locatable_raw（仅原始问句字面能否被 BM25 定位）、needs_fallback、strategy（S1 选项反问/S2 开放追问/S3 上下文确认/S4 候选确认）、confidence、comment。",
+  "corpus_path": "/home/ys/feedback/uidreczz28gckoR67Vx/experiments/data/corpus.json",
+  "items": [
+    {
+      "qid": "T1-01",
+      "type_hint": "T1",
+      "utterance": "怎么办",
+      "scenario": "用户在登录页忘记密码，对着登录框只打出三个字",
+      "history_user": null
+    },
+    {
+      "qid": "T1-02",
+      "type_hint": "T1",
+      "utterance": "咋整啊",
+      "scenario": "用户在报表页想把季度销售报表导出给领导",
+      "history_user": null
+    },
+    {
+      "qid": "T1-03",
+      "type_hint": "T1",
+      "utterance": "怎么弄",
+      "scenario": "用户写了一篇长文档，想在左侧生成可跳转目录",
+      "history_user": null
+    },
+    {
+      "qid": "T1-04",
+      "type_hint": "T1",
+      "utterance": "如何是好",
+      "scenario": "视频会议中参会者看不到用户的屏幕内容",
+      "history_user": null
+    },
+    {
+      "qid": "T1-05",
+      "type_hint": "T1",
+      "utterance": "帮帮忙",
+      "scenario": "用户手机 App 一直收不到消息推送",
+      "history_user": null
+    },
+    {
+      "qid": "T1-06",
+      "type_hint": "T1",
+      "utterance": "在吗",
+      "scenario": "用户想为已支付的订阅订单申请发票",
+      "history_user": null
+    },
+    {
+      "qid": "T1-07",
+      "type_hint": "T1",
+      "utterance": "有人吗",
+      "scenario": "用户的报销单被财务驳回，不知道怎么修改",
+      "history_user": null
+    },
+    {
+      "qid": "T1-08",
+      "type_hint": "T1",
+      "utterance": "求解",
+      "scenario": "用户的客户名单表格里有大量重复行要清理",
+      "history_user": null
+    },
+    {
+      "qid": "T1-09",
+      "type_hint": "T1",
+      "utterance": "急",
+      "scenario": "用户在电脑前登录，想用手机扫码但不知道入口",
+      "history_user": null
+    },
+    {
+      "qid": "T1-10",
+      "type_hint": "T1",
+      "utterance": "！！！",
+      "scenario": "用户误删了重要文档，想找回之前的版本",
+      "history_user": null
+    },
+    {
+      "qid": "T1-11",
+      "type_hint": "T1",
+      "utterance": "这可怎么办",
+      "scenario": "公司有员工离职，管理员需要交接其名下文档",
+      "history_user": null
+    },
+    {
+      "qid": "T1-12",
+      "type_hint": "T1",
+      "utterance": "完全不会",
+      "scenario": "用户想给外发文档链接加一道访问密码",
+      "history_user": null
+    },
+    {
+      "qid": "T1-13",
+      "type_hint": "T1",
+      "utterance": "无从下手",
+      "scenario": "企业 IT 管理员第一次配置 SSO 单点登录",
+      "history_user": null
+    },
+    {
+      "qid": "T1-14",
+      "type_hint": "T1",
+      "utterance": "一头雾水",
+      "scenario": "采购想了解专业版的人均价格",
+      "history_user": null
+    },
+    {
+      "qid": "T1-15",
+      "type_hint": "T1",
+      "utterance": "搞不定啊",
+      "scenario": "开发者调用开放 API 频繁收到 429",
+      "history_user": null
+    },
+    {
+      "qid": "T1-16",
+      "type_hint": "T1",
+      "utterance": "弄不来",
+      "scenario": "用户想给账号开启两步验证但找不到入口",
+      "history_user": null
+    },
+    {
+      "qid": "T1-17",
+      "type_hint": "T1",
+      "utterance": "不会用啊",
+      "scenario": "用户第一次要发起一场视频会议",
+      "history_user": null
+    },
+    {
+      "qid": "T1-18",
+      "type_hint": "T1",
+      "utterance": "怎么操作来着",
+      "scenario": "管理员想把新同事批量加进组织架构",
+      "history_user": null
+    },
+    {
+      "qid": "T1-19",
+      "type_hint": "T1",
+      "utterance": "谁来教教我",
+      "scenario": "运营想自己搭一个销售数据仪表盘",
+      "history_user": null
+    },
+    {
+      "qid": "T1-20",
+      "type_hint": "T1",
+      "utterance": "求解答",
+      "scenario": "用户年付订阅刚买两天后悔了想退款",
+      "history_user": null
+    },
+    {
+      "qid": "T1-21",
+      "type_hint": "T1",
+      "utterance": "在线等",
+      "scenario": "用户刚把一条消息发错群，想撤回",
+      "history_user": null
+    },
+    {
+      "qid": "T1-22",
+      "type_hint": "T1",
+      "utterance": "挺急的",
+      "scenario": "项目文档已定稿，用户想禁止其他人编辑",
+      "history_user": null
+    },
+    {
+      "qid": "T1-23",
+      "type_hint": "T1",
+      "utterance": "咋办嘛",
+      "scenario": "运维想把告警自动推送到项目群",
+      "history_user": null
+    },
+    {
+      "qid": "T1-24",
+      "type_hint": "T1",
+      "utterance": "这咋弄",
+      "scenario": "管理者想在手机上审批团队的请假单",
+      "history_user": null
+    },
+    {
+      "qid": "T1-25",
+      "type_hint": "T1",
+      "utterance": "崩溃了",
+      "scenario": "自动续费扣款失败，用户担心服务被停",
+      "history_user": null
+    },
+    {
+      "qid": "T2-01",
+      "type_hint": "T2",
+      "utterance": "那这个要多久能批下来？",
+      "scenario": "上一轮用户问报销审批，本轮用“这个”指代报销单",
+      "history_user": "我上周提交的报销单一直没审批，到底卡在哪了"
+    },
+    {
+      "qid": "T2-02",
+      "type_hint": "T2",
+      "utterance": "这个功能在哪来着？",
+      "scenario": "上一轮在聊清理表格重复客户名单",
+      "history_user": "我想把表格里重复的客户名单清理一下，数据太多了"
+    },
+    {
+      "qid": "T2-03",
+      "type_hint": "T2",
+      "utterance": "那它怎么共享给大家？",
+      "scenario": "上一轮在准备会议演示 PPT",
+      "history_user": "等下开会我想把 PPT 展示给所有参会的人看"
+    },
+    {
+      "qid": "T2-04",
+      "type_hint": "T2",
+      "utterance": "这种情况还能找回来吗？",
+      "scenario": "上一轮说忘记密码且原手机号已停用",
+      "history_user": "我忘记密码了，可是原来的手机号早就停用收不到验证码"
+    },
+    {
+      "qid": "T2-05",
+      "type_hint": "T2",
+      "utterance": "那这个要怎么配置？",
+      "scenario": "上一轮说公司想统一用企业微信登录",
+      "history_user": "我们公司想用企业微信统一登录云枢，不想再记一套密码"
+    },
+    {
+      "qid": "T2-06",
+      "type_hint": "T2",
+      "utterance": "它支持设密码吗？",
+      "scenario": "上一轮在说把报表链接发给客户",
+      "history_user": "我导出的报表链接要发给外部客户，怕被别人随便打开"
+    },
+    {
+      "qid": "T2-07",
+      "type_hint": "T2",
+      "utterance": "那还能恢复到昨天的版本吗？",
+      "scenario": "上一轮说不小心删了文档内容",
+      "history_user": "我有个文档不小心删了一大段内容，保存过好几次了"
+    },
+    {
+      "qid": "T2-08",
+      "type_hint": "T2",
+      "utterance": "批量导入也行吧？",
+      "scenario": "上一轮说新同事入职要开账号",
+      "history_user": "下周一下午有 30 个新同事入职，要把账号都开好"
+    },
+    {
+      "qid": "T2-09",
+      "type_hint": "T2",
+      "utterance": "这个链接能设有效期吗？",
+      "scenario": "上一轮说客户打不开外发链接",
+      "history_user": "我把文档链接发给客户了，担心链接以后一直能用不安全"
+    },
+    {
+      "qid": "T2-10",
+      "type_hint": "T2",
+      "utterance": "它能每天自动更新吗？",
+      "scenario": "上一轮在做季度销售数据看板",
+      "history_user": "我在做季度销售看板，希望数据不用我每天手动刷新"
+    },
+    {
+      "qid": "T2-11",
+      "type_hint": "T2",
+      "utterance": "那补差价怎么算？",
+      "scenario": "上一轮说想从免费版升级专业版",
+      "history_user": "我们团队现在用免费版，人越来越多，想升级专业版"
+    },
+    {
+      "qid": "T2-12",
+      "type_hint": "T2",
+      "utterance": "这个能作废重开吗？",
+      "scenario": "上一轮说发票抬头开错",
+      "history_user": "昨天申请的发票抬头开错了，税号也填漏了一位"
+    },
+    {
+      "qid": "T2-13",
+      "type_hint": "T2",
+      "utterance": "那这个权限在哪开？",
+      "scenario": "上一轮说手机收不到消息提醒",
+      "history_user": "我手机上云枢老是收不到消息提醒，别的 App 都正常"
+    },
+    {
+      "qid": "T2-14",
+      "type_hint": "T2",
+      "utterance": "我能把那条消息撤回来吗？",
+      "scenario": "上一轮在群里发错了消息",
+      "history_user": "我刚在大群里发错了一条消息，里面还有写错的数字"
+    },
+    {
+      "qid": "T2-15",
+      "type_hint": "T2",
+      "utterance": "访客角色到底能看哪些东西？",
+      "scenario": "上一轮说要给外包开只读账号",
+      "history_user": "我要给外包团队开账号，只让他们看指定的两个文档"
+    },
+    {
+      "qid": "T2-16",
+      "type_hint": "T2",
+      "utterance": "在哪重置它？",
+      "scenario": "上一轮说 API 密钥疑似泄露",
+      "history_user": "我们的开放平台 AppSecret 可能提交到公开代码仓库了"
+    },
+    {
+      "qid": "T2-17",
+      "type_hint": "T2",
+      "utterance": "那个录像能存多久？",
+      "scenario": "上一轮问会议录制",
+      "history_user": "昨天的客户会议我开了云录制，想确认录像会不会很快删掉"
+    },
+    {
+      "qid": "T2-18",
+      "type_hint": "T2",
+      "utterance": "这个要手动一个个加吗？",
+      "scenario": "上一轮说想让长文档有目录",
+      "history_user": "我的方案文档有十几页，想在开头放一个能跳转的目录"
+    },
+    {
+      "qid": "T2-19",
+      "type_hint": "T2",
+      "utterance": "他名下的文件怎么办？",
+      "scenario": "上一轮说有员工离职账号还在",
+      "history_user": "销售部小王上周离职了，但他的账号还没停用，文档也都在他名下"
+    },
+    {
+      "qid": "T2-20",
+      "type_hint": "T2",
+      "utterance": "这个文件大小有限制吗？",
+      "scenario": "上一轮说要导入员工名单",
+      "history_user": "我整理了一份 2000 人的员工名单 Excel，想直接导入组织架构"
+    },
+    {
+      "qid": "T2-21",
+      "type_hint": "T2",
+      "utterance": "水印能显示我的手机号吗？",
+      "scenario": "上一轮说想给文档加水印",
+      "history_user": "方案文档要外发给供应商，我想加水印防止对方外传"
+    },
+    {
+      "qid": "T2-22",
+      "type_hint": "T2",
+      "utterance": "多少带宽才够用？",
+      "scenario": "上一轮说视频会议很卡",
+      "history_user": "今天开 20 人的视频会议一直卡顿，声音断断续续"
+    },
+    {
+      "qid": "T2-23",
+      "type_hint": "T2",
+      "utterance": "回调地址应该怎么填？",
+      "scenario": "上一轮说想让机器人每天推销售日报",
+      "history_user": "我想让销售系统每天早上把日报自动推送到我们项目群"
+    },
+    {
+      "qid": "T2-24",
+      "type_hint": "T2",
+      "utterance": "多列排序可以吗？",
+      "scenario": "上一轮说表格要按销售额排序",
+      "history_user": "表格里想先按大区排，同一个大区里再按销售额从高到低排"
+    },
+    {
+      "qid": "T2-25",
+      "type_hint": "T2",
+      "utterance": "审批的时候能手写签名吗？",
+      "scenario": "上一轮说人在外面用手机审批",
+      "history_user": "我今天在外面跑客户，有几张报销单等着我批，只能用手机"
+    },
+    {
+      "qid": "T3-01",
+      "type_hint": "T3",
+      "utterance": "咋把表格里一模一样的行删掉",
+      "scenario": "用户用口语描述去重，语料用“删除重复项/重复数据”",
+      "history_user": null
+    },
+    {
+      "qid": "T3-02",
+      "type_hint": "T3",
+      "utterance": "开会的时候咋把我的画面给大家看",
+      "scenario": "屏幕共享的口语说法",
+      "history_user": null
+    },
+    {
+      "qid": "T3-03",
+      "type_hint": "T3",
+      "utterance": "忘了密码咋才能登进去",
+      "scenario": "“忘记密码/重置”的口语表达",
+      "history_user": null
+    },
+    {
+      "qid": "T3-04",
+      "type_hint": "T3",
+      "utterance": "记错的消息两分钟内咋收回来",
+      "scenario": "撤回的口语说法",
+      "history_user": null
+    },
+    {
+      "qid": "T3-05",
+      "type_hint": "T3",
+      "utterance": "别人发我的文档我翻不到了",
+      "scenario": "全局搜索文件的场景",
+      "history_user": null
+    },
+    {
+      "qid": "T3-06",
+      "type_hint": "T3",
+      "utterance": "手机上咋批假条",
+      "scenario": "移动审批场景",
+      "history_user": null
+    },
+    {
+      "qid": "T3-07",
+      "type_hint": "T3",
+      "utterance": "开完会咋让系统把对话整理成纪要",
+      "scenario": "AI 纪要/转写",
+      "history_user": null
+    },
+    {
+      "qid": "T3-08",
+      "type_hint": "T3",
+      "utterance": "咋给链接加个进门暗号",
+      "scenario": "链接访问密码的比喻说法",
+      "history_user": null
+    },
+    {
+      "qid": "T3-09",
+      "type_hint": "T3",
+      "utterance": "表格里咋把不合格的格子标红",
+      "scenario": "条件格式高亮",
+      "history_user": null
+    },
+    {
+      "qid": "T3-10",
+      "type_hint": "T3",
+      "utterance": "咋查谁偷偷导出了我的报表",
+      "scenario": "审计日志",
+      "history_user": null
+    },
+    {
+      "qid": "T3-11",
+      "type_hint": "T3",
+      "utterance": "新员工咋一次性弄进组织架构",
+      "scenario": "CSV 批量导入",
+      "history_user": null
+    },
+    {
+      "qid": "T3-12",
+      "type_hint": "T3",
+      "utterance": "外面的人咋不注册就来开会",
+      "scenario": "外部参会链接",
+      "history_user": null
+    },
+    {
+      "qid": "T3-13",
+      "type_hint": "T3",
+      "utterance": "咋把手机里的表格弄成 Excel 存下来",
+      "scenario": "表格导出 xlsx",
+      "history_user": null
+    },
+    {
+      "qid": "T3-14",
+      "type_hint": "T3",
+      "utterance": "每月的销售表咋自动送到我邮箱",
+      "scenario": "定时订阅推送",
+      "history_user": null
+    },
+    {
+      "qid": "T3-15",
+      "type_hint": "T3",
+      "utterance": "接口调子太多被拒了咋整",
+      "scenario": "限流 429",
+      "history_user": null
+    },
+    {
+      "qid": "T3-16",
+      "type_hint": "T3",
+      "utterance": "群里咋加个自动报消息的机器人",
+      "scenario": "自定义群机器人 webhook",
+      "history_user": null
+    },
+    {
+      "qid": "T3-17",
+      "type_hint": "T3",
+      "utterance": "文档定稿后咋让旁人只能看不能改",
+      "scenario": "锁定文档",
+      "history_user": null
+    },
+    {
+      "qid": "T3-18",
+      "type_hint": "T3",
+      "utterance": "咋让长文档左边有一串能点的标题",
+      "scenario": "大纲目录",
+      "history_user": null
+    },
+    {
+      "qid": "T3-19",
+      "type_hint": "T3",
+      "utterance": "报销的票咋验真假还能防重复报",
+      "scenario": "发票查验",
+      "history_user": null
+    },
+    {
+      "qid": "T3-20",
+      "type_hint": "T3",
+      "utterance": "发票跨了月开错了咋弄",
+      "scenario": "跨月红冲",
+      "history_user": null
+    },
+    {
+      "qid": "T3-21",
+      "type_hint": "T3",
+      "utterance": "企业咋用自己的身份系统登云枢",
+      "scenario": "SSO",
+      "history_user": null
+    },
+    {
+      "qid": "T3-22",
+      "type_hint": "T3",
+      "utterance": "换新手机了咋把验证器搬过去",
+      "scenario": "两步验证备用码/解绑",
+      "history_user": null
+    },
+    {
+      "qid": "T3-23",
+      "type_hint": "T3",
+      "utterance": "咋看到文档以前改过啥还能退回去",
+      "scenario": "版本历史恢复",
+      "history_user": null
+    },
+    {
+      "qid": "T3-24",
+      "type_hint": "T3",
+      "utterance": "群里消息太多咋只留@我的提醒",
+      "scenario": "免打扰/仅@我",
+      "history_user": null
+    },
+    {
+      "qid": "T3-25",
+      "type_hint": "T3",
+      "utterance": "你们这玩意儿一个人一年收多少钱",
+      "scenario": "套餐价格",
+      "history_user": null
+    },
+    {
+      "qid": "T4-01",
+      "type_hint": "T4",
+      "utterance": "今天北京天气怎么样",
+      "scenario": "与协同办公知识库完全无关",
+      "history_user": null
+    },
+    {
+      "qid": "T4-02",
+      "type_hint": "T4",
+      "utterance": "红烧肉怎么做才好吃",
+      "scenario": "生活烹饪，无对应文档",
+      "history_user": null
+    },
+    {
+      "qid": "T4-03",
+      "type_hint": "T4",
+      "utterance": "帮我写一首关于秋天的七言绝句",
+      "scenario": "创作类请求",
+      "history_user": null
+    },
+    {
+      "qid": "T4-04",
+      "type_hint": "T4",
+      "utterance": "Python 怎么读取本地文件",
+      "scenario": "编程问题，知识库不含通用编程内容",
+      "history_user": null
+    },
+    {
+      "qid": "T4-05",
+      "type_hint": "T4",
+      "utterance": "昨晚世界杯决赛比分是多少",
+      "scenario": "实时体育信息",
+      "history_user": null
+    },
+    {
+      "qid": "T4-06",
+      "type_hint": "T4",
+      "utterance": "附近哪家电影院今天有场",
+      "scenario": "本地生活信息",
+      "history_user": null
+    },
+    {
+      "qid": "T4-07",
+      "type_hint": "T4",
+      "utterance": "火车票退改签规则是什么",
+      "scenario": "出行领域，且易与云枢退款文档混淆",
+      "history_user": null
+    },
+    {
+      "qid": "T4-08",
+      "type_hint": "T4",
+      "utterance": "猫一直吐毛球怎么办",
+      "scenario": "宠物健康，含泛化短语“怎么办”",
+      "history_user": null
+    },
+    {
+      "qid": "T4-09",
+      "type_hint": "T4",
+      "utterance": "推荐一部高分科幻电影",
+      "scenario": "娱乐推荐",
+      "history_user": null
+    },
+    {
+      "qid": "T4-10",
+      "type_hint": "T4",
+      "utterance": "Word 里怎么插入自动页码",
+      "scenario": "通用办公软件问题，知识库只讲云枢",
+      "history_user": null
+    },
+    {
+      "qid": "T4-11",
+      "type_hint": "T4",
+      "utterance": "字符串反转有哪些高效算法",
+      "scenario": "算法题",
+      "history_user": null
+    },
+    {
+      "qid": "T4-12",
+      "type_hint": "T4",
+      "utterance": "明天上海会下雨吗",
+      "scenario": "天气",
+      "history_user": null
+    },
+    {
+      "qid": "T4-13",
+      "type_hint": "T4",
+      "utterance": "怎么减肥比较健康",
+      "scenario": "健康建议",
+      "history_user": null
+    },
+    {
+      "qid": "T4-14",
+      "type_hint": "T4",
+      "utterance": "银行卡密码忘了怎么办",
+      "scenario": "银行账号场景，易误召回云枢 D003",
+      "history_user": null
+    },
+    {
+      "qid": "T4-15",
+      "type_hint": "T4",
+      "utterance": "微信怎么撤回两分钟以上的消息",
+      "scenario": "腾讯微信功能，易误召回云枢 D085",
+      "history_user": null
+    },
+    {
+      "qid": "T4-16",
+      "type_hint": "T4",
+      "utterance": "淘宝订单怎么申请退款",
+      "scenario": "电商退款，易误召回云枢 D015",
+      "history_user": null
+    },
+    {
+      "qid": "T4-17",
+      "type_hint": "T4",
+      "utterance": "钉钉怎么打卡考勤",
+      "scenario": "钉钉考勤功能；D096 仅讲集成",
+      "history_user": null
+    },
+    {
+      "qid": "T4-18",
+      "type_hint": "T4",
+      "utterance": "手机怎么截长图",
+      "scenario": "手机系统操作",
+      "history_user": null
+    },
+    {
+      "qid": "T4-19",
+      "type_hint": "T4",
+      "utterance": "感冒了吃什么药好得快",
+      "scenario": "医疗建议",
+      "history_user": null
+    },
+    {
+      "qid": "T4-20",
+      "type_hint": "T4",
+      "utterance": "怎么申请美国签证",
+      "scenario": "出入境事务",
+      "history_user": null
+    },
+    {
+      "qid": "T4-21",
+      "type_hint": "T4",
+      "utterance": "全站仪怎么测量坐标",
+      "scenario": "工程测量",
+      "history_user": null
+    },
+    {
+      "qid": "T4-22",
+      "type_hint": "T4",
+      "utterance": "亚克力板和 PVC 板有什么区别",
+      "scenario": "材料知识",
+      "history_user": null
+    },
+    {
+      "qid": "T4-23",
+      "type_hint": "T4",
+      "utterance": "股市今天大盘走势如何",
+      "scenario": "金融行情",
+      "history_user": null
+    },
+    {
+      "qid": "T4-24",
+      "type_hint": "T4",
+      "utterance": "怎么给家里的路由器改 Wi-Fi 密码",
+      "scenario": "家庭网络，含“密码”诱饵",
+      "history_user": null
+    },
+    {
+      "qid": "T4-25",
+      "type_hint": "T4",
+      "utterance": "钢琴零基础怎么入门",
+      "scenario": "乐器学习",
+      "history_user": null
+    },
+    {
+      "qid": "C0-01",
+      "type_hint": "C0",
+      "utterance": "如何重置登录密码",
+      "scenario": "规范问法，对应 D003",
+      "history_user": null
+    },
+    {
+      "qid": "C0-02",
+      "type_hint": "C0",
+      "utterance": "怎么申请退款",
+      "scenario": "规范问法，对应 D015",
+      "history_user": null
+    },
+    {
+      "qid": "C0-03",
+      "type_hint": "C0",
+      "utterance": "电子发票怎么开具",
+      "scenario": "对应 D021/D023",
+      "history_user": null
+    },
+    {
+      "qid": "C0-04",
+      "type_hint": "C0",
+      "utterance": "如何导出月度报表到 Excel",
+      "scenario": "对应 D031",
+      "history_user": null
+    },
+    {
+      "qid": "C0-05",
+      "type_hint": "C0",
+      "utterance": "怎样设置文档分享权限",
+      "scenario": "对应 D073/D074",
+      "history_user": null
+    },
+    {
+      "qid": "C0-06",
+      "type_hint": "C0",
+      "utterance": "视频会议如何共享屏幕",
+      "scenario": "对应 D062",
+      "history_user": null
+    },
+    {
+      "qid": "C0-07",
+      "type_hint": "C0",
+      "utterance": "怎么创建数据透视表",
+      "scenario": "对应 D058",
+      "history_user": null
+    },
+    {
+      "qid": "C0-08",
+      "type_hint": "C0",
+      "utterance": "如何配置开放平台 API 密钥",
+      "scenario": "对应 D094",
+      "history_user": null
+    },
+    {
+      "qid": "C0-09",
+      "type_hint": "C0",
+      "utterance": "管理员如何批量邀请成员",
+      "scenario": "对应 D072",
+      "history_user": null
+    },
+    {
+      "qid": "C0-10",
+      "type_hint": "C0",
+      "utterance": "账单明细在哪里导出 CSV",
+      "scenario": "对应 D016",
+      "history_user": null
+    },
+    {
+      "qid": "C0-11",
+      "type_hint": "C0",
+      "utterance": "如何开启两步验证",
+      "scenario": "对应 D004",
+      "history_user": null
+    },
+    {
+      "qid": "C0-12",
+      "type_hint": "C0",
+      "utterance": "消息发送后怎么撤回",
+      "scenario": "对应 D085",
+      "history_user": null
+    },
+    {
+      "qid": "C0-13",
+      "type_hint": "C0",
+      "utterance": "怎么恢复文档的历史版本",
+      "scenario": "对应 D044",
+      "history_user": null
+    },
+    {
+      "qid": "C0-14",
+      "type_hint": "C0",
+      "utterance": "如何设置群机器人 Webhook",
+      "scenario": "对应 D087",
+      "history_user": null
+    },
+    {
+      "qid": "C0-15",
+      "type_hint": "C0",
+      "utterance": "报销审批流程有哪几级",
+      "scenario": "对应 D028",
+      "history_user": null
+    },
+    {
+      "qid": "C0-16",
+      "type_hint": "C0",
+      "utterance": "在线表格怎么删除重复项",
+      "scenario": "对应 D054",
+      "history_user": null
+    },
+    {
+      "qid": "C0-17",
+      "type_hint": "C0",
+      "utterance": "如何配置 SAML 单点登录",
+      "scenario": "对应 D007",
+      "history_user": null
+    },
+    {
+      "qid": "C0-18",
+      "type_hint": "C0",
+      "utterance": "手机收不到推送通知怎么办",
+      "scenario": "对应 D098",
+      "history_user": null
+    },
+    {
+      "qid": "C0-19",
+      "type_hint": "C0",
+      "utterance": "离职成员的文档如何交接",
+      "scenario": "对应 D078",
+      "history_user": null
+    },
+    {
+      "qid": "C0-20",
+      "type_hint": "C0",
+      "utterance": "开放接口限流 429 怎么处理",
+      "scenario": "对应 D097",
+      "history_user": null
+    },
+    {
+      "qid": "C0-21",
+      "type_hint": "C0",
+      "utterance": "怎么给分享链接设置访问密码",
+      "scenario": "对应 D075",
+      "history_user": null
+    },
+    {
+      "qid": "C0-22",
+      "type_hint": "C0",
+      "utterance": "会议云录制的文件保留多久",
+      "scenario": "对应 D063",
+      "history_user": null
+    },
+    {
+      "qid": "C0-23",
+      "type_hint": "C0",
+      "utterance": "如何制作仪表盘和添加图表",
+      "scenario": "对应 D033",
+      "history_user": null
+    },
+    {
+      "qid": "C0-24",
+      "type_hint": "C0",
+      "utterance": "专业版的价格是多少",
+      "scenario": "对应 D012",
+      "history_user": null
+    },
+    {
+      "qid": "C0-25",
+      "type_hint": "C0",
+      "utterance": "如何查看操作审计日志",
+      "scenario": "对应 D076",
+      "history_user": null
+    }
+  ]
+}
