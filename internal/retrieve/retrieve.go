@@ -95,39 +95,7 @@ func (ix *Index) idf(t string) float64 {
 
 // Search 返回前 k 条，按 BM25 排序。
 func (ix *Index) Search(query string, k int) []model.Hit {
-	const k1, b = 1.2, 0.75
-	q := terms(query)
-	scores := make([]float64, len(ix.chunks))
-	for i, c := range ix.chunks {
-		var s float64
-		dl := float64(ix.length[i])
-		for _, t := range q {
-			f := float64(ix.tf[i][t])
-			if f == 0 {
-				continue
-			}
-			den := f + k1*(1-b+b*dl/max(ix.avgLen, 1))
-			s += ix.idf(t) * f * (k1 + 1) / den
-		}
-		_ = c
-		scores[i] = s
-	}
-	idx := make([]int, len(scores))
-	for i := range idx {
-		idx[i] = i
-	}
-	sort.SliceStable(idx, func(a, b int) bool { return scores[idx[a]] > scores[idx[b]] })
-	if k <= 0 || k > len(idx) {
-		k = len(idx)
-	}
-	out := make([]model.Hit, 0, k)
-	for _, i := range idx[:k] {
-		if scores[i] <= 0 {
-			continue
-		}
-		out = append(out, model.Hit{Chunk: ix.chunks[i], BM25: scores[i]})
-	}
-	return out
+	return ix.search(query, k, nil)
 }
 
 func max(a, b float64) float64 {
