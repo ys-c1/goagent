@@ -26,9 +26,10 @@ type Chunk struct {
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
-	Rerank float64
+	Chunk  Chunk
+	BM25   float64 // 关键词路原始分（BM25-lite，无界）
+	Vector float64 // 向量路原始分（余弦相似度，有界 [0,1]）；无向量路时为 0
+	Rerank float64 // 融合/重排分
 }
 
 // Msg 是一条对话消息。
