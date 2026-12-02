@@ -1,0 +1,69 @@
+{
+  "mismatches": [],
+  "per_order": {
+    "O1": {
+      "n": 50,
+      "auto_consistency": 0.08,
+      "human_consistency": 0.08,
+      "deviation": 0.0,
+      "diff_format_pairs": [
+        [
+          "T1",
+          "P1"
+        ],
+        [
+          "T2",
+          "P1"
+        ]
+      ]
+    },
+    "O2": {
+      "n": 50,
+      "auto_consistency": 0.04,
+      "human_consistency": 0.04,
+      "deviation": 0.0,
+      "diff_format_pairs": [
+        [
+          "T2",
+          "P1"
+        ],
+        [
+          "T1",
+          "P1"
+        ]
+      ]
+    },
+    "O3": {
+      "n": 50,
+      "auto_consistency": 0.98,
+      "human_consistency": 0.98,
+      "deviation": 0.0,
+      "diff_format_pairs": [
+        [
+          "P1",
+          "T1"
+        ],
+        [
+          "P1",
+          "T2"
+        ]
+      ]
+    },
+    "O4": {
+      "n": 50,
+      "auto_consistency": 0.96,
+      "human_consistency": 0.96,
+      "deviation": 0.0,
+      "diff_format_pairs": [
+        [
+          "P1",
+          "T2"
+        ],
+        [
+          "P1",
+          "T1"
+        ]
+      ]
+    }
+  }
+}

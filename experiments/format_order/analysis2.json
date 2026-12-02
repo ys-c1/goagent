@@ -1,0 +1,117 @@
+{
+  "model": "auto_model/urm",
+  "trials_per_cell": 10,
+  "per_order": {
+    "O5": {
+      "sequence": [
+        "P1",
+        "P2",
+        "T1"
+      ],
+      "last_format": "table",
+      "n": 50,
+      "n_table": 15,
+      "n_paragraph": 35,
+      "consistency_with_last": 0.3,
+      "consistency_ci95": [
+        0.191,
+        0.438
+      ]
+    },
+    "O6": {
+      "sequence": [
+        "P2",
+        "P1",
+        "T1"
+      ],
+      "last_format": "table",
+      "n": 50,
+      "n_table": 11,
+      "n_paragraph": 39,
+      "consistency_with_last": 0.22,
+      "consistency_ci95": [
+        0.128,
+        0.352
+      ]
+    },
+    "O7": {
+      "sequence": [
+        "T1",
+        "P1",
+        "P2"
+      ],
+      "last_format": "paragraph",
+      "n": 50,
+      "n_table": 41,
+      "n_paragraph": 9,
+      "consistency_with_last": 0.18,
+      "consistency_ci95": [
+        0.098,
+        0.308
+      ]
+    },
+    "O8": {
+      "sequence": [
+        "T1",
+        "P2",
+        "P1"
+      ],
+      "last_format": "paragraph",
+      "n": 50,
+      "n_table": 42,
+      "n_paragraph": 8,
+      "consistency_with_last": 0.16,
+      "consistency_ci95": [
+        0.083,
+        0.285
+      ]
+    }
+  },
+  "same_format_pair_swaps": {
+    "same_format_pair_P1P2_table_last": {
+      "orders": [
+        "O5",
+        "O6"
+      ],
+      "table_para_counts": [
+        [
+          15,
+          35
+        ],
+        [
+          11,
+          39
+        ]
+      ],
+      "fisher_p": 0.4945
+    },
+    "same_format_pair_P1P2_para_last": {
+      "orders": [
+        "O7",
+        "O8"
+      ],
+      "table_para_counts": [
+        [
+          41,
+          9
+        ],
+        [
+          42,
+          8
+        ]
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "diff_format_pair_position": {
+    "table_last_table_para": [
+      26,
+      74
+    ],
+    "para_last_table_para": [
+      83,
+      17
+    ],
+    "fisher_p": 0.0
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "model": "auto_model/urm",
+  "trials_per_cell": 10,
+  "per_order": {
+    "O1": {
+      "sequence": [
+        "T1",
+        "T2",
+        "P1"
+      ],
+      "last_format": "paragraph",
+      "n": 50,
+      "n_table": 46,
+      "n_paragraph": 4,
+      "consistency_with_last": 0.08,
+      "consistency_ci95": [
+        0.032,
+        0.188
+      ]
+    },
+    "O2": {
+      "sequence": [
+        "T2",
+        "T1",
+        "P1"
+      ],
+      "last_format": "paragraph",
+      "n": 50,
+      "n_table": 48,
+      "n_paragraph": 2,
+      "consistency_with_last": 0.04,
+      "consistency_ci95": [
+        0.011,
+        0.135
+      ]
+    },
+    "O3": {
+      "sequence": [
+        "P1",
+        "T1",
+        "T2"
+      ],
+      "last_format": "table",
+      "n": 50,
+      "n_table": 49,
+      "n_paragraph": 1,
+      "consistency_with_last": 0.98,
+      "consistency_ci95": [
+        0.895,
+        0.996
+      ]
+    },
+    "O4": {
+      "sequence": [
+        "P1",
+        "T2",
+        "T1"
+      ],
+      "last_format": "table",
+      "n": 50,
+      "n_table": 48,
+      "n_paragraph": 2,
+      "consistency_with_last": 0.96,
+      "consistency_ci95": [
+        0.865,
+        0.989
+      ]
+    }
+  },
+  "same_format_pair_swaps": {
+    "same_format_pair_T1T2_para_last": {
+      "orders": [
+        "O1",
+        "O2"
+      ],
+      "table_para_counts": [
+        [
+          46,
+          4
+        ],
+        [
+          48,
+          2
+        ]
+      ],
+      "fisher_p": 0.6777
+    },
+    "same_format_pair_T1T2_table_last": {
+      "orders": [
+        "O3",
+        "O4"
+      ],
+      "table_para_counts": [
+        [
+          49,
+          1
+        ],
+        [
+          48,
+          2
+        ]
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "diff_format_pair_position": {
+    "para_last_table_para": [
+      94,
+      6
+    ],
+    "table_last_table_para": [
+      97,
+      3
+    ],
+    "fisher_p": 0.497689
+  }
+}
