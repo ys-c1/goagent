@@ -14,15 +14,27 @@ import (
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
+	Doc      = model.Doc
+	Chunk    = model.Chunk
+	Hit      = model.Hit
+	Call     = model.Call
+	Result   = model.Result
+	Index    = retrieve.Index
 	Registry = tools.Registry
-	Context = prompt.Context
+	Tool     = tools.Tool
+	Batch    = model.Batch
+	Context  = prompt.Context
 )
+
+// NewRegistry 建工具注册表。
+func NewRegistry() *Registry { return tools.NewRegistry() }
+
+// Summarize 把逐项结果包装成批量结果（逐项状态 + 派生汇总状态）。
+func Summarize(rs []Result) Batch { return tools.Summarize(rs) }
+
+// RenderSummary / RenderItemized 是批量结果的两种序列化形态。
+func RenderSummary(b Batch) string  { return tools.RenderSummary(b) }
+func RenderItemized(b Batch) string { return tools.RenderItemized(b) }
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {

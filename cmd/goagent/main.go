@@ -38,4 +38,32 @@ func main() {
 
 	obj, err := api.ParseJSON("```json\n{\"answer\":\"ok\",\"cite\":[\"kb#1\"]}\n```")
 	fmt.Println("json=", obj, "err=", err)
+
+	// 批量工具：10 次调用、3 次失败。对比两种结果形态。
+	demoBatch()
+}
+
+func demoBatch() {
+	reg := api.NewRegistry()
+	_ = reg.Register(api.Tool{Name: "echo", Fn: func(arg string) (string, error) {
+		if arg == "bad" {
+			return "", fmt.Errorf("429 rate limited")
+		}
+		return "echo:" + arg, nil
+	}})
+	calls := make([]api.Call, 10)
+	for i := range calls {
+		calls[i] = api.Call{Tool: "echo", Arg: "ok"}
+	}
+	calls[2].Arg, calls[5].Arg, calls[8].Arg = "bad", "bad", "bad"
+	rs, err := reg.Orchestrate(calls, 20, nil)
+	if err != nil {
+		fmt.Println("orchestrate err=", err)
+		return
+	}
+	b := api.Summarize(rs)
+	fmt.Println("\n--- 汇总形态（丢逐项状态）---")
+	fmt.Println(api.RenderSummary(b))
+	fmt.Println("--- 逐项形态 ---")
+	fmt.Println(api.RenderItemized(b))
 }

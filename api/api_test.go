@@ -1,6 +1,14 @@
 package api
 
-import "testing"
+import (
+	"errors"
+	"strings"
+	"testing"
+
+	"goagent/internal/model"
+)
+
+var errBad = errors.New("429 rate limited")
 
 func TestChunkOverlap(t *testing.T) {
 	d := Doc{ID: "d", Text: "一二三四五六七八九十。甲乙丙丁戊己庚辛壬癸。"}
@@ -45,5 +53,46 @@ func TestStreamAndJSON(t *testing.T) {
 	obj, err := ParseJSON("```json\n{\"a\":1}\n```")
 	if err != nil || obj["a"] == nil {
 		t.Fatalf("结构化解析失败：%v %v", obj, err)
+	}
+}
+
+func TestBatchItemizedVsSummary(t *testing.T) {
+	reg := NewRegistry()
+	err := reg.Register(Tool{Name: "echo", Fn: func(arg string) (string, error) {
+		if arg == "bad" {
+			return "", errBad
+		}
+		return "ok", nil
+	}})
+	if err != nil {
+		t.Fatal(err)
+	}
+	calls := make([]Call, 10)
+	for i := range calls {
+		calls[i] = Call{Tool: "echo", Arg: "ok"}
+	}
+	calls[1], calls[4], calls[7] = Call{Tool: "echo", Arg: "bad"}, Call{Tool: "echo", Arg: "bad"}, Call{Tool: "echo", Arg: "bad"}
+	rs, err := reg.Orchestrate(calls, 10, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	b := Summarize(rs)
+	if b.Failed != 3 {
+		t.Fatalf("失败条数应为 3，实为 %d", b.Failed)
+	}
+	if b.Status != model.StatusPartial {
+		t.Fatalf("汇总状态应为 partial，实为 %s", b.Status)
+	}
+	sum := RenderSummary(b)
+	if strings.Contains(sum, "failed") || strings.Contains(sum, "echo") {
+		t.Fatalf("汇总形态不应暴露逐项信息：%s", sum)
+	}
+	item := RenderItemized(b)
+	if !strings.Contains(item, `"failed":3`) || !strings.Contains(item, `"status":"failed"`) {
+		t.Fatalf("逐项形态应包含失败状态：%s", item)
+	}
+	// 逐项形态点名了具体失败项。
+	if !strings.Contains(item, `"i":1,"tool":"echo","status":"failed"`) {
+		t.Fatalf("逐项形态应能定位第 1 项失败：%s", item)
 	}
 }
