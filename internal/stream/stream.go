@@ -71,3 +71,66 @@ func ExtractJSON(s string) (map[string]any, error) {
 	}
 	return out, nil
 }
+
+// JSONBuffer 是字符串/转义感知的增量 JSON 缓冲器。
+// 逐块 Feed，只在最外层括号（depth 归零）闭合时吐出一个完整对象，
+// 因此切点落在引号或转义中间不会产生非法前缀，解析次数等于对象数。
+// 代价：单个对象只有在闭合括号到达后才能被解析并派发工具调用。
+type JSONBuffer struct {
+	b       strings.Builder
+	inStr   bool
+	escaped bool
+	depth   int
+	started bool
+}
+
+// NewJSONBuffer 建缓冲器。
+func NewJSONBuffer() *JSONBuffer { return &JSONBuffer{} }
+
+// Feed 吃进一个增量块，返回本次块内闭合的 0..n 个完整 JSON 对象。
+// 不闭合的部分留在缓冲里等待后续块。
+func (jb *JSONBuffer) Feed(chunk string) []string {
+	var ready []string
+	for i := 0; i < len(chunk); i++ {
+		c := chunk[i]
+		jb.b.WriteByte(c)
+		if jb.inStr {
+			switch {
+			case jb.escaped:
+				jb.escaped = false
+			case c == '\\':
+				jb.escaped = true
+			case c == '"':
+				jb.inStr = false
+			}
+			continue
+		}
+		switch c {
+		case '"':
+			jb.inStr = true
+		case '{':
+			jb.depth++
+			jb.started = true
+		case '}':
+			jb.depth--
+			if jb.started && jb.depth == 0 {
+				ready = append(ready, jb.b.String())
+				jb.b.Reset()
+				jb.started = false
+			}
+		}
+	}
+	return ready
+}
+
+// Pending 返回尚未闭合的缓冲内容。
+func (jb *JSONBuffer) Pending() string { return jb.b.String() }
+
+// ParseReady 解析 Feed 吐出的完整对象，供工具编排直接消费。
+func ParseReady(obj string) (map[string]any, error) {
+	var out map[string]any
+	if err := json.Unmarshal([]byte(obj), &out); err != nil {
+		return nil, err
+	}
+	return out, nil
+}
