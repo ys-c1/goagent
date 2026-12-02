@@ -1,0 +1,5 @@
+group,tool,business,ttl_sec,pooled_orders,stale_errors,error_rate_pct,eps_pct,deviation_pp,relative_deviation_pct,over_range,rate_over_eps,ttl_over_tmax_pct,upstream_calls,cache_hits,hit_rate_pct,pooled_cost_yuan,mean_cost_per_window_yuan,mean_latency_ms,canon_p50_ms,canon_p95_ms,canon_p99_ms,max_age_ms,mean_age_ms,errors_per_window_mean,errors_per_window_sd,audit_all_pass
+G1,inventory.realtime_stock,下单前实时可售校验（强新鲜档）,10,1153548,387,0.0335,1,-0.966,-96.6,false,false,-90.1,22647,1130901,98.037,45.294,0.3539,4.822,2,3,129,9999,4899.29,3.02,9.35,true
+G2,inventory.stock_query,常规库存查询（缓存档）,60,1153548,3378,0.2928,1,-0.707,-70.7,false,false,-40.3,3840,1149708,99.667,3.84,0.03,2.349,2,3,3,59999,29814.95,26.39,70.9,true
+G3,inventory.warehouse_snapshot,仓级库存快照（慢变档）,300,1153548,13859,1.2014,1,0.201,20.1,true,true,198.5,768,1152780,99.933,0.6144,0.0048,2.137,2,3,3,299999,149754.5,108.27,310.73,true
+G4,inventory.stock_snapshot,库存总览快照（事故工具，旧配置即十分钟缓存）,600,1153548,30368,2.6326,1,1.633,163.3,true,true,497,384,1153164,99.967,0.384,0.003,2.057,2,3,3,599999,299821.63,237.25,656.98,true

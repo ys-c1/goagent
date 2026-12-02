@@ -1,0 +1,3 @@
+group,policy,ttl_ms,pooled_orders,stale_errors,error_rate_pct,deviation_vs_eps_pp,relative_deviation_pct,upstream_calls,cache_hits,pooled_cost_yuan,mean_cost_per_window_yuan,mean_latency_ms,canon_p95_ms,canon_p99_ms,max_age_ms,mean_age_ms,errors_per_window_mean,errors_per_window_sd,audit_all_pass
+BASE-LEGACY,legacy_none_marker,600000,1153548,72726,6.3045,5.305,530.5,128,1153420,0.128,0.001,2.019,3,3,1799968,900239.72,568.17,1600.79,true
+BASE-ALWAYS,always_refresh,600000,1153548,13,0.0011,-0.999,-99.9,1153548,0,1153.548,9.0121,171.963,353,367,0,0,0.1,0.35,true
