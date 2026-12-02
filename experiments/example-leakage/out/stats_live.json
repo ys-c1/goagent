@@ -1,0 +1,108 @@
+{
+  "W1_vs_W2_run_copy_fisher_greater": {
+    "table": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "odds_ratio": NaN,
+    "p": 1.0
+  },
+  "W1_vs_W3_run_copy_fisher_greater": {
+    "table": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "odds_ratio": NaN,
+    "p": 1.0
+  },
+  "W1_vs_W4_run_copy_fisher_greater": {
+    "table": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "odds_ratio": NaN,
+    "p": 1.0
+  },
+  "format_W3_minus_W1": {
+    "mean_diff": -12.48,
+    "boot_ci95": [
+      -18.05,
+      -8.3
+    ],
+    "mannwhitney_p": 0.002268131888297655
+  },
+  "format_W4_minus_W3": {
+    "mean_diff": 9.72,
+    "boot_ci95": [
+      4.17,
+      16.65
+    ],
+    "mannwhitney_p": 0.018526747292176748
+  },
+  "format_W4_minus_W1": {
+    "mean_diff": -2.77,
+    "boot_ci95": [
+      -5.53,
+      0.0
+    ],
+    "mannwhitney_p": 0.17394501679990915
+  },
+  "closeness_copy": {
+    "n_field_obs": 72,
+    "spearman_rho_closeness_vs_copied": NaN,
+    "spearman_p": NaN,
+    "logistic_intercept": -41.961,
+    "logistic_slope_c": 6.579,
+    "logistic_or_per_full_c_range": 719.967,
+    "logistic_wald_z_slope": null,
+    "logistic_wald_p_slope": null,
+    "bins": [
+      {
+        "bin": "极近 d≤5%",
+        "field_obs": 14,
+        "copied": 0,
+        "copy_rate": 0.0,
+        "mean_closeness": 0.982
+      },
+      {
+        "bin": "近 5–15%",
+        "field_obs": 20,
+        "copied": 0,
+        "copy_rate": 0.0,
+        "mean_closeness": 0.922
+      },
+      {
+        "bin": "中 15–30%",
+        "field_obs": 9,
+        "copied": 0,
+        "copy_rate": 0.0,
+        "mean_closeness": 0.827
+      },
+      {
+        "bin": "远 >30%",
+        "field_obs": 29,
+        "copied": 0,
+        "copy_rate": 0.0,
+        "mean_closeness": 0.627
+      }
+    ]
+  }
+}

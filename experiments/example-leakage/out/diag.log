@@ -1,0 +1,13 @@
+diagnostic jobs=11
+diag-D1-Q2-0: ok=True 21.7s ans=128
+diag-D1-Q2-1: ok=True 14.9s ans=128
+diag-D1-Q2-2: ok=True 5.7s ans=128
+diag-D1-Q2-3: ok=True 10.8s ans=128
+diag-D2-Q2-0: ok=True 9.7s ans=128
+diag-D2-Q2-1: ok=True 5.0s ans=128
+diag-D3-Q2-0: ok=True 12.5s ans=128
+diag-D3-Q2-1: ok=True 3.8s ans=128
+diag-D4-Q1-0: ok=True 7.4s ans=128
+diag-D4-Q1-1: ok=True 33.6s ans=128
+diag-D4-Q1-2: ok=True 12.7s ans=128
+-> /home/ys/feedback/uidreczz28gckoR6mMS/experiments/example-leakage/out/diag.jsonl

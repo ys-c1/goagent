@@ -1,0 +1,19 @@
+{
+  "seed": 20261203,
+  "replicates_per_cell": 24,
+  "p_floor": 0.012,
+  "p_ceiling": 0.2,
+  "gamma": 2.0,
+  "susceptibility_range": [
+    0.8,
+    1.2
+  ],
+  "nearest_source_prob": 0.75,
+  "w3_annotation_suffix_prob": 1.0,
+  "w3_aov_integer_prob": 0.42857142857142855,
+  "w3_comma_strip_prob": 0.14285714285714285,
+  "w4_annotation_leak_prob": 0.2857142857142857,
+  "w4_defect_prob": 0.0,
+  "calibration_source": "out/pilot.jsonl + out/results.jsonl（22 条真实网关记录）",
+  "regime_note": "代表事故所示的、缺少强接地校验的生产模型 regime；Track1 实测本环境旗舰模型为零事件"
+}

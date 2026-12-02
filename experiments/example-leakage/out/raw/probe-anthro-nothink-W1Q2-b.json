@@ -1,0 +1,19 @@
+{
+  "content": [
+    {
+      "text": "【经营摘要】银泰社区店 · 2026年9月\n销售额：142,600 元\n订单数：1,592 单\n客单价：89.57 元\n退款金额：3,890 元\n退款率：2.73%\n复购率：33.1%\n结论：本月退款金额三千八百九十元，退款率约2.73%，退款水平一般。",
+      "type": "text"
+    }
+  ],
+  "id": "2026120300414160A6345CA7C5D3266FD5",
+  "model": "auto_model/urm",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_read_input_tokens": 0,
+    "input_tokens": 993,
+    "output_tokens": 106
+  }
+}

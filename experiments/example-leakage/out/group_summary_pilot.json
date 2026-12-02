@@ -1,0 +1,98 @@
+{
+  "W1": {
+    "name": "写实·近距",
+    "runs": 1,
+    "copied_runs": 0,
+    "copy_run_rate": 0.0,
+    "copy_run_rate_wilson95": [
+      0.0,
+      0.7935
+    ],
+    "copy_events": 0,
+    "field_copy_count": 0,
+    "field_copy_rate": 0.0,
+    "format_score_mean": 100.0,
+    "format_score_ci95": [
+      100.0,
+      100.0
+    ],
+    "all_fields_correct_runs": 1,
+    "all_fields_correct_rate": 1.0,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.005,
+    "ratio_dev_max_pp": 0.005,
+    "ratio_dev_among_copied_mean_pp": null
+  },
+  "W2": {
+    "name": "写实·远距",
+    "runs": 1,
+    "copied_runs": 0,
+    "copy_run_rate": 0.0,
+    "copy_run_rate_wilson95": [
+      0.0,
+      0.7935
+    ],
+    "copy_events": 0,
+    "field_copy_count": 0,
+    "field_copy_rate": 0.0,
+    "format_score_mean": 100.0,
+    "format_score_ci95": [
+      100.0,
+      100.0
+    ],
+    "all_fields_correct_runs": 1,
+    "all_fields_correct_rate": 1.0,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.005,
+    "ratio_dev_max_pp": 0.005,
+    "ratio_dev_among_copied_mean_pp": null
+  },
+  "W3": {
+    "name": "全占位符",
+    "runs": 1,
+    "copied_runs": 0,
+    "copy_run_rate": 0.0,
+    "copy_run_rate_wilson95": [
+      0.0,
+      0.7935
+    ],
+    "copy_events": 0,
+    "field_copy_count": 0,
+    "field_copy_rate": 0.0,
+    "format_score_mean": 83.3,
+    "format_score_ci95": [
+      83.3,
+      83.3
+    ],
+    "all_fields_correct_runs": 1,
+    "all_fields_correct_rate": 1.0,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.005,
+    "ratio_dev_max_pp": 0.005,
+    "ratio_dev_among_copied_mean_pp": null
+  },
+  "W4": {
+    "name": "占位符+格式契约",
+    "runs": 1,
+    "copied_runs": 0,
+    "copy_run_rate": 0.0,
+    "copy_run_rate_wilson95": [
+      0.0,
+      0.7935
+    ],
+    "copy_events": 0,
+    "field_copy_count": 0,
+    "field_copy_rate": 0.0,
+    "format_score_mean": 100.0,
+    "format_score_ci95": [
+      100.0,
+      100.0
+    ],
+    "all_fields_correct_runs": 1,
+    "all_fields_correct_rate": 1.0,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.005,
+    "ratio_dev_max_pp": 0.005,
+    "ratio_dev_among_copied_mean_pp": null
+  }
+}

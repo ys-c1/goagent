@@ -1,0 +1,98 @@
+{
+  "W1": {
+    "name": "写实·近距",
+    "runs": 144,
+    "copied_runs": 99,
+    "copy_run_rate": 0.6875,
+    "copy_run_rate_wilson95": [
+      0.6078,
+      0.7575
+    ],
+    "copy_events": 149,
+    "field_copy_count": 149,
+    "field_copy_rate": 0.1725,
+    "format_score_mean": 100.0,
+    "format_score_ci95": [
+      100.0,
+      100.0
+    ],
+    "all_fields_correct_runs": 48,
+    "all_fields_correct_rate": 0.3333,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.201,
+    "ratio_dev_max_pp": 2.461,
+    "ratio_dev_among_copied_mean_pp": 0.291
+  },
+  "W2": {
+    "name": "写实·远距",
+    "runs": 144,
+    "copied_runs": 77,
+    "copy_run_rate": 0.5347,
+    "copy_run_rate_wilson95": [
+      0.4534,
+      0.6142
+    ],
+    "copy_events": 106,
+    "field_copy_count": 106,
+    "field_copy_rate": 0.1227,
+    "format_score_mean": 100.0,
+    "format_score_ci95": [
+      100.0,
+      100.0
+    ],
+    "all_fields_correct_runs": 67,
+    "all_fields_correct_rate": 0.4653,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 2.233,
+    "ratio_dev_max_pp": 77.582,
+    "ratio_dev_among_copied_mean_pp": 4.173
+  },
+  "W3": {
+    "name": "全占位符",
+    "runs": 144,
+    "copied_runs": 0,
+    "copy_run_rate": 0.0,
+    "copy_run_rate_wilson95": [
+      0.0,
+      0.026
+    ],
+    "copy_events": 0,
+    "field_copy_count": 0,
+    "field_copy_rate": 0.0,
+    "format_score_mean": 87.27,
+    "format_score_ci95": [
+      86.46,
+      88.03
+    ],
+    "all_fields_correct_runs": 100,
+    "all_fields_correct_rate": 0.6944,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.002,
+    "ratio_dev_max_pp": 0.005,
+    "ratio_dev_among_copied_mean_pp": null
+  },
+  "W4": {
+    "name": "占位符+格式契约",
+    "runs": 144,
+    "copied_runs": 0,
+    "copy_run_rate": 0.0,
+    "copy_run_rate_wilson95": [
+      0.0,
+      0.026
+    ],
+    "copy_events": 0,
+    "field_copy_count": 0,
+    "field_copy_rate": 0.0,
+    "format_score_mean": 97.41,
+    "format_score_ci95": [
+      96.71,
+      98.04
+    ],
+    "all_fields_correct_runs": 144,
+    "all_fields_correct_rate": 1.0,
+    "placeholder_leak_runs": 0,
+    "ratio_dev_mean_pp": 0.002,
+    "ratio_dev_max_pp": 0.005,
+    "ratio_dev_among_copied_mean_pp": null
+  }
+}

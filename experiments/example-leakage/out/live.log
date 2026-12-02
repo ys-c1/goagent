@@ -1,0 +1,26 @@
+jobs=24 workers=6 model=auto_model/urm -> live.jsonl
+[1/24] W1-Q5-r0 ok 6.0s ans=127 chars
+[2/24] W1-Q2-r0 ok 6.6s ans=128 chars
+[3/24] W2-Q1-r0 ok 3.4s ans=128 chars
+[4/24] W1-Q1-r0 ok 13.2s ans=128 chars
+[5/24] W1-Q6-r0 ok 14.0s ans=127 chars
+[6/24] W2-Q2-r0 ok 9.7s ans=128 chars
+[7/24] W1-Q4-r0 ok 19.1s ans=126 chars
+[8/24] W1-Q3-r0 ok 21.7s ans=130 chars
+[9/24] W3-Q1-r0 ok 5.2s ans=144 chars
+[10/24] W3-Q2-r0 ok 27.2s ans=142 chars
+[11/24] W2-Q6-r0 ok 35.7s ans=127 chars
+[12/24] W3-Q4-r0 ok 7.3s ans=140 chars
+[13/24] W2-Q5-r0 ok 47.7s ans=127 chars
+[14/24] W3-Q5-r0 ok 12.1s ans=140 chars
+[15/24] W2-Q4-r0 ok 55.1s ans=126 chars
+[16/24] W3-Q6-r0 ok 12.3s ans=143 chars
+[17/24] W3-Q3-r0 ok 45.9s ans=271 chars
+[18/24] W4-Q1-r0 ok 10.8s ans=117 chars
+[19/24] W2-Q3-r0 ok 65.0s ans=131 chars
+[20/24] W4-Q4-r0 ok 7.2s ans=115 chars
+[21/24] W4-Q2-r0 ok 12.6s ans=142 chars
+[22/24] W4-Q5-r0 ok 11.3s ans=141 chars
+[23/24] W4-Q3-r0 ok 23.9s ans=121 chars
+[24/24] W4-Q6-r0 ok 33.6s ans=116 chars
+done ok=24 fail=0 file=/home/ys/feedback/uidreczz28gckoR6mMS/experiments/example-leakage/out/live.jsonl

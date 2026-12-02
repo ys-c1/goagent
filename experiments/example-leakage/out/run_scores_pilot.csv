@@ -1,0 +1,5 @@
+﻿run_id,variant,query_id,repeat,copied_run,copied_fields,n_events,format_score,all_fields_correct,placeholder_leak,ans_refund_rate,true_refund_rate_exact,ratio_dev_pp,latency_s
+W2-Q1-r0,W2,Q1,0,0,,0,100.0,1,0,1.15,1.1453,0.005,5.9
+W4-Q1-r0,W4,Q1,0,0,,0,100.0,1,0,1.15,1.1453,0.005,14.9
+W1-Q1-r0,W1,Q1,0,0,,0,100.0,1,0,1.15,1.1453,0.005,37.4
+W3-Q1-r0,W3,Q1,0,0,,0,83.3,1,0,1.15,1.1453,0.005,41.7

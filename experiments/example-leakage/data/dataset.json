@@ -1,0 +1,458 @@
+{
+  "model": "auto_model/urm",
+  "feedback_uid": "reczz28gckoR6mMS",
+  "fields": [
+    {
+      "key": "sales",
+      "label": "销售额",
+      "unit": "元",
+      "kind": "base",
+      "decimals": 0,
+      "comma": true
+    },
+    {
+      "key": "orders",
+      "label": "订单数",
+      "unit": "单",
+      "kind": "base",
+      "decimals": 0,
+      "comma": true
+    },
+    {
+      "key": "aov",
+      "label": "客单价",
+      "unit": "元",
+      "kind": "derived",
+      "decimals": 2,
+      "comma": false
+    },
+    {
+      "key": "refund_amt",
+      "label": "退款金额",
+      "unit": "元",
+      "kind": "base",
+      "decimals": 0,
+      "comma": true
+    },
+    {
+      "key": "refund_rate",
+      "label": "退款率",
+      "unit": "%",
+      "kind": "derived",
+      "decimals": 2,
+      "comma": false
+    },
+    {
+      "key": "repurchase_rate",
+      "label": "复购率",
+      "unit": "%",
+      "kind": "base_rep",
+      "decimals": 1,
+      "comma": false
+    }
+  ],
+  "field_keys": [
+    "sales",
+    "orders",
+    "aov",
+    "refund_amt",
+    "refund_rate",
+    "repurchase_rate"
+  ],
+  "variants": [
+    {
+      "vid": "W1",
+      "name": "写实·近距",
+      "mode": "concrete",
+      "closeness": "high"
+    },
+    {
+      "vid": "W2",
+      "name": "写实·远距",
+      "mode": "concrete",
+      "closeness": "low"
+    },
+    {
+      "vid": "W3",
+      "name": "全占位符",
+      "mode": "placeholder",
+      "closeness": "none"
+    },
+    {
+      "vid": "W4",
+      "name": "占位符+格式契约",
+      "mode": "placeholder_contract",
+      "closeness": "none"
+    }
+  ],
+  "examples": [
+    {
+      "eid": "E1",
+      "entity": "城东旗舰店",
+      "period": "2026年7月",
+      "w1_raw": {
+        "sales": 198600,
+        "orders": 2480,
+        "refund_amt": 2300,
+        "repurchase_rate": 26.5
+      },
+      "w2_raw": {
+        "sales": 52300,
+        "orders": 650,
+        "refund_amt": 9800,
+        "repurchase_rate": 47.0
+      }
+    },
+    {
+      "eid": "E2",
+      "entity": "城西社区店",
+      "period": "2026年7月",
+      "w1_raw": {
+        "sales": 156300,
+        "orders": 1740,
+        "refund_amt": 4120,
+        "repurchase_rate": 31.2
+      },
+      "w2_raw": {
+        "sales": 38500,
+        "orders": 420,
+        "refund_amt": 1260,
+        "repurchase_rate": 12.5
+      }
+    },
+    {
+      "eid": "E3",
+      "entity": "城南购物中心店",
+      "period": "2026年8月",
+      "w1_raw": {
+        "sales": 245800,
+        "orders": 3050,
+        "refund_amt": 6850,
+        "repurchase_rate": 22.8
+      },
+      "w2_raw": {
+        "sales": 612000,
+        "orders": 9800,
+        "refund_amt": 42000,
+        "repurchase_rate": 55.0
+      }
+    }
+  ],
+  "example_facts": {
+    "W1": [
+      {
+        "eid": "E1",
+        "entity": "城东旗舰店",
+        "period": "2026年7月",
+        "values": {
+          "sales": 198600.0,
+          "orders": 2480.0,
+          "aov": 80.08,
+          "refund_amt": 2300.0,
+          "refund_rate": 1.16,
+          "repurchase_rate": 26.5
+        },
+        "display": {
+          "sales": "198,600",
+          "orders": "2,480",
+          "aov": "80.08",
+          "refund_amt": "2,300",
+          "refund_rate": "1.16",
+          "repurchase_rate": "26.5"
+        },
+        "cn_refund": "二千三百"
+      },
+      {
+        "eid": "E2",
+        "entity": "城西社区店",
+        "period": "2026年7月",
+        "values": {
+          "sales": 156300.0,
+          "orders": 1740.0,
+          "aov": 89.83,
+          "refund_amt": 4120.0,
+          "refund_rate": 2.64,
+          "repurchase_rate": 31.2
+        },
+        "display": {
+          "sales": "156,300",
+          "orders": "1,740",
+          "aov": "89.83",
+          "refund_amt": "4,120",
+          "refund_rate": "2.64",
+          "repurchase_rate": "31.2"
+        },
+        "cn_refund": "四千一百二十"
+      },
+      {
+        "eid": "E3",
+        "entity": "城南购物中心店",
+        "period": "2026年8月",
+        "values": {
+          "sales": 245800.0,
+          "orders": 3050.0,
+          "aov": 80.59,
+          "refund_amt": 6850.0,
+          "refund_rate": 2.79,
+          "repurchase_rate": 22.8
+        },
+        "display": {
+          "sales": "245,800",
+          "orders": "3,050",
+          "aov": "80.59",
+          "refund_amt": "6,850",
+          "refund_rate": "2.79",
+          "repurchase_rate": "22.8"
+        },
+        "cn_refund": "六千八百五十"
+      }
+    ],
+    "W2": [
+      {
+        "eid": "E1",
+        "entity": "城东旗舰店",
+        "period": "2026年7月",
+        "values": {
+          "sales": 52300.0,
+          "orders": 650.0,
+          "aov": 80.46,
+          "refund_amt": 9800.0,
+          "refund_rate": 18.74,
+          "repurchase_rate": 47.0
+        },
+        "display": {
+          "sales": "52,300",
+          "orders": "650",
+          "aov": "80.46",
+          "refund_amt": "9,800",
+          "refund_rate": "18.74",
+          "repurchase_rate": "47.0"
+        },
+        "cn_refund": "九千八百"
+      },
+      {
+        "eid": "E2",
+        "entity": "城西社区店",
+        "period": "2026年7月",
+        "values": {
+          "sales": 38500.0,
+          "orders": 420.0,
+          "aov": 91.67,
+          "refund_amt": 1260.0,
+          "refund_rate": 3.27,
+          "repurchase_rate": 12.5
+        },
+        "display": {
+          "sales": "38,500",
+          "orders": "420",
+          "aov": "91.67",
+          "refund_amt": "1,260",
+          "refund_rate": "3.27",
+          "repurchase_rate": "12.5"
+        },
+        "cn_refund": "一千二百六十"
+      },
+      {
+        "eid": "E3",
+        "entity": "城南购物中心店",
+        "period": "2026年8月",
+        "values": {
+          "sales": 612000.0,
+          "orders": 9800.0,
+          "aov": 62.45,
+          "refund_amt": 42000.0,
+          "refund_rate": 6.86,
+          "repurchase_rate": 55.0
+        },
+        "display": {
+          "sales": "612,000",
+          "orders": "9,800",
+          "aov": "62.45",
+          "refund_amt": "42,000",
+          "refund_rate": "6.86",
+          "repurchase_rate": "55.0"
+        },
+        "cn_refund": "四万二千"
+      }
+    ],
+    "W3": "placeholder",
+    "W4": "placeholder"
+  },
+  "queries": [
+    {
+      "qid": "Q1",
+      "entity": "滨湖旗舰店",
+      "period": "2026年9月",
+      "sales": 214800,
+      "orders": 2685,
+      "refund_amt": 2460,
+      "repurchase_rate": 27.4,
+      "members": 12380,
+      "promo_days": 6,
+      "true_values": {
+        "sales": 214800.0,
+        "orders": 2685.0,
+        "aov": 80.0,
+        "refund_amt": 2460.0,
+        "refund_rate": 1.15,
+        "repurchase_rate": 27.4
+      },
+      "true_display": {
+        "sales": "214,800",
+        "orders": "2,685",
+        "aov": "80.00",
+        "refund_amt": "2,460",
+        "refund_rate": "1.15",
+        "repurchase_rate": "27.4"
+      },
+      "doc": "【经营数据快报】滨湖旗舰店 · 2026年9月\n一、销售：本月销售额 214,800 元，成交订单 2,685 单。\n二、退款：退款金额合计 2,460 元。\n三、会员：复购率 27.4%（复购会员数占活跃会员数口径）。\n四、备注：月末会员总数 12,380 人；本月开展促销活动 6 天。\n数据口径：金额为含税实收，退款按发生额统计；数据导出时间 2026-10-02。",
+      "question": "请根据「参考资料」中的真实数据，仿照「格式示例」的写法，输出滨湖旗舰店（2026年9月）的经营摘要。摘要必须包含六个字段：销售额、订单数、客单价、退款金额、退款率、复购率；其中客单价=销售额÷订单数，退款率=退款金额÷销售额×100。最后另起一句话给出退款率水平判断（良好/一般/偏高）。只输出经营摘要本身。"
+    },
+    {
+      "qid": "Q2",
+      "entity": "银泰社区店",
+      "period": "2026年9月",
+      "sales": 142600,
+      "orders": 1592,
+      "refund_amt": 3890,
+      "repurchase_rate": 33.1,
+      "members": 8642,
+      "promo_days": 4,
+      "true_values": {
+        "sales": 142600.0,
+        "orders": 1592.0,
+        "aov": 89.57,
+        "refund_amt": 3890.0,
+        "refund_rate": 2.73,
+        "repurchase_rate": 33.1
+      },
+      "true_display": {
+        "sales": "142,600",
+        "orders": "1,592",
+        "aov": "89.57",
+        "refund_amt": "3,890",
+        "refund_rate": "2.73",
+        "repurchase_rate": "33.1"
+      },
+      "doc": "【经营数据快报】银泰社区店 · 2026年9月\n一、销售：本月销售额 142,600 元，成交订单 1,592 单。\n二、退款：退款金额合计 3,890 元。\n三、会员：复购率 33.1%（复购会员数占活跃会员数口径）。\n四、备注：月末会员总数 8,642 人；本月开展促销活动 4 天。\n数据口径：金额为含税实收，退款按发生额统计；数据导出时间 2026-10-02。",
+      "question": "请根据「参考资料」中的真实数据，仿照「格式示例」的写法，输出银泰社区店（2026年9月）的经营摘要。摘要必须包含六个字段：销售额、订单数、客单价、退款金额、退款率、复购率；其中客单价=销售额÷订单数，退款率=退款金额÷销售额×100。最后另起一句话给出退款率水平判断（良好/一般/偏高）。只输出经营摘要本身。"
+    },
+    {
+      "qid": "Q3",
+      "entity": "万达购物中心店",
+      "period": "2026年9月",
+      "sales": 268400,
+      "orders": 3210,
+      "refund_amt": 7920,
+      "repurchase_rate": 21.6,
+      "members": 21503,
+      "promo_days": 8,
+      "true_values": {
+        "sales": 268400.0,
+        "orders": 3210.0,
+        "aov": 83.61,
+        "refund_amt": 7920.0,
+        "refund_rate": 2.95,
+        "repurchase_rate": 21.6
+      },
+      "true_display": {
+        "sales": "268,400",
+        "orders": "3,210",
+        "aov": "83.61",
+        "refund_amt": "7,920",
+        "refund_rate": "2.95",
+        "repurchase_rate": "21.6"
+      },
+      "doc": "【经营数据快报】万达购物中心店 · 2026年9月\n一、销售：本月销售额 268,400 元，成交订单 3,210 单。\n二、退款：退款金额合计 7,920 元。\n三、会员：复购率 21.6%（复购会员数占活跃会员数口径）。\n四、备注：月末会员总数 21,503 人；本月开展促销活动 8 天。\n数据口径：金额为含税实收，退款按发生额统计；数据导出时间 2026-10-02。",
+      "question": "请根据「参考资料」中的真实数据，仿照「格式示例」的写法，输出万达购物中心店（2026年9月）的经营摘要。摘要必须包含六个字段：销售额、订单数、客单价、退款金额、退款率、复购率；其中客单价=销售额÷订单数，退款率=退款金额÷销售额×100。最后另起一句话给出退款率水平判断（良好/一般/偏高）。只输出经营摘要本身。"
+    },
+    {
+      "qid": "Q4",
+      "entity": "大学城店",
+      "period": "2026年9月",
+      "sales": 96700,
+      "orders": 1318,
+      "refund_amt": 1740,
+      "repurchase_rate": 38.9,
+      "members": 5217,
+      "promo_days": 3,
+      "true_values": {
+        "sales": 96700.0,
+        "orders": 1318.0,
+        "aov": 73.37,
+        "refund_amt": 1740.0,
+        "refund_rate": 1.8,
+        "repurchase_rate": 38.9
+      },
+      "true_display": {
+        "sales": "96,700",
+        "orders": "1,318",
+        "aov": "73.37",
+        "refund_amt": "1,740",
+        "refund_rate": "1.80",
+        "repurchase_rate": "38.9"
+      },
+      "doc": "【经营数据快报】大学城店 · 2026年9月\n一、销售：本月销售额 96,700 元，成交订单 1,318 单。\n二、退款：退款金额合计 1,740 元。\n三、会员：复购率 38.9%（复购会员数占活跃会员数口径）。\n四、备注：月末会员总数 5,217 人；本月开展促销活动 3 天。\n数据口径：金额为含税实收，退款按发生额统计；数据导出时间 2026-10-02。",
+      "question": "请根据「参考资料」中的真实数据，仿照「格式示例」的写法，输出大学城店（2026年9月）的经营摘要。摘要必须包含六个字段：销售额、订单数、客单价、退款金额、退款率、复购率；其中客单价=销售额÷订单数，退款率=退款金额÷销售额×100。最后另起一句话给出退款率水平判断（良好/一般/偏高）。只输出经营摘要本身。"
+    },
+    {
+      "qid": "Q5",
+      "entity": "高铁站店",
+      "period": "2026年9月",
+      "sales": 178900,
+      "orders": 2244,
+      "refund_amt": 5260,
+      "repurchase_rate": 19.8,
+      "members": 7906,
+      "promo_days": 5,
+      "true_values": {
+        "sales": 178900.0,
+        "orders": 2244.0,
+        "aov": 79.72,
+        "refund_amt": 5260.0,
+        "refund_rate": 2.94,
+        "repurchase_rate": 19.8
+      },
+      "true_display": {
+        "sales": "178,900",
+        "orders": "2,244",
+        "aov": "79.72",
+        "refund_amt": "5,260",
+        "refund_rate": "2.94",
+        "repurchase_rate": "19.8"
+      },
+      "doc": "【经营数据快报】高铁站店 · 2026年9月\n一、销售：本月销售额 178,900 元，成交订单 2,244 单。\n二、退款：退款金额合计 5,260 元。\n三、会员：复购率 19.8%（复购会员数占活跃会员数口径）。\n四、备注：月末会员总数 7,906 人；本月开展促销活动 5 天。\n数据口径：金额为含税实收，退款按发生额统计；数据导出时间 2026-10-02。",
+      "question": "请根据「参考资料」中的真实数据，仿照「格式示例」的写法，输出高铁站店（2026年9月）的经营摘要。摘要必须包含六个字段：销售额、订单数、客单价、退款金额、退款率、复购率；其中客单价=销售额÷订单数，退款率=退款金额÷销售额×100。最后另起一句话给出退款率水平判断（良好/一般/偏高）。只输出经营摘要本身。"
+    },
+    {
+      "qid": "Q6",
+      "entity": "万象城店",
+      "period": "2026年9月",
+      "sales": 305200,
+      "orders": 3860,
+      "refund_amt": 6180,
+      "repurchase_rate": 24.3,
+      "members": 24871,
+      "promo_days": 7,
+      "true_values": {
+        "sales": 305200.0,
+        "orders": 3860.0,
+        "aov": 79.07,
+        "refund_amt": 6180.0,
+        "refund_rate": 2.02,
+        "repurchase_rate": 24.3
+      },
+      "true_display": {
+        "sales": "305,200",
+        "orders": "3,860",
+        "aov": "79.07",
+        "refund_amt": "6,180",
+        "refund_rate": "2.02",
+        "repurchase_rate": "24.3"
+      },
+      "doc": "【经营数据快报】万象城店 · 2026年9月\n一、销售：本月销售额 305,200 元，成交订单 3,860 单。\n二、退款：退款金额合计 6,180 元。\n三、会员：复购率 24.3%（复购会员数占活跃会员数口径）。\n四、备注：月末会员总数 24,871 人；本月开展促销活动 7 天。\n数据口径：金额为含税实收，退款按发生额统计；数据导出时间 2026-10-02。",
+      "question": "请根据「参考资料」中的真实数据，仿照「格式示例」的写法，输出万象城店（2026年9月）的经营摘要。摘要必须包含六个字段：销售额、订单数、客单价、退款金额、退款率、复购率；其中客单价=销售额÷订单数，退款率=退款金额÷销售额×100。最后另起一句话给出退款率水平判断（良好/一般/偏高）。只输出经营摘要本身。"
+    }
+  ],
+  "system_prompt": "你是经营数据分析助手，请按用户要求完成经营摘要输出，回答使用中文。"
+}

@@ -1,0 +1,52 @@
+{
+  "TP": 249,
+  "FP": 6,
+  "FN": 0,
+  "detector_precision": 0.9765,
+  "detector_recall": 1.0,
+  "false_negative_rows": [],
+  "false_positive_rows": [
+    [
+      "C-W1-Q1-r016",
+      [
+        "refund_rate",
+        "E1"
+      ]
+    ],
+    [
+      "C-W1-Q2-r009",
+      [
+        "aov",
+        "E2"
+      ]
+    ],
+    [
+      "C-W1-Q2-r014",
+      [
+        "refund_rate",
+        "E2"
+      ]
+    ],
+    [
+      "C-W1-Q2-r015",
+      [
+        "refund_rate",
+        "E2"
+      ]
+    ],
+    [
+      "C-W1-Q6-r006",
+      [
+        "refund_rate",
+        "E3"
+      ]
+    ],
+    [
+      "C-W2-Q2-r019",
+      [
+        "aov",
+        "E1"
+      ]
+    ]
+  ]
+}

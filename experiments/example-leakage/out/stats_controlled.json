@@ -1,0 +1,108 @@
+{
+  "W1_vs_W2_run_copy_fisher_greater": {
+    "table": [
+      [
+        99,
+        45
+      ],
+      [
+        77,
+        67
+      ]
+    ],
+    "odds_ratio": 1.914,
+    "p": 0.005492032804471053
+  },
+  "W1_vs_W3_run_copy_fisher_greater": {
+    "table": [
+      [
+        99,
+        45
+      ],
+      [
+        0,
+        144
+      ]
+    ],
+    "odds_ratio": Infinity,
+    "p": 3.2847537621430036e-42
+  },
+  "W1_vs_W4_run_copy_fisher_greater": {
+    "table": [
+      [
+        99,
+        45
+      ],
+      [
+        0,
+        144
+      ]
+    ],
+    "odds_ratio": Infinity,
+    "p": 3.2847537621430036e-42
+  },
+  "format_W3_minus_W1": {
+    "mean_diff": -12.73,
+    "boot_ci95": [
+      -13.54,
+      -11.91
+    ],
+    "mannwhitney_p": 3.593644473284612e-57
+  },
+  "format_W4_minus_W3": {
+    "mean_diff": 10.13,
+    "boot_ci95": [
+      9.09,
+      11.12
+    ],
+    "mannwhitney_p": 3.848475729422276e-39
+  },
+  "format_W4_minus_W1": {
+    "mean_diff": -2.59,
+    "boot_ci95": [
+      -3.29,
+      -1.96
+    ],
+    "mannwhitney_p": 3.119105999628293e-13
+  },
+  "closeness_copy": {
+    "n_field_obs": 1728,
+    "spearman_rho_closeness_vs_copied": 0.131,
+    "spearman_p": 4.629484736873771e-08,
+    "logistic_intercept": -3.769,
+    "logistic_slope_c": 2.444,
+    "logistic_or_per_full_c_range": 11.516,
+    "logistic_wald_z_slope": 5.167,
+    "logistic_wald_p_slope": 2.381051267263956e-07,
+    "bins": [
+      {
+        "bin": "极近 d≤5%",
+        "field_obs": 336,
+        "copied": 72,
+        "copy_rate": 0.2143,
+        "mean_closeness": 0.982
+      },
+      {
+        "bin": "近 5–15%",
+        "field_obs": 480,
+        "copied": 79,
+        "copy_rate": 0.1646,
+        "mean_closeness": 0.922
+      },
+      {
+        "bin": "中 15–30%",
+        "field_obs": 216,
+        "copied": 35,
+        "copy_rate": 0.162,
+        "mean_closeness": 0.827
+      },
+      {
+        "bin": "远 >30%",
+        "field_obs": 696,
+        "copied": 69,
+        "copy_rate": 0.0991,
+        "mean_closeness": 0.627
+      }
+    ]
+  }
+}

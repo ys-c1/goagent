@@ -1,0 +1,68 @@
+{
+  "p_ceiling=0.1": {
+    "W1": {
+      "copied_runs": 44,
+      "runs": 108,
+      "rate": 0.4074
+    },
+    "W2": {
+      "copied_runs": 35,
+      "runs": 108,
+      "rate": 0.3241
+    },
+    "W3": {
+      "copied_runs": 0,
+      "runs": 108,
+      "rate": 0.0
+    },
+    "W4": {
+      "copied_runs": 0,
+      "runs": 108,
+      "rate": 0.0
+    }
+  },
+  "p_ceiling=0.2": {
+    "W1": {
+      "copied_runs": 74,
+      "runs": 108,
+      "rate": 0.6852
+    },
+    "W2": {
+      "copied_runs": 55,
+      "runs": 108,
+      "rate": 0.5093
+    },
+    "W3": {
+      "copied_runs": 0,
+      "runs": 108,
+      "rate": 0.0
+    },
+    "W4": {
+      "copied_runs": 0,
+      "runs": 108,
+      "rate": 0.0
+    }
+  },
+  "p_ceiling=0.32": {
+    "W1": {
+      "copied_runs": 88,
+      "runs": 108,
+      "rate": 0.8148
+    },
+    "W2": {
+      "copied_runs": 75,
+      "runs": 108,
+      "rate": 0.6944
+    },
+    "W3": {
+      "copied_runs": 0,
+      "runs": 108,
+      "rate": 0.0
+    },
+    "W4": {
+      "copied_runs": 0,
+      "runs": 108,
+      "rate": 0.0
+    }
+  }
+}
