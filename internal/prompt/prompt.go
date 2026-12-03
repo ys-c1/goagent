@@ -49,7 +49,8 @@ func Build(tmpl string, hits []model.Hit, question string) string {
 		b.WriteString(strings.Repeat(" ", 0))
 		b.WriteString(strings.TrimSpace(h.Chunk.ID))
 		b.WriteString("] ")
-		b.WriteString(h.Chunk.Text)
+		// 语义切分的超长/截断标记（Chunk.Note）在此随块进入提示词；无标记时等价于 Text。
+		b.WriteString(chunk.RenderWithNote(h.Chunk))
 		if i != len(hits)-1 {
 			b.WriteString("\n")
 		}

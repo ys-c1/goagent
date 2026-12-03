@@ -18,6 +18,7 @@ func main() {
 	opt.ChunkSize = 40
 	opt.Overlap = 8
 	opt.Budget = 200
+	opt.SemanticChunk = true // 句界对齐：整句装箱，超长句单独成块并打截断标记
 	out, hits, dropped, err := api.Ask(doc, "幂等键有什么用", tmpl, opt)
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "ask failed:", err)

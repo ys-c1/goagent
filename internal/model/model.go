@@ -20,8 +20,13 @@ type Chunk struct {
 	ID    string
 	DocID string
 	Text  string
-	Start int // 字节偏移
+	Start int // rune 偏移（切分均按 []rune 定位）
 	End   int
+	// 语义切分元数据；旧的窗口切分（chunk.Split）保持零值。
+	Kind      string // normal / clause_pack / oversize_sentence / oversize_clause / hard_truncated
+	Oversize  bool   // 块长超过目标上限：超长句（或超长子句）单独成块
+	Truncated bool   // 经过无标点硬切降级，片段可能缺少完整主谓
+	Note      string // 截断/超长标记文案，由呈现层决定是否追加到上下文
 }
 
 // Hit 是一条召回结果。

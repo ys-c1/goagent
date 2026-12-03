@@ -26,12 +26,13 @@ type (
 
 // Options 是所有可调参数的唯一入口。
 type Options struct {
-	ChunkSize int     // 窗口字符数，默认 120
-	Overlap   int     // 相邻窗口重叠字符数，默认 24
-	TopK      int     // 召回条数，默认 3
-	WBM25     float64 // 重排里 BM25 权重，默认 0.7
-	Budget    int     // 上下文 token 预算，默认 400
-	MaxSteps  int     // 工具最大步数，默认 5
+	ChunkSize      int     // 窗口字符数，默认 120（SemanticChunk 时作为目标块长上限）
+	Overlap        int     // 相邻窗口重叠字符数，默认 24（仅窗口切分使用）
+	TopK           int     // 召回条数，默认 3
+	WBM25          float64 // 重排里 BM25 权重，默认 0.7
+	Budget         int     // 上下文 token 预算，默认 400
+	MaxSteps       int     // 工具最大步数，默认 5
+	SemanticChunk  bool    // 为 true 时使用句界对齐切分（超长句单独成块+截断标记），否则用窗口切分
 }
 
 // DefaultOptions 返回默认参数。
@@ -57,7 +58,15 @@ func NewIndex(d Doc, opt Options) (*Index, []Chunk, error) {
 	if err := opt.validate(); err != nil {
 		return nil, nil, err
 	}
-	cs, err := chunk.Split(d, opt.ChunkSize, opt.Overlap)
+	var cs []Chunk
+	var err error
+	if opt.SemanticChunk {
+		semOpt := chunk.DefaultSemanticOptions()
+		semOpt.MaxChars = opt.ChunkSize
+		cs, err = chunk.SemanticSplit(d, semOpt)
+	} else {
+		cs, err = chunk.Split(d, opt.ChunkSize, opt.Overlap)
+	}
 	if err != nil {
 		return nil, nil, err
 	}
