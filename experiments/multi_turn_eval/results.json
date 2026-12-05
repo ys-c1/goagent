@@ -1,0 +1,307 @@
+{
+  "seed": 20261206,
+  "turn_groups": [
+    2,
+    4,
+    6,
+    10
+  ],
+  "n_per_group": 50,
+  "table_a": {
+    "2": {
+      "D_last": 0.64,
+      "D_avg": 0.67,
+      "M_task": 0.48,
+      "human_task": 0.48,
+      "human_turn_avg": 0.65,
+      "infl_last": 0.16000000000000003,
+      "infl_avg": 0.19000000000000006,
+      "infl_task": 0.0
+    },
+    "4": {
+      "D_last": 0.6,
+      "D_avg": 0.625,
+      "M_task": 0.3,
+      "human_task": 0.3,
+      "human_turn_avg": 0.58,
+      "infl_last": 0.3,
+      "infl_avg": 0.325,
+      "infl_task": 0.0
+    },
+    "6": {
+      "D_last": 0.6,
+      "D_avg": 0.6266666666666666,
+      "M_task": 0.2,
+      "human_task": 0.2,
+      "human_turn_avg": 0.58,
+      "infl_last": 0.39999999999999997,
+      "infl_avg": 0.4266666666666666,
+      "infl_task": 0.0
+    },
+    "10": {
+      "D_last": 0.5,
+      "D_avg": 0.608,
+      "M_task": 0.12,
+      "human_task": 0.12,
+      "human_turn_avg": 0.5660000000000001,
+      "infl_last": 0.38,
+      "infl_avg": 0.488,
+      "infl_task": 0.0
+    }
+  },
+  "table_b": {
+    "2": {
+      "D_last": {
+        "auto": 0.64,
+        "human": 0.6,
+        "diff": 0.040000000000000036
+      },
+      "D_avg": {
+        "auto": 0.67,
+        "human": 0.65,
+        "diff": 0.020000000000000018
+      },
+      "M_task": {
+        "auto": 0.48,
+        "human": 0.48,
+        "diff": 0.0
+      },
+      "M_ctx": {
+        "auto": 0.4166666666666667,
+        "human": 0.4166666666666667,
+        "diff": 0.0
+      },
+      "M_rec": {
+        "auto": 0.5333333333333333,
+        "human": 0.4,
+        "diff": 0.1333333333333333
+      },
+      "M_stab": {
+        "auto": 0.6857142857142857,
+        "human": 0.6857142857142857,
+        "diff": 0.0
+      }
+    },
+    "4": {
+      "D_last": {
+        "auto": 0.6,
+        "human": 0.5,
+        "diff": 0.09999999999999998
+      },
+      "D_avg": {
+        "auto": 0.625,
+        "human": 0.58,
+        "diff": 0.04500000000000004
+      },
+      "M_task": {
+        "auto": 0.3,
+        "human": 0.3,
+        "diff": 0.0
+      },
+      "M_ctx": {
+        "auto": 0.5675675675675675,
+        "human": 0.527027027027027,
+        "diff": 0.04054054054054057
+      },
+      "M_rec": {
+        "auto": 0.2909090909090909,
+        "human": 0.1864406779661017,
+        "diff": 0.1044684129429892
+      },
+      "M_stab": {
+        "auto": 0.7263157894736842,
+        "human": 0.7142857142857143,
+        "diff": 0.012030075187969946
+      }
+    },
+    "6": {
+      "D_last": {
+        "auto": 0.6,
+        "human": 0.52,
+        "diff": 0.07999999999999996
+      },
+      "D_avg": {
+        "auto": 0.6266666666666666,
+        "human": 0.58,
+        "diff": 0.046666666666666634
+      },
+      "M_task": {
+        "auto": 0.2,
+        "human": 0.2,
+        "diff": 0.0
+      },
+      "M_ctx": {
+        "auto": 0.5785123966942148,
+        "human": 0.5537190082644629,
+        "diff": 0.024793388429751984
+      },
+      "M_rec": {
+        "auto": 0.32608695652173914,
+        "human": 0.23529411764705882,
+        "diff": 0.09079283887468031
+      },
+      "M_stab": {
+        "auto": 0.7911392405063291,
+        "human": 0.7905405405405406,
+        "diff": 0.0005986999657885406
+      }
+    },
+    "10": {
+      "D_last": {
+        "auto": 0.5,
+        "human": 0.48,
+        "diff": 0.020000000000000018
+      },
+      "D_avg": {
+        "auto": 0.608,
+        "human": 0.5660000000000001,
+        "diff": 0.041999999999999926
+      },
+      "M_task": {
+        "auto": 0.12,
+        "human": 0.12,
+        "diff": 0.0
+      },
+      "M_ctx": {
+        "auto": 0.5252918287937743,
+        "human": 0.5097276264591439,
+        "diff": 0.015564202334630406
+      },
+      "M_rec": {
+        "auto": 0.29239766081871343,
+        "human": 0.24607329842931938,
+        "diff": 0.04632436238939405
+      },
+      "M_stab": {
+        "auto": 0.7670250896057348,
+        "human": 0.7567567567567568,
+        "diff": 0.01026833284897799
+      }
+    }
+  },
+  "corr_T_vs_inflation": {
+    "pearson": 0.16446485228688812,
+    "spearman": 0.1837228638373221,
+    "t_pearson": 2.346173582188553,
+    "n": 200
+  },
+  "process_correlation": {
+    "D_avg_vs_human": 0.9660497808027462,
+    "D_last_vs_human": 0.5380085963870597
+  },
+  "masking": {
+    "n": 19,
+    "avg_score": 0.8026315789473685,
+    "human_pass_rate": 0.0,
+    "with_superficial": 8
+  },
+  "robustness_20seeds": {
+    "mean": 0.277164251348177,
+    "min": 0.2053210651928151,
+    "frac_positive": 1.0,
+    "infl_last_by_group": {
+      "2": 0.097,
+      "4": 0.281,
+      "6": 0.36100000000000004,
+      "10": 0.44800000000000006
+    }
+  },
+  "examples": {
+    "T=2": {
+      "T": 2,
+      "skill": 0.8176128071321525,
+      "turns": [
+        {
+          "t": 1,
+          "dep": false,
+          "auto": false,
+          "superficial": false,
+          "human": false
+        },
+        {
+          "t": 2,
+          "dep": false,
+          "auto": true,
+          "superficial": false,
+          "human": true
+        }
+      ]
+    },
+    "T=10": {
+      "T": 10,
+      "skill": 0.7642822168169761,
+      "turns": [
+        {
+          "t": 1,
+          "dep": false,
+          "auto": false,
+          "superficial": false,
+          "human": false
+        },
+        {
+          "t": 2,
+          "dep": false,
+          "auto": true,
+          "superficial": true,
+          "human": false
+        },
+        {
+          "t": 3,
+          "dep": false,
+          "auto": true,
+          "superficial": false,
+          "human": true
+        },
+        {
+          "t": 4,
+          "dep": true,
+          "auto": true,
+          "superficial": false,
+          "human": true
+        },
+        {
+          "t": 5,
+          "dep": false,
+          "auto": false,
+          "superficial": false,
+          "human": false
+        },
+        {
+          "t": 6,
+          "dep": false,
+          "auto": true,
+          "superficial": true,
+          "human": false
+        },
+        {
+          "t": 7,
+          "dep": false,
+          "auto": false,
+          "superficial": false,
+          "human": false
+        },
+        {
+          "t": 8,
+          "dep": false,
+          "auto": true,
+          "superficial": true,
+          "human": false
+        },
+        {
+          "t": 9,
+          "dep": true,
+          "auto": true,
+          "superficial": false,
+          "human": true
+        },
+        {
+          "t": 10,
+          "dep": false,
+          "auto": true,
+          "superficial": false,
+          "human": true
+        }
+      ]
+    }
+  }
+}
