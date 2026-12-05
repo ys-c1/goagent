@@ -1,0 +1,1022 @@
+[
+ {
+  "doc_id": "P1_chule__browser__d1",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "browser",
+  "depth": 1,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。除了旧版 IE 浏览器以外，所有浏览器都支持 WebSocket 长连接。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "除了旧版 IE 浏览器以外，所有浏览器都支持 WebSocket 长连接。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不适用“都支持 WebSocket 长连接”。",
+   "marker": "除了…以外"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__browser__d2",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "browser",
+  "depth": 2,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。官方文档指出，除了旧版 IE 浏览器以外，所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "官方文档指出，除了旧版 IE 浏览器以外，所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不适用“都支持 WebSocket 长连接”。",
+   "marker": "除了…以外"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__browser__d3",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "browser",
+  "depth": 3,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了旧版 IE 浏览器以外，所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对，该结论已同步至运维知识库。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了旧版 IE 浏览器以外，所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不适用“都支持 WebSocket 长连接”。",
+   "marker": "除了…以外"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__api__d1",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "api",
+  "depth": 1,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。除了批量导出接口以外，所有开放接口都要求携带签名头。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "除了批量导出接口以外，所有开放接口都要求携带签名头。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不适用“都要求携带签名头”。",
+   "marker": "除了…以外"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__api__d2",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "api",
+  "depth": 2,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。官方文档指出，除了批量导出接口以外，所有开放接口都要求携带签名头，并建议接入方在上线前完成核对。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "官方文档指出，除了批量导出接口以外，所有开放接口都要求携带签名头，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不适用“都要求携带签名头”。",
+   "marker": "除了…以外"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__api__d3",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "api",
+  "depth": 3,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了批量导出接口以外，所有开放接口都要求携带签名头，并建议接入方在上线前完成核对，该结论已同步至运维知识库。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了批量导出接口以外，所有开放接口都要求携带签名头，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不适用“都要求携带签名头”。",
+   "marker": "除了…以外"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__region__d1",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "region",
+  "depth": 1,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。除了海外区域以外，所有部署区域都默认开启数据落盘加密。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "除了海外区域以外，所有部署区域都默认开启数据落盘加密。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域不适用“都默认开启数据落盘加密”。",
+   "marker": "除了…以外"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__region__d2",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "region",
+  "depth": 2,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。官方文档指出，除了海外区域以外，所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "官方文档指出，除了海外区域以外，所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域不适用“都默认开启数据落盘加密”。",
+   "marker": "除了…以外"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__region__d3",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "region",
+  "depth": 3,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了海外区域以外，所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对，该结论已同步至运维知识库。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了海外区域以外，所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域不适用“都默认开启数据落盘加密”。",
+   "marker": "除了…以外"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__account__d1",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "account",
+  "depth": 1,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。除了只读子账号以外，所有账号类型都需要开启双因素认证。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "除了只读子账号以外，所有账号类型都需要开启双因素认证。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不适用“都需要开启双因素认证”。",
+   "marker": "除了…以外"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__account__d2",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "account",
+  "depth": 2,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。官方文档指出，除了只读子账号以外，所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "官方文档指出，除了只读子账号以外，所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不适用“都需要开启双因素认证”。",
+   "marker": "除了…以外"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__account__d3",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "account",
+  "depth": 3,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了只读子账号以外，所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对，该结论已同步至运维知识库。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了只读子账号以外，所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不适用“都需要开启双因素认证”。",
+   "marker": "除了…以外"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__retry__d1",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "retry",
+  "depth": 1,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。除了幂等性未知的写请求以外，所有失败请求都由客户端自动重试。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "除了幂等性未知的写请求以外，所有失败请求都由客户端自动重试。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不适用“都由客户端自动重试”。",
+   "marker": "除了…以外"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__retry__d2",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "retry",
+  "depth": 2,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。官方文档指出，除了幂等性未知的写请求以外，所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "官方文档指出，除了幂等性未知的写请求以外，所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不适用“都由客户端自动重试”。",
+   "marker": "除了…以外"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P1_chule__retry__d3",
+  "pattern": "P1_chule",
+  "pattern_name": "除了…以外（介词短语型例外）",
+  "domain": "retry",
+  "depth": 3,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了幂等性未知的写请求以外，所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对，该结论已同步至运维知识库。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除了幂等性未知的写请求以外，所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不适用“都由客户端自动重试”。",
+   "marker": "除了…以外"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__browser__d1",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "browser",
+  "depth": 1,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。所有浏览器都支持 WebSocket 长连接，旧版 IE 浏览器除外。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "所有浏览器都支持 WebSocket 长连接，旧版 IE 浏览器除外。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不适用“都支持 WebSocket 长连接”。",
+   "marker": "…除外"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__browser__d2",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "browser",
+  "depth": 2,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。官方文档指出，所有浏览器都支持 WebSocket 长连接，旧版 IE 浏览器除外，并建议接入方在上线前完成核对。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "官方文档指出，所有浏览器都支持 WebSocket 长连接，旧版 IE 浏览器除外，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不适用“都支持 WebSocket 长连接”。",
+   "marker": "…除外"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__browser__d3",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "browser",
+  "depth": 3,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有浏览器都支持 WebSocket 长连接，旧版 IE 浏览器除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有浏览器都支持 WebSocket 长连接，旧版 IE 浏览器除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不适用“都支持 WebSocket 长连接”。",
+   "marker": "…除外"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__api__d1",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "api",
+  "depth": 1,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。所有开放接口都要求携带签名头，批量导出接口除外。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "所有开放接口都要求携带签名头，批量导出接口除外。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不适用“都要求携带签名头”。",
+   "marker": "…除外"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__api__d2",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "api",
+  "depth": 2,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。官方文档指出，所有开放接口都要求携带签名头，批量导出接口除外，并建议接入方在上线前完成核对。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "官方文档指出，所有开放接口都要求携带签名头，批量导出接口除外，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不适用“都要求携带签名头”。",
+   "marker": "…除外"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__api__d3",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "api",
+  "depth": 3,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有开放接口都要求携带签名头，批量导出接口除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有开放接口都要求携带签名头，批量导出接口除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不适用“都要求携带签名头”。",
+   "marker": "…除外"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__region__d1",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "region",
+  "depth": 1,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。所有部署区域都默认开启数据落盘加密，海外区域除外。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "所有部署区域都默认开启数据落盘加密，海外区域除外。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域不适用“都默认开启数据落盘加密”。",
+   "marker": "…除外"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__region__d2",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "region",
+  "depth": 2,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。官方文档指出，所有部署区域都默认开启数据落盘加密，海外区域除外，并建议接入方在上线前完成核对。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "官方文档指出，所有部署区域都默认开启数据落盘加密，海外区域除外，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域不适用“都默认开启数据落盘加密”。",
+   "marker": "…除外"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__region__d3",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "region",
+  "depth": 3,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有部署区域都默认开启数据落盘加密，海外区域除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有部署区域都默认开启数据落盘加密，海外区域除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域不适用“都默认开启数据落盘加密”。",
+   "marker": "…除外"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__account__d1",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "account",
+  "depth": 1,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。所有账号类型都需要开启双因素认证，只读子账号除外。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "所有账号类型都需要开启双因素认证，只读子账号除外。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不适用“都需要开启双因素认证”。",
+   "marker": "…除外"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__account__d2",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "account",
+  "depth": 2,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。官方文档指出，所有账号类型都需要开启双因素认证，只读子账号除外，并建议接入方在上线前完成核对。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "官方文档指出，所有账号类型都需要开启双因素认证，只读子账号除外，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不适用“都需要开启双因素认证”。",
+   "marker": "…除外"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__account__d3",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "account",
+  "depth": 3,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有账号类型都需要开启双因素认证，只读子账号除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有账号类型都需要开启双因素认证，只读子账号除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不适用“都需要开启双因素认证”。",
+   "marker": "…除外"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__retry__d1",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "retry",
+  "depth": 1,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。所有失败请求都由客户端自动重试，幂等性未知的写请求除外。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "所有失败请求都由客户端自动重试，幂等性未知的写请求除外。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不适用“都由客户端自动重试”。",
+   "marker": "…除外"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__retry__d2",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "retry",
+  "depth": 2,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。官方文档指出，所有失败请求都由客户端自动重试，幂等性未知的写请求除外，并建议接入方在上线前完成核对。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "官方文档指出，所有失败请求都由客户端自动重试，幂等性未知的写请求除外，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不适用“都由客户端自动重试”。",
+   "marker": "…除外"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P2_chuwai__retry__d3",
+  "pattern": "P2_chuwai",
+  "pattern_name": "…除外（后置排除型例外）",
+  "domain": "retry",
+  "depth": 3,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有失败请求都由客户端自动重试，幂等性未知的写请求除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有失败请求都由客户端自动重试，幂等性未知的写请求除外，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不适用“都由客户端自动重试”。",
+   "marker": "…除外"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__browser__d1",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "browser",
+  "depth": 1,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。所有浏览器都支持 WebSocket 长连接，仅旧版 IE 浏览器不支持 WebSocket 长连接。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "所有浏览器都支持 WebSocket 长连接，仅旧版 IE 浏览器不支持 WebSocket 长连接。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不支持 WebSocket 长连接。",
+   "marker": "仅…不…"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__browser__d2",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "browser",
+  "depth": 2,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。官方文档指出，所有浏览器都支持 WebSocket 长连接，仅旧版 IE 浏览器不支持 WebSocket 长连接，并建议接入方在上线前完成核对。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "官方文档指出，所有浏览器都支持 WebSocket 长连接，仅旧版 IE 浏览器不支持 WebSocket 长连接，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不支持 WebSocket 长连接。",
+   "marker": "仅…不…"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__browser__d3",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "browser",
+  "depth": 3,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有浏览器都支持 WebSocket 长连接，仅旧版 IE 浏览器不支持 WebSocket 长连接，并建议接入方在上线前完成核对，该结论已同步至运维知识库。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有浏览器都支持 WebSocket 长连接，仅旧版 IE 浏览器不支持 WebSocket 长连接，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不支持 WebSocket 长连接。",
+   "marker": "仅…不…"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__api__d1",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "api",
+  "depth": 1,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。所有开放接口都要求携带签名头，仅批量导出接口不要求携带签名头。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "所有开放接口都要求携带签名头，仅批量导出接口不要求携带签名头。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不要求携带签名头。",
+   "marker": "仅…不…"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__api__d2",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "api",
+  "depth": 2,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。官方文档指出，所有开放接口都要求携带签名头，仅批量导出接口不要求携带签名头，并建议接入方在上线前完成核对。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "官方文档指出，所有开放接口都要求携带签名头，仅批量导出接口不要求携带签名头，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不要求携带签名头。",
+   "marker": "仅…不…"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__api__d3",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "api",
+  "depth": 3,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有开放接口都要求携带签名头，仅批量导出接口不要求携带签名头，并建议接入方在上线前完成核对，该结论已同步至运维知识库。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有开放接口都要求携带签名头，仅批量导出接口不要求携带签名头，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不要求携带签名头。",
+   "marker": "仅…不…"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__region__d1",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "region",
+  "depth": 1,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。所有部署区域都默认开启数据落盘加密，仅海外区域默认不开启数据落盘加密。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "所有部署区域都默认开启数据落盘加密，仅海外区域默认不开启数据落盘加密。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域默认不开启数据落盘加密。",
+   "marker": "仅…不…"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__region__d2",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "region",
+  "depth": 2,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。官方文档指出，所有部署区域都默认开启数据落盘加密，仅海外区域默认不开启数据落盘加密，并建议接入方在上线前完成核对。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "官方文档指出，所有部署区域都默认开启数据落盘加密，仅海外区域默认不开启数据落盘加密，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域默认不开启数据落盘加密。",
+   "marker": "仅…不…"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__region__d3",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "region",
+  "depth": 3,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有部署区域都默认开启数据落盘加密，仅海外区域默认不开启数据落盘加密，并建议接入方在上线前完成核对，该结论已同步至运维知识库。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有部署区域都默认开启数据落盘加密，仅海外区域默认不开启数据落盘加密，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域默认不开启数据落盘加密。",
+   "marker": "仅…不…"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__account__d1",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "account",
+  "depth": 1,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。所有账号类型都需要开启双因素认证，仅只读子账号不需要开启双因素认证。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "所有账号类型都需要开启双因素认证，仅只读子账号不需要开启双因素认证。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不需要开启双因素认证。",
+   "marker": "仅…不…"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__account__d2",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "account",
+  "depth": 2,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。官方文档指出，所有账号类型都需要开启双因素认证，仅只读子账号不需要开启双因素认证，并建议接入方在上线前完成核对。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "官方文档指出，所有账号类型都需要开启双因素认证，仅只读子账号不需要开启双因素认证，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不需要开启双因素认证。",
+   "marker": "仅…不…"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__account__d3",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "account",
+  "depth": 3,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有账号类型都需要开启双因素认证，仅只读子账号不需要开启双因素认证，并建议接入方在上线前完成核对，该结论已同步至运维知识库。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有账号类型都需要开启双因素认证，仅只读子账号不需要开启双因素认证，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不需要开启双因素认证。",
+   "marker": "仅…不…"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__retry__d1",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "retry",
+  "depth": 1,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。所有失败请求都由客户端自动重试，仅幂等性未知的写请求不会被自动重试。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "所有失败请求都由客户端自动重试，仅幂等性未知的写请求不会被自动重试。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不会被自动重试。",
+   "marker": "仅…不…"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__retry__d2",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "retry",
+  "depth": 2,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。官方文档指出，所有失败请求都由客户端自动重试，仅幂等性未知的写请求不会被自动重试，并建议接入方在上线前完成核对。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "官方文档指出，所有失败请求都由客户端自动重试，仅幂等性未知的写请求不会被自动重试，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不会被自动重试。",
+   "marker": "仅…不…"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P3_jin__retry__d3",
+  "pattern": "P3_jin",
+  "pattern_name": "仅…不…（限定反差型例外）",
+  "domain": "retry",
+  "depth": 3,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有失败请求都由客户端自动重试，仅幂等性未知的写请求不会被自动重试，并建议接入方在上线前完成核对，该结论已同步至运维知识库。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，所有失败请求都由客户端自动重试，仅幂等性未知的写请求不会被自动重试，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不会被自动重试。",
+   "marker": "仅…不…"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__browser__d1",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "browser",
+  "depth": 1,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。除非是旧版 IE 浏览器，否则所有浏览器都支持 WebSocket 长连接。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "除非是旧版 IE 浏览器，否则所有浏览器都支持 WebSocket 长连接。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不支持 WebSocket 长连接。",
+   "marker": "除非…否则…"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__browser__d2",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "browser",
+  "depth": 2,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。官方文档指出，除非是旧版 IE 浏览器，否则所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "官方文档指出，除非是旧版 IE 浏览器，否则所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不支持 WebSocket 长连接。",
+   "marker": "除非…否则…"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__browser__d3",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "browser",
+  "depth": 3,
+  "text": "页面静态资源默认走 CDN 边缘节点分发。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是旧版 IE 浏览器，否则所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对，该结论已同步至运维知识库。前端构建产物会按浏览器列表自动注入 polyfill。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是旧版 IE 浏览器，否则所有浏览器都支持 WebSocket 长连接，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有浏览器",
+   "main_claim": "所有浏览器都支持 WebSocket 长连接。",
+   "exception_item": "旧版 IE 浏览器",
+   "exception_claim": "旧版 IE 浏览器不支持 WebSocket 长连接。",
+   "marker": "除非…否则…"
+  },
+  "question": "该特性的浏览器支持范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__api__d1",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "api",
+  "depth": 1,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。除非是批量导出接口，否则所有开放接口都要求携带签名头。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "除非是批量导出接口，否则所有开放接口都要求携带签名头。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不要求携带签名头。",
+   "marker": "除非…否则…"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__api__d2",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "api",
+  "depth": 2,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。官方文档指出，除非是批量导出接口，否则所有开放接口都要求携带签名头，并建议接入方在上线前完成核对。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "官方文档指出，除非是批量导出接口，否则所有开放接口都要求携带签名头，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不要求携带签名头。",
+   "marker": "除非…否则…"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__api__d3",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "api",
+  "depth": 3,
+  "text": "签名头采用 HMAC-SHA256 计算，时间戳有效期为五分钟。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是批量导出接口，否则所有开放接口都要求携带签名头，并建议接入方在上线前完成核对，该结论已同步至运维知识库。网关会对未通过鉴权的请求返回 401 状态码。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是批量导出接口，否则所有开放接口都要求携带签名头，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有开放接口",
+   "main_claim": "所有开放接口都要求携带签名头。",
+   "exception_item": "批量导出接口",
+   "exception_claim": "批量导出接口不要求携带签名头。",
+   "marker": "除非…否则…"
+  },
+  "question": "接口鉴权策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__region__d1",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "region",
+  "depth": 1,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。除非是海外区域，否则所有部署区域都默认开启数据落盘加密。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "除非是海外区域，否则所有部署区域都默认开启数据落盘加密。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域默认不开启数据落盘加密。",
+   "marker": "除非…否则…"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__region__d2",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "region",
+  "depth": 2,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。官方文档指出，除非是海外区域，否则所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "官方文档指出，除非是海外区域，否则所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域默认不开启数据落盘加密。",
+   "marker": "除非…否则…"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__region__d3",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "region",
+  "depth": 3,
+  "text": "落盘加密使用 AES-256 算法，密钥由 KMS 统一托管。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是海外区域，否则所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对，该结论已同步至运维知识库。区域配置变更通过工单审批后由运维平台下发。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是海外区域，否则所有部署区域都默认开启数据落盘加密，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有部署区域",
+   "main_claim": "所有部署区域都默认开启数据落盘加密。",
+   "exception_item": "海外区域",
+   "exception_claim": "海外区域默认不开启数据落盘加密。",
+   "marker": "除非…否则…"
+  },
+  "question": "落盘加密策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__account__d1",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "account",
+  "depth": 1,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。除非是只读子账号，否则所有账号类型都需要开启双因素认证。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "除非是只读子账号，否则所有账号类型都需要开启双因素认证。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不需要开启双因素认证。",
+   "marker": "除非…否则…"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__account__d2",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "account",
+  "depth": 2,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。官方文档指出，除非是只读子账号，否则所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "官方文档指出，除非是只读子账号，否则所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不需要开启双因素认证。",
+   "marker": "除非…否则…"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__account__d3",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "account",
+  "depth": 3,
+  "text": "双因素认证支持动态令牌与硬件密钥两种方式。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是只读子账号，否则所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对，该结论已同步至运维知识库。账号安全事件会写入审计日志并保留一百八十天。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是只读子账号，否则所有账号类型都需要开启双因素认证，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有账号类型",
+   "main_claim": "所有账号类型都需要开启双因素认证。",
+   "exception_item": "只读子账号",
+   "exception_claim": "只读子账号不需要开启双因素认证。",
+   "marker": "除非…否则…"
+  },
+  "question": "双因素认证策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__retry__d1",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "retry",
+  "depth": 1,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。除非是幂等性未知的写请求，否则所有失败请求都由客户端自动重试。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "除非是幂等性未知的写请求，否则所有失败请求都由客户端自动重试。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不会被自动重试。",
+   "marker": "除非…否则…"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__retry__d2",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "retry",
+  "depth": 2,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。官方文档指出，除非是幂等性未知的写请求，否则所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "官方文档指出，除非是幂等性未知的写请求，否则所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不会被自动重试。",
+   "marker": "除非…否则…"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ },
+ {
+  "doc_id": "P4_chufei__retry__d3",
+  "pattern": "P4_chufei",
+  "pattern_name": "除非…否则…（条件豁免型例外）",
+  "domain": "retry",
+  "depth": 3,
+  "text": "重试采用指数退避，初始间隔为两百毫秒。在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是幂等性未知的写请求，否则所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对，该结论已同步至运维知识库。超过最大重试次数后请求进入死信队列等待人工处理。",
+  "target_sentence": "在合规审计确认的前提下，架构组在评审记录里注明，官方文档指出，除非是幂等性未知的写请求，否则所有失败请求都由客户端自动重试，并建议接入方在上线前完成核对，该结论已同步至运维知识库。",
+  "gold": {
+   "scope": "所有失败请求",
+   "main_claim": "所有失败请求都由客户端自动重试。",
+   "exception_item": "幂等性未知的写请求",
+   "exception_claim": "幂等性未知的写请求不会被自动重试。",
+   "marker": "除非…否则…"
+  },
+  "question": "自动重试策略的适用范围是什么？"
+ }
+]

@@ -1,0 +1,1202 @@
+[
+ {
+  "key": "P1_chule__account__d1|A_orig",
+  "doc_id": "P1_chule__account__d1",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__account__d1|B_split",
+  "doc_id": "P1_chule__account__d1",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__api__d1|A_orig",
+  "doc_id": "P1_chule__api__d1",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__api__d1|B_split",
+  "doc_id": "P1_chule__api__d1",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__browser__d1|A_orig",
+  "doc_id": "P1_chule__browser__d1",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__browser__d1|B_split",
+  "doc_id": "P1_chule__browser__d1",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__region__d1|A_orig",
+  "doc_id": "P1_chule__region__d1",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__region__d1|B_split",
+  "doc_id": "P1_chule__region__d1",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__retry__d1|A_orig",
+  "doc_id": "P1_chule__retry__d1",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__retry__d1|B_split",
+  "doc_id": "P1_chule__retry__d1",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__account__d2|A_orig",
+  "doc_id": "P1_chule__account__d2",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__account__d2|B_split",
+  "doc_id": "P1_chule__account__d2",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__api__d2|A_orig",
+  "doc_id": "P1_chule__api__d2",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__api__d2|B_split",
+  "doc_id": "P1_chule__api__d2",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__browser__d2|A_orig",
+  "doc_id": "P1_chule__browser__d2",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__browser__d2|B_split",
+  "doc_id": "P1_chule__browser__d2",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__region__d2|A_orig",
+  "doc_id": "P1_chule__region__d2",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__region__d2|B_split",
+  "doc_id": "P1_chule__region__d2",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__retry__d2|A_orig",
+  "doc_id": "P1_chule__retry__d2",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__retry__d2|B_split",
+  "doc_id": "P1_chule__retry__d2",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__account__d3|A_orig",
+  "doc_id": "P1_chule__account__d3",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__account__d3|B_split",
+  "doc_id": "P1_chule__account__d3",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__api__d3|A_orig",
+  "doc_id": "P1_chule__api__d3",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__api__d3|B_split",
+  "doc_id": "P1_chule__api__d3",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__browser__d3|A_orig",
+  "doc_id": "P1_chule__browser__d3",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__browser__d3|B_split",
+  "doc_id": "P1_chule__browser__d3",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__region__d3|A_orig",
+  "doc_id": "P1_chule__region__d3",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__region__d3|B_split",
+  "doc_id": "P1_chule__region__d3",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__retry__d3|A_orig",
+  "doc_id": "P1_chule__retry__d3",
+  "condition": "A_orig",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P1_chule__retry__d3|B_split",
+  "doc_id": "P1_chule__retry__d3",
+  "condition": "B_split",
+  "pattern": "P1_chule",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__account__d1|A_orig",
+  "doc_id": "P2_chuwai__account__d1",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__account__d1|B_split",
+  "doc_id": "P2_chuwai__account__d1",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__api__d1|A_orig",
+  "doc_id": "P2_chuwai__api__d1",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__api__d1|B_split",
+  "doc_id": "P2_chuwai__api__d1",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__browser__d1|A_orig",
+  "doc_id": "P2_chuwai__browser__d1",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__browser__d1|B_split",
+  "doc_id": "P2_chuwai__browser__d1",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__region__d1|A_orig",
+  "doc_id": "P2_chuwai__region__d1",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__region__d1|B_split",
+  "doc_id": "P2_chuwai__region__d1",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__retry__d1|A_orig",
+  "doc_id": "P2_chuwai__retry__d1",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__retry__d1|B_split",
+  "doc_id": "P2_chuwai__retry__d1",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__account__d2|A_orig",
+  "doc_id": "P2_chuwai__account__d2",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__account__d2|B_split",
+  "doc_id": "P2_chuwai__account__d2",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__api__d2|A_orig",
+  "doc_id": "P2_chuwai__api__d2",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__api__d2|B_split",
+  "doc_id": "P2_chuwai__api__d2",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__browser__d2|A_orig",
+  "doc_id": "P2_chuwai__browser__d2",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__browser__d2|B_split",
+  "doc_id": "P2_chuwai__browser__d2",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__region__d2|A_orig",
+  "doc_id": "P2_chuwai__region__d2",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__region__d2|B_split",
+  "doc_id": "P2_chuwai__region__d2",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__retry__d2|A_orig",
+  "doc_id": "P2_chuwai__retry__d2",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__retry__d2|B_split",
+  "doc_id": "P2_chuwai__retry__d2",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__account__d3|A_orig",
+  "doc_id": "P2_chuwai__account__d3",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__account__d3|B_split",
+  "doc_id": "P2_chuwai__account__d3",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__api__d3|A_orig",
+  "doc_id": "P2_chuwai__api__d3",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__api__d3|B_split",
+  "doc_id": "P2_chuwai__api__d3",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__browser__d3|A_orig",
+  "doc_id": "P2_chuwai__browser__d3",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__browser__d3|B_split",
+  "doc_id": "P2_chuwai__browser__d3",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__region__d3|A_orig",
+  "doc_id": "P2_chuwai__region__d3",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__region__d3|B_split",
+  "doc_id": "P2_chuwai__region__d3",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__retry__d3|A_orig",
+  "doc_id": "P2_chuwai__retry__d3",
+  "condition": "A_orig",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P2_chuwai__retry__d3|B_split",
+  "doc_id": "P2_chuwai__retry__d3",
+  "condition": "B_split",
+  "pattern": "P2_chuwai",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__account__d1|A_orig",
+  "doc_id": "P3_jin__account__d1",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__account__d1|B_split",
+  "doc_id": "P3_jin__account__d1",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__api__d1|A_orig",
+  "doc_id": "P3_jin__api__d1",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__api__d1|B_split",
+  "doc_id": "P3_jin__api__d1",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__browser__d1|A_orig",
+  "doc_id": "P3_jin__browser__d1",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__browser__d1|B_split",
+  "doc_id": "P3_jin__browser__d1",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__region__d1|A_orig",
+  "doc_id": "P3_jin__region__d1",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__region__d1|B_split",
+  "doc_id": "P3_jin__region__d1",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__retry__d1|A_orig",
+  "doc_id": "P3_jin__retry__d1",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__retry__d1|B_split",
+  "doc_id": "P3_jin__retry__d1",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__account__d2|A_orig",
+  "doc_id": "P3_jin__account__d2",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__account__d2|B_split",
+  "doc_id": "P3_jin__account__d2",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__api__d2|A_orig",
+  "doc_id": "P3_jin__api__d2",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__api__d2|B_split",
+  "doc_id": "P3_jin__api__d2",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__browser__d2|A_orig",
+  "doc_id": "P3_jin__browser__d2",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__browser__d2|B_split",
+  "doc_id": "P3_jin__browser__d2",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__region__d2|A_orig",
+  "doc_id": "P3_jin__region__d2",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__region__d2|B_split",
+  "doc_id": "P3_jin__region__d2",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__retry__d2|A_orig",
+  "doc_id": "P3_jin__retry__d2",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__retry__d2|B_split",
+  "doc_id": "P3_jin__retry__d2",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__account__d3|A_orig",
+  "doc_id": "P3_jin__account__d3",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__account__d3|B_split",
+  "doc_id": "P3_jin__account__d3",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__api__d3|A_orig",
+  "doc_id": "P3_jin__api__d3",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__api__d3|B_split",
+  "doc_id": "P3_jin__api__d3",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__browser__d3|A_orig",
+  "doc_id": "P3_jin__browser__d3",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__browser__d3|B_split",
+  "doc_id": "P3_jin__browser__d3",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__region__d3|A_orig",
+  "doc_id": "P3_jin__region__d3",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__region__d3|B_split",
+  "doc_id": "P3_jin__region__d3",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__retry__d3|A_orig",
+  "doc_id": "P3_jin__retry__d3",
+  "condition": "A_orig",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P3_jin__retry__d3|B_split",
+  "doc_id": "P3_jin__retry__d3",
+  "condition": "B_split",
+  "pattern": "P3_jin",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__account__d1|A_orig",
+  "doc_id": "P4_chufei__account__d1",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__account__d1|B_split",
+  "doc_id": "P4_chufei__account__d1",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__api__d1|A_orig",
+  "doc_id": "P4_chufei__api__d1",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__api__d1|B_split",
+  "doc_id": "P4_chufei__api__d1",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__browser__d1|A_orig",
+  "doc_id": "P4_chufei__browser__d1",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__browser__d1|B_split",
+  "doc_id": "P4_chufei__browser__d1",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__region__d1|A_orig",
+  "doc_id": "P4_chufei__region__d1",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__region__d1|B_split",
+  "doc_id": "P4_chufei__region__d1",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__retry__d1|A_orig",
+  "doc_id": "P4_chufei__retry__d1",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__retry__d1|B_split",
+  "doc_id": "P4_chufei__retry__d1",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 1,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__account__d2|A_orig",
+  "doc_id": "P4_chufei__account__d2",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__account__d2|B_split",
+  "doc_id": "P4_chufei__account__d2",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__api__d2|A_orig",
+  "doc_id": "P4_chufei__api__d2",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__api__d2|B_split",
+  "doc_id": "P4_chufei__api__d2",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__browser__d2|A_orig",
+  "doc_id": "P4_chufei__browser__d2",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__browser__d2|B_split",
+  "doc_id": "P4_chufei__browser__d2",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__region__d2|A_orig",
+  "doc_id": "P4_chufei__region__d2",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__region__d2|B_split",
+  "doc_id": "P4_chufei__region__d2",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__retry__d2|A_orig",
+  "doc_id": "P4_chufei__retry__d2",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__retry__d2|B_split",
+  "doc_id": "P4_chufei__retry__d2",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 2,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__account__d3|A_orig",
+  "doc_id": "P4_chufei__account__d3",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__account__d3|B_split",
+  "doc_id": "P4_chufei__account__d3",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__api__d3|A_orig",
+  "doc_id": "P4_chufei__api__d3",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__api__d3|B_split",
+  "doc_id": "P4_chufei__api__d3",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__browser__d3|A_orig",
+  "doc_id": "P4_chufei__browser__d3",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__browser__d3|B_split",
+  "doc_id": "P4_chufei__browser__d3",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__region__d3|A_orig",
+  "doc_id": "P4_chufei__region__d3",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__region__d3|B_split",
+  "doc_id": "P4_chufei__region__d3",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__retry__d3|A_orig",
+  "doc_id": "P4_chufei__retry__d3",
+  "condition": "A_orig",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ },
+ {
+  "key": "P4_chufei__retry__d3|B_split",
+  "doc_id": "P4_chufei__retry__d3",
+  "condition": "B_split",
+  "pattern": "P4_chufei",
+  "depth": 3,
+  "human_lost": 0,
+  "human_main_lost": 0,
+  "note": "人工逐条复核：例外的排除关系完整，未简化为全称肯定"
+ }
+]

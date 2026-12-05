@@ -1,0 +1,172 @@
+{
+ "version": "v1",
+ "E1_depth_trend": {
+  "by_depth": [
+   {
+    "depth": 1,
+    "n": 20,
+    "lost": 0,
+    "loss_rate": 0.0
+   },
+   {
+    "depth": 2,
+    "n": 20,
+    "lost": 0,
+    "loss_rate": 0.0
+   },
+   {
+    "depth": 3,
+    "n": 20,
+    "lost": 0,
+    "loss_rate": 0.0
+   }
+  ],
+  "n_per_depth": 0,
+  "spearman": {
+   "rho": NaN,
+   "p": NaN
+  },
+  "kendall": {
+   "tau": NaN,
+   "p": NaN
+  },
+  "cochran_armitage": {
+   "z": 0.0,
+   "one_sided_p": 0.5
+  },
+  "main_kept_rate": 1.0
+ },
+ "E2_split_tradeoff": {
+  "A_exception_retention": 1.0,
+  "B_exception_retention": 1.0,
+  "mcnemar": {
+   "A丢B保": 0,
+   "A保B丢": 0,
+   "two_sided_p": 1.0
+  },
+  "length_tokens": {
+   "A_mean": 57.33,
+   "B_mean": 53.97,
+   "A_median": 50.5,
+   "B_median": 49.0,
+   "mean_ratio_B_over_A": 0.9413,
+   "wilcoxon_greater_p": 0.83779
+  },
+  "length_chars": {
+   "A_mean": 70.47,
+   "B_mean": 64.75
+  },
+  "boilerplate_rate": {
+   "A": 0.1,
+   "B": 0.7667
+  }
+ },
+ "E3_rule_set": {
+  "marker_count": 4,
+  "rule_count": 4,
+  "markers": [
+   "除了…以外",
+   "…除外",
+   "仅…不…",
+   "除非…否则…"
+  ],
+  "rules": [
+   {
+    "rule_id": "R1",
+    "marker": "除了…以外"
+   },
+   {
+    "rule_id": "R2",
+    "marker": "…除外"
+   },
+   {
+    "rule_id": "R3",
+    "marker": "仅…不…"
+   },
+   {
+    "rule_id": "R4",
+    "marker": "除非…否则…"
+   }
+  ],
+  "equal": true
+ },
+ "E4_pattern_review": {
+  "human_available": false,
+  "by_pattern": [
+   {
+    "pattern": "P1_chule",
+    "rule_id": "R1",
+    "marker": "除了…以外",
+    "condition": "A_orig",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P1_chule",
+    "rule_id": "R1",
+    "marker": "除了…以外",
+    "condition": "B_split",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P2_chuwai",
+    "rule_id": "R2",
+    "marker": "…除外",
+    "condition": "A_orig",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P2_chuwai",
+    "rule_id": "R2",
+    "marker": "…除外",
+    "condition": "B_split",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P3_jin",
+    "rule_id": "R3",
+    "marker": "仅…不…",
+    "condition": "A_orig",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P3_jin",
+    "rule_id": "R3",
+    "marker": "仅…不…",
+    "condition": "B_split",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P4_chufei",
+    "rule_id": "R4",
+    "marker": "除非…否则…",
+    "condition": "A_orig",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   },
+   {
+    "pattern": "P4_chufei",
+    "rule_id": "R4",
+    "marker": "除非…否则…",
+    "condition": "B_split",
+    "n": 15,
+    "rule_lost": 0,
+    "rule_loss_rate": 0.0
+   }
+  ]
+ },
+ "n_docs": 60,
+ "model": "auto_model/urm"
+}

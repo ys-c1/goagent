@@ -1,1 +1,7 @@
 build/
+.venv/
+__pycache__/
+# 实验中间缓存与日志（最终报告、图表、复核结论在任务收尾时按需保留）
+exp/results/raw_runs.json
+exp/results/run.log
+exp/results/*.tmp
