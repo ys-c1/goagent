@@ -9,8 +9,9 @@ import (
 	"goagent/internal/model"
 )
 
-// Context 是一段可裁剪的上下文，Priority 越大越先保留。
+// Context 是一段可裁剪的上下文，Priority 越大越先保留。ID 仅供回填对应块。
 type Context struct {
+	ID       string
 	Text     string
 	Priority int
 }

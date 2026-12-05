@@ -28,7 +28,7 @@ func TestRejectBadOverlap(t *testing.T) {
 
 func TestAskCites(t *testing.T) {
 	d := Doc{ID: "kb", Text: "计费按租户隔离。超限返回 429。重试必须带幂等键。"}
-	out, hits, _, err := Ask(d, "幂等键", "上下文 {{context}} 问题 {{question}}", DefaultOptions())
+	out, hits, _, _, err := Ask(d, "幂等键", "上下文 {{context}} 问题 {{question}}", DefaultOptions())
 	if err != nil {
 		t.Fatal(err)
 	}
