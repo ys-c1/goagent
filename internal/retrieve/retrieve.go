@@ -57,6 +57,9 @@ func terms(s string) []string {
 	return out
 }
 
+// Terms 导出分词器，保证向量包与实验层和 BM25 用同一套切词口径。
+func Terms(s string) []string { return terms(s) }
+
 // NewIndex 建索引。
 func NewIndex(chunks []model.Chunk) *Index {
 	ix := &Index{chunks: chunks, df: map[string]int{}}

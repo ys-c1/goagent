@@ -14,3 +14,13 @@ RAG 知识增强骨架：切分、召回、重排、提示词预算、流式解�
 make test
 go run ./cmd/goagent demo
 ```
+
+## 意图过滤召回对照实验
+
+验证「无意图检索在定义/步骤间摇摆、摇摆率随文档同质度上升」与「先分类则分类错全错」，
+含 80 篇文档 / 320 块 / 240 问的可复现实验、错召画像与可视化仪表盘，详见
+[`docs/intent-filter-experiment.md`](docs/intent-filter-experiment.md)。
+
+```
+make report   # 跑实验并生成 artifacts/exp/dashboard.html
+```
