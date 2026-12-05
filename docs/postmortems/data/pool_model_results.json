@@ -1,0 +1,172 @@
+{
+  "title": "连接层主线：池耗尽与事务时长模型结果",
+  "prompt_anchor": {
+    "application_share": 0.3,
+    "connection_share": 0.5,
+    "dependency_share": 0.2,
+    "pool_exhaust_in_connection": 0.8,
+    "recent_incidents": 10,
+    "target_pool_share_after_fix": 0.2
+  },
+  "canonical_ledger": {
+    "total": 10,
+    "by_layer": [
+      {
+        "layer": "连接层",
+        "count": 5,
+        "ratio": 0.5
+      },
+      {
+        "layer": "应用层",
+        "count": 3,
+        "ratio": 0.3
+      },
+      {
+        "layer": "依赖层",
+        "count": 2,
+        "ratio": 0.2
+      }
+    ],
+    "connection_share": 0.5,
+    "application_share": 0.3,
+    "dependency_share": 0.2,
+    "pool_exhaust_total": 4,
+    "pool_exhaust_in_connection": 4,
+    "pool_exhaust_share_of_connection": 0.8,
+    "pool_exhaust_share_of_total": 0.4,
+    "tx_remote_pool_exhaust": 4
+  },
+  "duration_sweep": {
+    "config": {
+      "pool_size": 10,
+      "wait_timeout_ms": 100
+    },
+    "requests": 80,
+    "interval_ms": 20,
+    "db_hold_ms": 100,
+    "points": [
+      {
+        "remote_in_tx_ms": 0,
+        "mean_hold_ms": 100,
+        "timeouts": 0,
+        "timeout_ratio": 0,
+        "peak_in_use": 5,
+        "little_occupancy": 5
+      },
+      {
+        "remote_in_tx_ms": 100,
+        "mean_hold_ms": 200,
+        "timeouts": 0,
+        "timeout_ratio": 0,
+        "peak_in_use": 10,
+        "little_occupancy": 10
+      },
+      {
+        "remote_in_tx_ms": 200,
+        "mean_hold_ms": 300,
+        "timeouts": 20,
+        "timeout_ratio": 0.25,
+        "peak_in_use": 10,
+        "little_occupancy": 15
+      },
+      {
+        "remote_in_tx_ms": 400,
+        "mean_hold_ms": 500,
+        "timeouts": 40,
+        "timeout_ratio": 0.5,
+        "peak_in_use": 10,
+        "little_occupancy": 25
+      },
+      {
+        "remote_in_tx_ms": 700,
+        "mean_hold_ms": 800,
+        "timeouts": 55,
+        "timeout_ratio": 0.6875,
+        "peak_in_use": 10,
+        "little_occupancy": 40
+      },
+      {
+        "remote_in_tx_ms": 1100,
+        "mean_hold_ms": 1200,
+        "timeouts": 60,
+        "timeout_ratio": 0.75,
+        "peak_in_use": 10,
+        "little_occupancy": 60
+      }
+    ],
+    "pearson_hold_vs_timeouts": 0.9329179147855579,
+    "monotonic_timeouts": true
+  },
+  "pattern_comparison": {
+    "config": {
+      "pool_size": 8,
+      "wait_timeout_ms": 200
+    },
+    "requests": 60,
+    "interval_ms": 25,
+    "db_hold_ms": 120,
+    "remote_latency_ms": 900,
+    "wait_timeout_ms": 200,
+    "bad_remote_inside_tx": {
+      "requests": 60,
+      "served": 16,
+      "timeouts": 44,
+      "timeout_ratio": 0.7333333333333333,
+      "peak_in_use": 8,
+      "total_hold_ms": 16320,
+      "mean_hold_ms": 1020,
+      "max_wait_ms": 195,
+      "mean_wait_ms": 195,
+      "waiters": 8
+    },
+    "good_remote_outside_tx": {
+      "requests": 60,
+      "served": 60,
+      "timeouts": 0,
+      "timeout_ratio": 0,
+      "peak_in_use": 5,
+      "total_hold_ms": 7200,
+      "mean_hold_ms": 120,
+      "max_wait_ms": 0,
+      "mean_wait_ms": 0,
+      "waiters": 0
+    },
+    "hold_time_reduction_ratio": 0.8823529411764706,
+    "timeout_reduction_ratio": 1,
+    "peak_in_use_reduction_ratio": 0.375
+  },
+  "ledger_little_law_occupancy": [
+    {
+      "incident_id": "INC-01",
+      "tx_duration_ms": 1820,
+      "little_occupancy_by_rate": {
+        "lambda_0.01_per_ms": 18.2,
+        "lambda_0.04_per_ms": 72.8
+      }
+    },
+    {
+      "incident_id": "INC-02",
+      "tx_duration_ms": 1450,
+      "little_occupancy_by_rate": {
+        "lambda_0.01_per_ms": 14.5,
+        "lambda_0.04_per_ms": 58
+      }
+    },
+    {
+      "incident_id": "INC-03",
+      "tx_duration_ms": 2100,
+      "little_occupancy_by_rate": {
+        "lambda_0.01_per_ms": 21,
+        "lambda_0.04_per_ms": 84
+      }
+    },
+    {
+      "incident_id": "INC-04",
+      "tx_duration_ms": 1280,
+      "little_occupancy_by_rate": {
+        "lambda_0.01_per_ms": 12.8,
+        "lambda_0.04_per_ms": 51.2
+      }
+    }
+  ]
+}
