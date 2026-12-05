@@ -1,0 +1,508 @@
+{
+  "sources": [
+    "web",
+    "cms",
+    "faq"
+  ],
+  "markerTypes": [
+    "paired-tag",
+    "void-tag",
+    "entity",
+    "comment",
+    "raw-block"
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "type": "paired-tag",
+      "desc": "删除普通开始/结束标签"
+    },
+    {
+      "id": "R2",
+      "type": "void-tag",
+      "desc": "删除空元素与自闭合标签"
+    },
+    {
+      "id": "R3",
+      "type": "entity",
+      "desc": "删除 HTML 实体引用"
+    },
+    {
+      "id": "R4",
+      "type": "comment",
+      "desc": "删除注释、DOCTYPE 与 CDATA 段"
+    },
+    {
+      "id": "R5",
+      "type": "raw-block",
+      "desc": "整段删除 script/style 块"
+    }
+  ],
+  "matrix": [
+    {
+      "source": "web",
+      "counts": {
+        "comment": 24,
+        "entity": 48,
+        "paired-tag": 72,
+        "raw-block": 24,
+        "void-tag": 24
+      },
+      "perSnippet": {
+        "comment": 1,
+        "entity": 2,
+        "paired-tag": 3,
+        "raw-block": 1,
+        "void-tag": 1
+      }
+    },
+    {
+      "source": "cms",
+      "counts": {
+        "comment": 24,
+        "entity": 24,
+        "paired-tag": 72,
+        "raw-block": 0,
+        "void-tag": 24
+      },
+      "perSnippet": {
+        "comment": 1,
+        "entity": 1,
+        "paired-tag": 3,
+        "raw-block": 0,
+        "void-tag": 1
+      }
+    },
+    {
+      "source": "faq",
+      "counts": {
+        "comment": 0,
+        "entity": 0,
+        "paired-tag": 0,
+        "raw-block": 0,
+        "void-tag": 0
+      },
+      "perSnippet": {
+        "comment": 0,
+        "entity": 0,
+        "paired-tag": 0,
+        "raw-block": 0,
+        "void-tag": 0
+      }
+    }
+  ],
+  "entry": [
+    {
+      "group": "G1 抓取为主 25%",
+      "richShare": 0.25,
+      "segments": 1600,
+      "richSegments": 400,
+      "markerSegments": 400,
+      "entryRate": 0.25,
+      "answersDirty": 200,
+      "answers": 200
+    },
+    {
+      "group": "G2 均衡 50%",
+      "richShare": 0.5,
+      "segments": 1600,
+      "richSegments": 800,
+      "markerSegments": 800,
+      "entryRate": 0.5,
+      "answersDirty": 200,
+      "answers": 200
+    },
+    {
+      "group": "G3 CMS 为主 75%",
+      "richShare": 0.75,
+      "segments": 1600,
+      "richSegments": 1200,
+      "markerSegments": 1200,
+      "entryRate": 0.75,
+      "answersDirty": 200,
+      "answers": 200
+    },
+    {
+      "group": "G4 全富文本 100%",
+      "richShare": 1,
+      "segments": 1600,
+      "richSegments": 1600,
+      "markerSegments": 1600,
+      "entryRate": 1,
+      "answersDirty": 200,
+      "answers": 200
+    }
+  ],
+  "logs": [
+    {
+      "group": "G1 抓取为主 25%",
+      "errors": 1600,
+      "byCategory": {
+        "entity": 800,
+        "script-block": 400,
+        "unmatched-tag": 400
+      },
+      "answers": 200
+    },
+    {
+      "group": "G2 均衡 50%",
+      "errors": 2400,
+      "byCategory": {
+        "entity": 1200,
+        "script-block": 400,
+        "unmatched-tag": 800
+      },
+      "answers": 200
+    },
+    {
+      "group": "G3 CMS 为主 75%",
+      "errors": 3200,
+      "byCategory": {
+        "entity": 1600,
+        "script-block": 400,
+        "unmatched-tag": 1200
+      },
+      "answers": 200
+    },
+    {
+      "group": "G4 全富文本 100%",
+      "errors": 4800,
+      "byCategory": {
+        "entity": 2400,
+        "script-block": 800,
+        "unmatched-tag": 1600
+      },
+      "answers": 200
+    }
+  ],
+  "reconcile": [
+    {
+      "group": "G1 抓取为主 25%",
+      "richShare": 0.25,
+      "markers": 3200,
+      "byType": {
+        "comment": 400,
+        "entity": 800,
+        "paired-tag": 1200,
+        "raw-block": 400,
+        "void-tag": 400
+      },
+      "byRule": {
+        "R1": 1200,
+        "R2": 400,
+        "R3": 800,
+        "R4": 400,
+        "R5": 400
+      },
+      "logged": 1600,
+      "logByCategory": {
+        "entity": 800,
+        "script-block": 400,
+        "unmatched-tag": 400
+      },
+      "gapByRule": {
+        "R1": 800,
+        "R2": 400,
+        "R3": 0,
+        "R4": 400,
+        "R5": 0
+      },
+      "gap": 1600,
+      "deviationPP": -50
+    },
+    {
+      "group": "G2 均衡 50%",
+      "richShare": 0.5,
+      "markers": 5600,
+      "byType": {
+        "comment": 800,
+        "entity": 1200,
+        "paired-tag": 2400,
+        "raw-block": 400,
+        "void-tag": 800
+      },
+      "byRule": {
+        "R1": 2400,
+        "R2": 800,
+        "R3": 1200,
+        "R4": 800,
+        "R5": 400
+      },
+      "logged": 2400,
+      "logByCategory": {
+        "entity": 1200,
+        "script-block": 400,
+        "unmatched-tag": 800
+      },
+      "gapByRule": {
+        "R1": 1600,
+        "R2": 800,
+        "R3": 0,
+        "R4": 800,
+        "R5": 0
+      },
+      "gap": 3200,
+      "deviationPP": -57.14285714285714
+    },
+    {
+      "group": "G3 CMS 为主 75%",
+      "richShare": 0.75,
+      "markers": 8000,
+      "byType": {
+        "comment": 1200,
+        "entity": 1600,
+        "paired-tag": 3600,
+        "raw-block": 400,
+        "void-tag": 1200
+      },
+      "byRule": {
+        "R1": 3600,
+        "R2": 1200,
+        "R3": 1600,
+        "R4": 1200,
+        "R5": 400
+      },
+      "logged": 3200,
+      "logByCategory": {
+        "entity": 1600,
+        "script-block": 400,
+        "unmatched-tag": 1200
+      },
+      "gapByRule": {
+        "R1": 2400,
+        "R2": 1200,
+        "R3": 0,
+        "R4": 1200,
+        "R5": 0
+      },
+      "gap": 4800,
+      "deviationPP": -60
+    },
+    {
+      "group": "G4 全富文本 100%",
+      "richShare": 1,
+      "markers": 11200,
+      "byType": {
+        "comment": 1600,
+        "entity": 2400,
+        "paired-tag": 4800,
+        "raw-block": 800,
+        "void-tag": 1600
+      },
+      "byRule": {
+        "R1": 4800,
+        "R2": 1600,
+        "R3": 2400,
+        "R4": 1600,
+        "R5": 800
+      },
+      "logged": 4800,
+      "logByCategory": {
+        "entity": 2400,
+        "script-block": 800,
+        "unmatched-tag": 1600
+      },
+      "gapByRule": {
+        "R1": 3200,
+        "R2": 1600,
+        "R3": 0,
+        "R4": 1600,
+        "R5": 0
+      },
+      "gap": 6400,
+      "deviationPP": -57.14285714285714
+    }
+  ],
+  "cleaned": [
+    {
+      "group": "G1 抓取为主 25%",
+      "markersAfterClean": 0,
+      "errorsAfterClean": 0,
+      "segmentsChanged": 400,
+      "bytesBefore": 156214,
+      "bytesAfter": 116934
+    },
+    {
+      "group": "G2 均衡 50%",
+      "markersAfterClean": 0,
+      "errorsAfterClean": 0,
+      "segmentsChanged": 800,
+      "bytesBefore": 170391,
+      "bytesAfter": 113305
+    },
+    {
+      "group": "G3 CMS 为主 75%",
+      "markersAfterClean": 0,
+      "errorsAfterClean": 0,
+      "segmentsChanged": 1200,
+      "bytesBefore": 184680,
+      "bytesAfter": 109746
+    },
+    {
+      "group": "G4 全富文本 100%",
+      "markersAfterClean": 0,
+      "errorsAfterClean": 0,
+      "segmentsChanged": 1600,
+      "bytesBefore": 235976,
+      "bytesAfter": 121746
+    }
+  ],
+  "falsePositives": {
+    "total": 10,
+    "changed": 8,
+    "changedRate": 0.8,
+    "lostRunes": 77,
+    "byRule": {
+      "R1": 6,
+      "R2": 2,
+      "R3": 1,
+      "R4": 1
+    },
+    "items": [
+      {
+        "id": "F1",
+        "before": "泛型声明 List\u003cString\u003e 与 Map\u003cK,V\u003e 写法",
+        "after": "泛型声明 List 与 Map 写法",
+        "changed": true,
+        "rules": [
+          "R1",
+          "R1"
+        ]
+      },
+      {
+        "id": "F2",
+        "before": "条件判断 a\u003cb 且 b\u003e0 时触发",
+        "after": "条件判断 a0 时触发",
+        "changed": true,
+        "rules": [
+          "R1"
+        ]
+      },
+      {
+        "id": "F3",
+        "before": "HTML 实体 \u0026copy; 表示版权符号",
+        "after": "HTML 实体  表示版权符号",
+        "changed": true,
+        "rules": [
+          "R3"
+        ]
+      },
+      {
+        "id": "F4",
+        "before": "模板里的 \u003ctitle\u003e 应放在 head 内",
+        "after": "模板里的  应放在 head 内",
+        "changed": true,
+        "rules": [
+          "R1"
+        ]
+      },
+      {
+        "id": "F5",
+        "before": "换行可以写 \u003cbr\u003e 或 \u003cbr/\u003e",
+        "after": "换行可以写  或 ",
+        "changed": true,
+        "rules": [
+          "R2",
+          "R2"
+        ]
+      },
+      {
+        "id": "F6",
+        "before": "注释 \u003c!--#include file=\"x\"--\u003e 是模板指令",
+        "after": "注释  是模板指令",
+        "changed": true,
+        "rules": [
+          "R4"
+        ]
+      },
+      {
+        "id": "F7",
+        "before": "正则 ^\u003ca.*?\u003e$ 匹配开始标签",
+        "after": "正则 ^$ 匹配开始标签",
+        "changed": true,
+        "rules": [
+          "R1"
+        ]
+      },
+      {
+        "id": "F8",
+        "before": "单独的小于号 \u003c 不是标签",
+        "after": "单独的小于号 \u003c 不是标签",
+        "changed": false,
+        "rules": null
+      },
+      {
+        "id": "F9",
+        "before": "C++ 的 vector\u003cint\u003e 容器",
+        "after": "C++ 的 vector 容器",
+        "changed": true,
+        "rules": [
+          "R1"
+        ]
+      },
+      {
+        "id": "F10",
+        "before": "SQL 条件 WHERE a \u003c 10 AND b \u003e 5",
+        "after": "SQL 条件 WHERE a \u003c 10 AND b \u003e 5",
+        "changed": false,
+        "rules": null
+      }
+    ]
+  },
+  "adversarial": [
+    {
+      "before": "\u003cdiv\u003e\u003cspan\u003e甲\u003c/span\u003e\u003cbr\u003e乙\u003c/div\u003e",
+      "after": "甲乙",
+      "markers": 5,
+      "clean": true
+    },
+    {
+      "before": "a\u0026amp;b\u0026#160;c\u0026#xA0;d",
+      "after": "abcd",
+      "markers": 3,
+      "clean": true
+    },
+    {
+      "before": "\u003c!-- 注释 --\u003e\u003c!DOCTYPE html\u003e正文",
+      "after": "正文",
+      "markers": 2,
+      "clean": true
+    },
+    {
+      "before": "\u003cscript type=\"text/javascript\"\u003evar x = \"\u003cp\u003e\";\u003c/script\u003e后文",
+      "after": "后文",
+      "markers": 1,
+      "clean": true
+    },
+    {
+      "before": "\u003cSTYLE\u003e.x{content:\"\u003ci\u003e\"}\u003c/STYLE\u003e尾",
+      "after": "尾",
+      "markers": 1,
+      "clean": true
+    },
+    {
+      "before": "x \u0026am\u003cfoo\u003ep; y",
+      "after": "x  y",
+      "markers": 1,
+      "clean": true
+    },
+    {
+      "before": "x \u0026#1\u003cdiv\u003e60; y",
+      "after": "x  y",
+      "markers": 1,
+      "clean": true
+    },
+    {
+      "before": "\u003cimg src=\"a\u003eb.png\" alt=\"x\"\u003e后文",
+      "after": "后文",
+      "markers": 1,
+      "clean": true
+    },
+    {
+      "before": "\u003cp title=\"未闭合\u003e正文",
+      "after": "\u003cp title=\"未闭合\u003e正文",
+      "markers": 0,
+      "clean": true
+    }
+  ]
+}
