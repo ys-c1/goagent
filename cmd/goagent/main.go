@@ -5,6 +5,7 @@ import (
 	"os"
 
 	"goagent/api"
+	"goagent/internal/toolcode"
 )
 
 func main() {
@@ -38,4 +39,25 @@ func main() {
 
 	obj, err := api.ParseJSON("```json\n{\"answer\":\"ok\",\"cite\":[\"kb#1\"]}\n```")
 	fmt.Println("json=", obj, "err=", err)
+
+	// 工具返回码语义分类演示：202 是异步受理（非零但不是失败），
+	// 不能用 code==0 的二分判定；完整证据链见 artifacts/tool-returncode-202-report.md。
+	cat := toolcode.DefaultCatalog()
+	fmt.Println("tool-code semantics (per-tool catalog):")
+	for _, tc := range []struct {
+		tool string
+		code int
+	}{
+		{"export_report", 0},
+		{"export_report", 202},
+		{"batch_index", 202},
+		{"kb_search", 429},
+		{"doc_read", 403},
+		{"create_ticket", 400},
+		{"payment_charge", 503},
+	} {
+		spec, class, action := cat.Classify(tc.tool, tc.code)
+		fmt.Printf("  %-15s code=%-3d -> %-10s %-9s retry=%-5v %s\n",
+			tc.tool, tc.code, class, action, spec.Retryable, spec.Meaning)
+	}
 }
