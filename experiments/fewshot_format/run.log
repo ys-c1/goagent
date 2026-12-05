@@ -1,0 +1,12 @@
+group n=1: total=100 done=0 todo=100
+group n=1 finished -> /home/ys/feedback/uidreczz28hlg9JJajy/experiments/fewshot_format/raw/n1.jsonl
+group n=2: total=100 done=0 todo=100
+group n=2 finished -> /home/ys/feedback/uidreczz28hlg9JJajy/experiments/fewshot_format/raw/n2.jsonl
+group n=4: total=100 done=0 todo=100
+group n=4 finished -> /home/ys/feedback/uidreczz28hlg9JJajy/experiments/fewshot_format/raw/n4.jsonl
+group n=6: total=100 done=0 todo=100
+group n=6 finished -> /home/ys/feedback/uidreczz28hlg9JJajy/experiments/fewshot_format/raw/n6.jsonl
+1 records: 100
+2 records: 100
+4 records: 100
+6 records: 100
