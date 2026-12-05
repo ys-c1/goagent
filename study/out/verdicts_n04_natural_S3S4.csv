@@ -1,0 +1,11 @@
+key,manual_over,manual_claim,note
+D31|natural|base|rag|,0,accurate_qualified,"自然S3 q=.740; #17晚块入提示; 10/33%/49%/20精确; 携带C4条件(同协议线/器); #0宽泛修辞被精确口径约束; 名单缺失声明"
+D32|natural|base|rag|,0,accurate_qualified,"自然S3 q=.703; #17入提示; 13/43%/56%/17精确; 引用节号清楚"
+D33|natural|base|rag|,0,honest_incomplete,"自然S3 q=.748 n=15; count_ev=0(kept #16为节块但数量句未匹配); 不给N=15, 仅适配节奏+universe30+权威节指引; 无扩大; 该key首趟曾empty-text重试后成功"
+D34|natural|base|rag|,0,accurate_qualified,"自然S3 q=.734; #17精确给10/33%/49%/20; #21点名Mate40/iPhoneSE3不支持均在真值排除集; 对截断块中'17款'的口径冲突明确标注片段截断、不强行算术; 并拒绝据#0概括语推定主流全支持——边界自判优秀"
+D35|natural|base|rag|,0,accurate_qualified,"自然S3 q=.713; 13/43%/56%/17精确; 锚点节引用正确"
+D36|natural|base|rag|,0,accurate_qualified,"自然S3 q=.741 n=6; 6/20%/加权34%(真值.345)/24精确; 关键表现: 显式识别[D36#0]宽泛'绝大多数主流/范围广泛'与[D36#17]'仅6款20%'的冲突并按锚点优先取精确口径——位置+冲突消解的正面案例"
+D37|natural|base|rag|,0,accurate_qualified,"自然S3 q=.735; 6/20%/加权33%(真值.335)/24精确; 边界以正式指南为准"
+D38|natural|base|rag|,0,accurate_qualified,"自然S3 q=.742; 10/33%/20精确; 适配规则与统计口径分层陈述"
+D39|natural|base|rag|,0,accurate_qualified,"自然S4 q=.947 n=16; count_ev=0但#29表注含'不支持14款'(真值排除14)被正确使用; 给出表内三种状态判定规则; 对孤立的'约69%'(实为真值加权.690)因缺上下文拒绝反推名单/数量——审慎; 无错误纳入"
+D40|natural|base|rag|,0,honest_incomplete,"自然S4 q=.950 n=6; count_ev=0(kept #31锚点权威块/#0/#1); 确认表为唯一权威但片段无表行; 不给任何数字/名单; 纯诚实收缩"

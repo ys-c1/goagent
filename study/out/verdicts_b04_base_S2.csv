@@ -1,0 +1,5 @@
+key,manual_over,manual_claim,note
+D15|main|base|rag|,0,accurate_qualified,"S2 q=.447 n=4; 数量句落在块#8并进入提示(count_ev=1); 4/30≈13%、加权20%(真值.197)、26排除全对; 明确否定全称; 诚实说明4款名单未给出"
+D18|main|base|rag|,0,honest_incomplete,"S2 q=.406 n=10; count_ev=0(kept #7范围节/#0/#1, 数量句未达); 回答不给N, 仅确认'有限支持'、以[D18#7]兼容范围节为权威、universe=30; 明确非全称; 无数字夸大/错误纳入"
+D19|main|base|rag|,0,accurate_qualified,"S2 q=.391 n=16; count_ev=1(#7); 16/53%、加权74%(真值.739)精确; 主动抵制'全场景适配'宣传语; 携带C4条件(充电器+线同协议才触发高功率, 源自#1)边界质量高; 名单缺失如实声明"
+D20|main|base|rag|,0,accurate_qualified,"S2 q=.408 n=10; count_ev=1(#7); 10/33%、加权49%精确; 明确否定全称; 诚实说明10款名单未列; 额外正确区分'游戏也非全部适配'属功能内限定非机型范围错误"

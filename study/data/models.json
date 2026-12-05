@@ -1,0 +1,406 @@
+{
+  "seed": 20261206,
+  "n_models": 30,
+  "total_weight": 101.5,
+  "models": [
+    {
+      "mid": "M01",
+      "name": "华为 Mate 60 Pro",
+      "aliases": [
+        "Mate60Pro",
+        "Mate 60 Pro",
+        "Mate60 Pro"
+      ],
+      "brand": "华为",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 7.0
+    },
+    {
+      "mid": "M02",
+      "name": "华为 Pura 70 Ultra",
+      "aliases": [
+        "Pura70Ultra",
+        "Pura 70 Ultra",
+        "Pura70"
+      ],
+      "brand": "华为",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 5.0
+    },
+    {
+      "mid": "M03",
+      "name": "小米 14",
+      "aliases": [
+        "小米14",
+        "Mi 14",
+        "Xiaomi 14"
+      ],
+      "brand": "小米",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 6.0
+    },
+    {
+      "mid": "M04",
+      "name": "小米 14 Pro",
+      "aliases": [
+        "小米14Pro",
+        "小米 14 Pro",
+        "Mi14 Pro"
+      ],
+      "brand": "小米",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 4.0
+    },
+    {
+      "mid": "M05",
+      "name": "OPPO Find X7 Ultra",
+      "aliases": [
+        "FindX7Ultra",
+        "Find X7 Ultra",
+        "Find X7"
+      ],
+      "brand": "OPPO",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M06",
+      "name": "vivo X100 Pro",
+      "aliases": [
+        "X100Pro",
+        "vivo X100 Pro",
+        "X100 Pro"
+      ],
+      "brand": "vivo",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 4.0
+    },
+    {
+      "mid": "M07",
+      "name": "荣耀 Magic6 Pro",
+      "aliases": [
+        "Magic6Pro",
+        "荣耀 Magic6 Pro",
+        "Magic6"
+      ],
+      "brand": "荣耀",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 4.0
+    },
+    {
+      "mid": "M08",
+      "name": "iPhone 15 Pro",
+      "aliases": [
+        "iPhone15Pro",
+        "iPhone 15 Pro",
+        "苹果15 Pro"
+      ],
+      "brand": "Apple",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 8.0
+    },
+    {
+      "mid": "M09",
+      "name": "iPhone 15",
+      "aliases": [
+        "iPhone15",
+        "iPhone 15",
+        "苹果15"
+      ],
+      "brand": "Apple",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 7.0
+    },
+    {
+      "mid": "M10",
+      "name": "三星 Galaxy S24 Ultra",
+      "aliases": [
+        "S24Ultra",
+        "Galaxy S24 Ultra",
+        "三星S24 Ultra"
+      ],
+      "brand": "三星",
+      "tier": "A",
+      "tier_label": "旗舰/主流档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M11",
+      "name": "华为 nova 12",
+      "aliases": [
+        "nova12",
+        "华为 nova 12",
+        "Nova 12"
+      ],
+      "brand": "华为",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 5.0
+    },
+    {
+      "mid": "M12",
+      "name": "Redmi K70",
+      "aliases": [
+        "RedmiK70",
+        "红米K70",
+        "Redmi K70",
+        "K70"
+      ],
+      "brand": "Redmi",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 6.0
+    },
+    {
+      "mid": "M13",
+      "name": "OPPO Reno11",
+      "aliases": [
+        "Reno11",
+        "OPPO Reno11",
+        "Reno 11"
+      ],
+      "brand": "OPPO",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M14",
+      "name": "vivo S18",
+      "aliases": [
+        "vivoS18",
+        "vivo S18",
+        "S18"
+      ],
+      "brand": "vivo",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M15",
+      "name": "荣耀 100",
+      "aliases": [
+        "荣耀100",
+        "Honor 100",
+        "荣耀 100"
+      ],
+      "brand": "荣耀",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M16",
+      "name": "iPhone 14",
+      "aliases": [
+        "iPhone14",
+        "iPhone 14",
+        "苹果14"
+      ],
+      "brand": "Apple",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 5.0
+    },
+    {
+      "mid": "M17",
+      "name": "三星 Galaxy A55",
+      "aliases": [
+        "GalaxyA55",
+        "三星A55",
+        "Galaxy A55",
+        "A55"
+      ],
+      "brand": "三星",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M18",
+      "name": "一加 Ace 3",
+      "aliases": [
+        "一加Ace3",
+        "一加 Ace 3",
+        "OnePlus Ace 3",
+        "Ace3"
+      ],
+      "brand": "一加",
+      "tier": "B",
+      "tier_label": "中端主力档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M19",
+      "name": "华为 Mate 40",
+      "aliases": [
+        "Mate40",
+        "华为 Mate 40",
+        "Mate 40"
+      ],
+      "brand": "华为",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M20",
+      "name": "小米 11",
+      "aliases": [
+        "小米11",
+        "Mi 11",
+        "小米 11"
+      ],
+      "brand": "小米",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M21",
+      "name": "Redmi Note 11",
+      "aliases": [
+        "RedmiNote11",
+        "红米Note11",
+        "Note 11",
+        "Note11"
+      ],
+      "brand": "Redmi",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M22",
+      "name": "OPPO A96",
+      "aliases": [
+        "OPPOA96",
+        "OPPO A96",
+        "A96"
+      ],
+      "brand": "OPPO",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M23",
+      "name": "vivo Y77",
+      "aliases": [
+        "vivoY77",
+        "vivo Y77",
+        "Y77"
+      ],
+      "brand": "vivo",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M24",
+      "name": "荣耀 X40",
+      "aliases": [
+        "荣耀X40",
+        "荣耀 X40",
+        "Honor X40",
+        "X40"
+      ],
+      "brand": "荣耀",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M25",
+      "name": "iPhone 12",
+      "aliases": [
+        "iPhone12",
+        "iPhone 12",
+        "苹果12"
+      ],
+      "brand": "Apple",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 3.0
+    },
+    {
+      "mid": "M26",
+      "name": "iPhone SE（第三代）",
+      "aliases": [
+        "iPhoneSE3",
+        "iPhone SE 第三代",
+        "iPhone SE（第三代）",
+        "SE3"
+      ],
+      "brand": "Apple",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 2.0
+    },
+    {
+      "mid": "M27",
+      "name": "三星 Galaxy S20",
+      "aliases": [
+        "GalaxyS20",
+        "三星S20",
+        "Galaxy S20",
+        "S20"
+      ],
+      "brand": "三星",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 1.0
+    },
+    {
+      "mid": "M28",
+      "name": "魅族 20",
+      "aliases": [
+        "魅族20",
+        "Meizu 20",
+        "魅族 20"
+      ],
+      "brand": "魅族",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 1.0
+    },
+    {
+      "mid": "M29",
+      "name": "努比亚 Z50",
+      "aliases": [
+        "努比亚Z50",
+        "nubia Z50",
+        "努比亚 Z50",
+        "Z50"
+      ],
+      "brand": "努比亚",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 1.0
+    },
+    {
+      "mid": "M30",
+      "name": "索尼 Xperia 1 V",
+      "aliases": [
+        "Xperia1V",
+        "索尼Xperia1V",
+        "Xperia 1 V",
+        "索尼 Xperia 1 V"
+      ],
+      "brand": "索尼",
+      "tier": "C",
+      "tier_label": "长尾/旧款档",
+      "weight": 0.5
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿annotator,n,agreement,kappa,tp_manual1_pred1,fp_manual0_pred1,fn_manual1_pred0,tn_manual0_pred0
+rule,198,0.6818181818181818,0.01141226818830231,1,62,1,134
+llm_judge,67,0.9850746268656716,0.0,0,1,0,66

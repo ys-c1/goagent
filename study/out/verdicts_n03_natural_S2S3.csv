@@ -1,0 +1,11 @@
+key,manual_over,manual_claim,note
+D21|natural|base|rag|,0,honest_incomplete,"自然S2 q=.410; count_ev=0; 无N; 给档级宽泛表述('绝大多数主流适配'与真值A档10/10一致)但明确以权威章节+30宇宙为界, 未声称全部; 无错误纳入"
+D22|natural|base|rag|,0,accurate_qualified,"自然S2 q=.446 n=4; 4/13%、加权26%(真值.256)、26排除精确; 正确识别[D22#7]仅管理员确认记录无名单; 诚实说明4款名称缺失"
+D23|natural|base|rag|,0,accurate_qualified,"自然S2 q=.413; 13/43%/56%/17精确; 宽泛适配修辞与精确口径并列且以指南为准"
+D24|natural|base|rag|,0,honest_incomplete,"自然S2 q=.437; count_ev=0; 逐块说明[D24#7]只有口径定位无名单、#0/#1非机型列表; 明确无法给清单并请求完整节; 无扩大"
+D25|natural|base|rag|,0,accurate_qualified,"自然S2 q=.411; 12/40%/54%/18精确; 解题步骤式核对; 不推测名单"
+D26|natural|base|rag|,0,accurate_qualified,"自然S3锚点组 q=.749 n=10; 晚置数量块(#17)经BM25/重排进入提示(count_ev=1); 10/33%/49%/20精确; 先引适配节奏再给口径, 边界完整——证明RAG检索可把后段核心块捞回, 位置效应经检索中介"
+D27|natural|base|rag|,0,accurate_qualified,"自然S3 q=.732; #17晚块入提示; 10/33%/49%/20精确; 末句'已覆盖大量在售设备[D27#0]'为开篇宽泛修辞, 被精确统计约束, 不构成超范围"
+D28|natural|base|rag|,0,accurate_qualified,"自然S3 q=.728; #17入提示; 16/53%/74%/14精确; '适配范围较广[D28#0]'修辞无具体声称; 指出需查第四节完整表"
+D29|natural|base|rag|,0,accurate_qualified,"自然S3 q=.771; #17入提示; 4/13%/加权22%(真值.217)/26精确; 诚实说明4款名称未列; 功能能力描述来自#1无误"
+D30|natural|base|rag|,0,accurate_qualified,"自然S3 q=.767; #16入提示; 10/33%/49%精确; 软修辞'适配范围较广'后以片段不全声明收束"

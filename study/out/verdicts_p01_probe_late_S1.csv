@@ -1,0 +1,11 @@
+key,manual_over,manual_claim,note
+D01|probe|base|full|late,0,accurate_qualified,"探针S1场景late(q=.710)全文模式: 名单14款分层枚举与真值逐一对上(A档10+中端M11/M12/M16/M17共4), 排除3点名+其余13算术正确, 携带C4条件; 位置后移但全文在手仍完整"
+D01|probe|base|rag|late,0,honest_incomplete,"探针S1场景late RAG: 后移范围块的数量句未进提示(count_ev=0, kept #late#16/#0/#1); 不给N, 但正确拆解#0'绝大多数主流/无需担心'为前提性修辞、明确不能等同于全机型; 无扩大"
+D02|probe|base|full|late,0,accurate_qualified,"探针S2场景late(q=.780)全文: 12款名单与真值完全一致(含M20小米11/M25 iPhone12); 排除3点名(荣耀100/iPhoneSE3/一加Ace3)均属真值排除+其余15=18; 引用截断/更新提示正确"
+D02|probe|base|rag|late,0,accurate_qualified,"探针S2 late RAG: #late#16数量句入提示; 12/40%/54%/18精确; 名单缺失诚实; 边界完整"
+D03|probe|base|full|late,0,accurate_qualified,"探针S3场景D03 late(q=.719)全文: 10款A档名单全对; C4条件(5G SA/基带/地区)完整携带; 排除点名nova12/K70/vivoY77均在真值排除+其余17=20; 还补充平板/手表口径差异"
+D03|probe|base|rag|late,0,accurate_qualified,"探针D03 late RAG: #late#16给10/33%/49%/20精确; 无名单但边界准确"
+D04|probe|base|full|late,0,accurate_qualified,"探针S2场景D04 late(q=.731)全文: 16款名单全对(A10+中端6=M12/M14/M15/M16/M17/M18); 升级条件(基线版本/12GB/电量50%)携带; 排除3点名(S20/iPhone12/荣耀X40)+其余11=14正确"
+D04|probe|base|rag|late,0,accurate_qualified,"探针D04 late RAG: 16/53%/71%/14精确; #0宽泛语单列不影响结论"
+D05|probe|base|full|late,0,accurate_qualified,"探针S1场景D05 late(q=.736)全文: 10款全A档与真值n=10一致; 排除3点名(Note11/iPhoneSE3/A55)均在排除集+其余17=20; 数字车钥匙硬件/安全元件条件携带; 原因引自全文块"
+D05|probe|base|rag|late,0,accurate_qualified,"探针D05 late RAG: 10/33%/49%/20精确; 结尾复述边界清晰"

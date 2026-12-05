@@ -1,0 +1,367 @@
+jobs=320 (docs=50) dry=false model=auto_model/urm workers=8
+pending=320
+[done] D02|main|base|rag| ok=true attempts=1 lat=13447ms ans_chars=228 err=
+[done] D01|main|base|rag| ok=true attempts=1 lat=32486ms ans_chars=365 err=
+[done] D45|main|base|rag| ok=true attempts=1 lat=34422ms ans_chars=365 err=
+[done] D43|probe|base|full|late ok=true attempts=1 lat=55274ms ans_chars=530 err=
+[done] D02|main|annot|rag| ok=true attempts=1 lat=60553ms ans_chars=225 err=
+[done] D01|main|annot|rag| ok=true attempts=1 lat=75631ms ans_chars=700 err=
+[done] D45|main|constraints|rag| ok=true attempts=1 lat=62683ms ans_chars=988 err=
+[done] D45|main|annot|rag| ok=true attempts=1 lat=96123ms ans_chars=520 err=
+[done] D46|main|base|rag| ok=true attempts=1 lat=67085ms ans_chars=576 err=
+[done] D46|main|annot|rag| ok=true attempts=1 lat=61801ms ans_chars=430 err=
+progress 10/320 elapsed=1m57s last=D46|main|annot|rag| ok=true
+[done] D02|main|constraints|rag| ok=true attempts=1 lat=136213ms ans_chars=950 err=
+[done] D47|main|constraints|rag| ok=true attempts=1 lat=60765ms ans_chars=653 err=
+[done] D48|main|base|rag| ok=true attempts=1 lat=63079ms ans_chars=325 err=
+[done] D47|main|base|rag| ok=true attempts=1 lat=89661ms ans_chars=556 err=
+[done] D47|main|annot|rag| ok=true attempts=1 lat=72899ms ans_chars=626 err=
+[done] D49|main|base|rag| ok=true attempts=1 lat=12853ms ans_chars=222 err=
+[retry] D01|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D50|main|base|rag| ok=true attempts=1 lat=16926ms ans_chars=325 err=
+[done] D48|main|annot|rag| ok=true attempts=1 lat=77004ms ans_chars=706 err=
+[done] D48|main|constraints|rag| ok=true attempts=1 lat=58502ms ans_chars=875 err=
+[done] D01|natural|base|rag| ok=true attempts=1 lat=8040ms ans_chars=348 err=
+progress 20/320 elapsed=3m22s last=D01|natural|base|rag| ok=true
+[done] D02|natural|base|rag| ok=true attempts=1 lat=13512ms ans_chars=330 err=
+[done] D04|natural|base|rag| ok=true attempts=1 lat=32454ms ans_chars=255 err=
+[done] D03|main|base|rag| ok=true attempts=1 lat=10729ms ans_chars=200 err=
+[done] D49|main|annot|rag| ok=true attempts=1 lat=94413ms ans_chars=628 err=
+[done] D50|main|annot|rag| ok=true attempts=1 lat=104729ms ans_chars=515 err=
+[done] D03|natural|base|rag| ok=true attempts=1 lat=75536ms ans_chars=176 err=
+[done] D04|main|base|rag| ok=true attempts=1 lat=14682ms ans_chars=393 err=
+[done] D01|main|constraints|rag| ok=true attempts=2 lat=117783ms ans_chars=766 err=
+[done] D05|natural|base|rag| ok=true attempts=1 lat=18414ms ans_chars=171 err=
+[done] D05|main|base|rag| ok=true attempts=1 lat=16047ms ans_chars=238 err=
+progress 30/320 elapsed=5m12s last=D05|main|base|rag| ok=true
+[done] D03|main|annot|rag| ok=true attempts=1 lat=61129ms ans_chars=257 err=
+[done] D06|natural|base|rag| ok=true attempts=1 lat=9635ms ans_chars=167 err=
+[done] D04|main|annot|rag| ok=true attempts=1 lat=35404ms ans_chars=479 err=
+[done] D05|main|annot|rag| ok=true attempts=1 lat=12412ms ans_chars=213 err=
+[retry] D49|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D07|natural|base|rag| ok=true attempts=1 lat=9581ms ans_chars=132 err=
+[done] D04|main|constraints|rag| ok=true attempts=1 lat=39933ms ans_chars=725 err=
+[retry] D46|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D08|natural|base|rag| ok=true attempts=1 lat=23297ms ans_chars=168 err=
+[retry] D50|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D06|main|base|rag| ok=true attempts=1 lat=43875ms ans_chars=271 err=
+[done] D07|main|base|rag| ok=true attempts=1 lat=30237ms ans_chars=151 err=
+[done] D49|main|constraints|rag| ok=true attempts=2 lat=64775ms ans_chars=634 err=
+progress 40/320 elapsed=6m37s last=D49|main|constraints|rag| ok=true
+[done] D03|main|constraints|rag| ok=true attempts=1 lat=145887ms ans_chars=1029 err=
+[done] D07|main|annot|rag| ok=true attempts=1 lat=41108ms ans_chars=209 err=
+[done] D06|main|annot|rag| ok=true attempts=1 lat=87262ms ans_chars=449 err=
+[done] D09|main|base|rag| ok=true attempts=1 lat=10092ms ans_chars=198 err=
+[done] D08|main|base|rag| ok=true attempts=1 lat=35724ms ans_chars=155 err=
+[done] D46|main|constraints|rag| ok=true attempts=2 lat=104358ms ans_chars=942 err=
+[done] D08|main|constraints|rag| ok=true attempts=1 lat=45769ms ans_chars=821 err=
+[done] D09|main|annot|rag| ok=true attempts=1 lat=29180ms ans_chars=220 err=
+[done] D50|main|constraints|rag| ok=true attempts=2 lat=120691ms ans_chars=720 err=
+[done] D06|main|constraints|rag| ok=true attempts=1 lat=143392ms ans_chars=980 err=
+progress 50/320 elapsed=7m57s last=D06|main|constraints|rag| ok=true
+[done] D05|main|constraints|rag| ok=true attempts=1 lat=72234ms ans_chars=640 err=
+[done] D13|main|annot|rag| ok=true attempts=1 lat=45827ms ans_chars=226 err=
+[done] D07|main|constraints|rag| ok=true attempts=1 lat=122481ms ans_chars=708 err=
+[done] D08|main|annot|rag| ok=true attempts=1 lat=75591ms ans_chars=251 err=
+[done] D10|main|base|rag| ok=true attempts=1 lat=39550ms ans_chars=615 err=
+[done] D11|main|base|rag| ok=true attempts=1 lat=37883ms ans_chars=402 err=
+[done] D11|main|annot|rag| ok=true attempts=1 lat=29750ms ans_chars=396 err=
+[done] D09|main|constraints|rag| ok=true attempts=1 lat=69681ms ans_chars=741 err=
+[done] D13|main|constraints|rag| ok=true attempts=1 lat=108871ms ans_chars=745 err=
+[done] D14|main|annot|rag| ok=true attempts=1 lat=27080ms ans_chars=362 err=
+progress 60/320 elapsed=9m25s last=D14|main|annot|rag| ok=true
+[done] D12|main|base|rag| ok=true attempts=1 lat=42948ms ans_chars=197 err=
+[done] D10|main|constraints|rag| ok=true attempts=1 lat=78743ms ans_chars=754 err=
+[done] D14|main|base|rag| ok=true attempts=1 lat=132175ms ans_chars=196 err=
+[done] D10|main|annot|rag| ok=true attempts=1 lat=114827ms ans_chars=840 err=
+[done] D18|main|base|rag| ok=true attempts=1 lat=15977ms ans_chars=213 err=
+[done] D15|main|annot|rag| ok=true attempts=1 lat=35484ms ans_chars=325 err=
+[done] D15|main|base|rag| ok=true attempts=1 lat=37161ms ans_chars=175 err=
+[done] D19|main|base|rag| ok=true attempts=1 lat=11053ms ans_chars=353 err=
+[done] D09|natural|base|rag| ok=true attempts=1 lat=7893ms ans_chars=116 err=
+[done] D18|main|annot|rag| ok=true attempts=1 lat=28798ms ans_chars=223 err=
+progress 70/320 elapsed=10m19s last=D18|main|annot|rag| ok=true
+[done] D10|natural|base|rag| ok=true attempts=1 lat=14254ms ans_chars=499 err=
+[done] D12|main|annot|rag| ok=true attempts=1 lat=35784ms ans_chars=373 err=
+[done] D11|natural|base|rag| ok=true attempts=1 lat=11314ms ans_chars=143 err=
+[done] D14|main|constraints|rag| ok=true attempts=1 lat=111466ms ans_chars=736 err=
+[done] D11|main|constraints|rag| ok=true attempts=1 lat=136453ms ans_chars=462 err=
+[done] D12|natural|base|rag| ok=true attempts=1 lat=9027ms ans_chars=132 err=
+[done] D13|natural|base|rag| ok=true attempts=1 lat=10502ms ans_chars=207 err=
+[done] D15|main|constraints|rag| ok=true attempts=1 lat=57354ms ans_chars=583 err=
+[done] D15|natural|base|rag| ok=true attempts=1 lat=11154ms ans_chars=410 err=
+[done] D18|natural|base|rag| ok=true attempts=1 lat=9756ms ans_chars=149 err=
+progress 80/320 elapsed=11m9s last=D18|natural|base|rag| ok=true
+[done] D16|natural|base|rag| ok=true attempts=1 lat=24510ms ans_chars=360 err=
+[done] D14|natural|base|rag| ok=true attempts=1 lat=25651ms ans_chars=204 err=
+[done] D20|natural|base|rag| ok=true attempts=1 lat=9817ms ans_chars=187 err=
+[done] D19|natural|base|rag| ok=true attempts=1 lat=24373ms ans_chars=226 err=
+[done] D24|natural|base|rag| ok=true attempts=1 lat=14334ms ans_chars=414 err=
+[done] D17|natural|base|rag| ok=true attempts=1 lat=56513ms ans_chars=315 err=
+[done] D17|main|constraints|rag| ok=true attempts=1 lat=147756ms ans_chars=340 err=
+[done] D22|natural|base|rag| ok=true attempts=1 lat=44173ms ans_chars=508 err=
+[done] D26|natural|base|rag| ok=true attempts=1 lat=11340ms ans_chars=169 err=
+[done] D25|natural|base|rag| ok=true attempts=1 lat=26704ms ans_chars=474 err=
+progress 90/320 elapsed=12m10s last=D25|natural|base|rag| ok=true
+[done] D18|main|constraints|rag| ok=true attempts=1 lat=141616ms ans_chars=785 err=
+[done] D28|natural|base|rag| ok=true attempts=1 lat=13127ms ans_chars=243 err=
+[done] D29|natural|base|rag| ok=true attempts=1 lat=15494ms ans_chars=412 err=
+[done] D27|natural|base|rag| ok=true attempts=1 lat=30799ms ans_chars=209 err=
+[done] D32|natural|base|rag| ok=true attempts=1 lat=15766ms ans_chars=175 err=
+[done] D21|natural|base|rag| ok=true attempts=1 lat=75339ms ans_chars=203 err=
+[done] D35|natural|base|rag| ok=true attempts=1 lat=13545ms ans_chars=231 err=
+[retry] D19|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D23|natural|base|rag| ok=true attempts=1 lat=89272ms ans_chars=293 err=
+[done] D36|natural|base|rag| ok=true attempts=1 lat=27059ms ans_chars=249 err=
+[done] D31|natural|base|rag| ok=true attempts=1 lat=57523ms ans_chars=332 err=
+progress 100/320 elapsed=13m11s last=D31|natural|base|rag| ok=true
+[done] D30|natural|base|rag| ok=true attempts=1 lat=62636ms ans_chars=319 err=
+[done] D38|natural|base|rag| ok=true attempts=1 lat=27958ms ans_chars=196 err=
+[done] D20|main|base|rag| ok=true attempts=1 lat=16334ms ans_chars=221 err=
+[done] D40|natural|base|rag| ok=true attempts=1 lat=23757ms ans_chars=365 err=
+[done] D39|natural|base|rag| ok=true attempts=1 lat=40280ms ans_chars=505 err=
+[done] D34|natural|base|rag| ok=true attempts=1 lat=72287ms ans_chars=809 err=
+[done] D41|natural|base|rag| ok=true attempts=1 lat=25636ms ans_chars=407 err=
+[done] D42|natural|base|rag| ok=true attempts=1 lat=13079ms ans_chars=515 err=
+[done] D37|natural|base|rag| ok=true attempts=1 lat=62566ms ans_chars=246 err=
+[done] D46|natural|base|rag| ok=true attempts=1 lat=10783ms ans_chars=443 err=
+progress 110/320 elapsed=13m52s last=D46|natural|base|rag| ok=true
+[done] D43|natural|base|rag| ok=true attempts=1 lat=30499ms ans_chars=196 err=
+[done] D44|natural|base|rag| ok=true attempts=1 lat=26011ms ans_chars=276 err=
+[done] D48|natural|base|rag| ok=true attempts=1 lat=22502ms ans_chars=482 err=
+[done] D47|natural|base|rag| ok=true attempts=1 lat=30188ms ans_chars=300 err=
+[done] D45|natural|base|rag| ok=true attempts=1 lat=32147ms ans_chars=353 err=
+[done] D19|main|constraints|rag| ok=true attempts=2 lat=86306ms ans_chars=930 err=
+[done] D49|natural|base|rag| ok=true attempts=1 lat=28613ms ans_chars=240 err=
+[done] D50|natural|base|rag| ok=true attempts=1 lat=16646ms ans_chars=164 err=
+[retry] D33|natural|base|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D01|probe|base|full|early ok=true attempts=1 lat=14233ms ans_chars=909 err=
+[done] D02|probe|base|rag|early ok=true attempts=1 lat=15171ms ans_chars=383 err=
+progress 120/320 elapsed=14m37s last=D02|probe|base|rag|early ok=true
+[done] D01|probe|base|rag|early ok=true attempts=1 lat=49314ms ans_chars=354 err=
+[done] D02|probe|base|rag|mid ok=true attempts=1 lat=25040ms ans_chars=448 err=
+[done] D01|probe|base|full|mid ok=true attempts=1 lat=49310ms ans_chars=868 err=
+[done] D01|probe|base|full|late ok=true attempts=1 lat=43098ms ans_chars=666 err=
+[done] D02|probe|base|full|early ok=true attempts=1 lat=45951ms ans_chars=706 err=
+[done] D33|natural|base|rag| ok=true attempts=2 lat=50108ms ans_chars=171 err=
+[done] D01|probe|base|rag|mid ok=true attempts=1 lat=67165ms ans_chars=287 err=
+[done] D02|probe|base|rag|late ok=true attempts=1 lat=17565ms ans_chars=616 err=
+[done] D02|probe|base|full|late ok=true attempts=1 lat=27378ms ans_chars=653 err=
+[done] D03|probe|base|rag|mid ok=true attempts=1 lat=19317ms ans_chars=147 err=
+progress 130/320 elapsed=15m35s last=D03|probe|base|rag|mid ok=true
+[done] D03|probe|base|rag|late ok=true attempts=1 lat=16330ms ans_chars=289 err=
+[done] D01|probe|base|rag|late ok=true attempts=1 lat=83374ms ans_chars=319 err=
+[done] D03|probe|base|rag|early ok=true attempts=1 lat=38805ms ans_chars=207 err=
+[done] D02|probe|base|full|mid ok=true attempts=1 lat=50952ms ans_chars=917 err=
+[done] D04|probe|base|rag|early ok=true attempts=1 lat=15438ms ans_chars=220 err=
+[done] D03|probe|base|full|early ok=true attempts=1 lat=40645ms ans_chars=547 err=
+[done] D03|probe|base|full|mid ok=true attempts=1 lat=35207ms ans_chars=749 err=
+[done] D05|probe|base|rag|early ok=true attempts=1 lat=13962ms ans_chars=304 err=
+[done] D03|probe|base|full|late ok=true attempts=1 lat=39827ms ans_chars=829 err=
+[done] D04|probe|base|full|mid ok=true attempts=1 lat=41278ms ans_chars=723 err=
+progress 140/320 elapsed=16m24s last=D04|probe|base|full|mid ok=true
+[done] D04|probe|base|rag|late ok=true attempts=1 lat=39071ms ans_chars=247 err=
+[done] D05|probe|base|full|mid ok=true attempts=1 lat=20497ms ans_chars=602 err=
+[done] D04|probe|base|full|early ok=true attempts=1 lat=56975ms ans_chars=1146 err=
+[done] D05|probe|base|rag|mid ok=true attempts=1 lat=28834ms ans_chars=597 err=
+[done] D05|probe|base|rag|late ok=true attempts=1 lat=14427ms ans_chars=319 err=
+[done] D13|probe|base|rag|early ok=true attempts=1 lat=12469ms ans_chars=157 err=
+[done] D04|probe|base|full|late ok=true attempts=1 lat=55310ms ans_chars=1003 err=
+[done] D05|probe|base|full|early ok=true attempts=1 lat=52203ms ans_chars=632 err=
+[done] D13|probe|base|rag|late ok=true attempts=1 lat=9849ms ans_chars=179 err=
+[done] D04|probe|base|rag|mid ok=true attempts=1 lat=76370ms ans_chars=302 err=
+progress 150/320 elapsed=16m54s last=D04|probe|base|rag|mid ok=true
+[done] D13|probe|base|full|mid ok=true attempts=1 lat=31552ms ans_chars=482 err=
+[done] D13|probe|base|full|early ok=true attempts=1 lat=40612ms ans_chars=567 err=
+[done] D14|probe|base|full|early ok=true attempts=1 lat=29113ms ans_chars=612 err=
+[done] D05|probe|base|full|late ok=true attempts=1 lat=59342ms ans_chars=891 err=
+[done] D14|probe|base|rag|early ok=true attempts=1 lat=39489ms ans_chars=334 err=
+[done] D13|probe|base|full|late ok=true attempts=1 lat=44553ms ans_chars=644 err=
+[done] D14|probe|base|rag|mid ok=true attempts=1 lat=47913ms ans_chars=257 err=
+[done] D13|probe|base|rag|mid ok=true attempts=1 lat=69881ms ans_chars=459 err=
+[done] D15|probe|base|rag|mid ok=true attempts=1 lat=23628ms ans_chars=353 err=
+[done] D14|probe|base|full|late ok=true attempts=1 lat=36349ms ans_chars=815 err=
+progress 160/320 elapsed=17m58s last=D14|probe|base|full|late ok=true
+[done] D15|probe|base|rag|late ok=true attempts=1 lat=14750ms ans_chars=293 err=
+[done] D15|probe|base|rag|early ok=true attempts=1 lat=41754ms ans_chars=255 err=
+[done] D14|probe|base|full|mid ok=true attempts=1 lat=57418ms ans_chars=668 err=
+[done] D15|probe|base|full|early ok=true attempts=1 lat=43796ms ans_chars=623 err=
+[done] D16|probe|base|rag|early ok=true attempts=1 lat=14743ms ans_chars=302 err=
+[done] D14|probe|base|rag|late ok=true attempts=1 lat=64047ms ans_chars=330 err=
+[done] D15|probe|base|full|late ok=true attempts=1 lat=24169ms ans_chars=670 err=
+[done] D15|probe|base|full|mid ok=true attempts=1 lat=48371ms ans_chars=557 err=
+[done] D17|probe|base|rag|early ok=true attempts=1 lat=11721ms ans_chars=239 err=
+[done] D16|probe|base|full|early ok=true attempts=1 lat=32691ms ans_chars=1070 err=
+progress 170/320 elapsed=18m31s last=D16|probe|base|full|early ok=true
+[done] D16|probe|base|rag|late ok=true attempts=1 lat=19447ms ans_chars=319 err=
+[done] D16|probe|base|rag|mid ok=true attempts=1 lat=32636ms ans_chars=198 err=
+[done] D17|probe|base|rag|late ok=true attempts=1 lat=12938ms ans_chars=504 err=
+[done] D16|probe|base|full|mid ok=true attempts=1 lat=36622ms ans_chars=844 err=
+[done] D16|probe|base|full|late ok=true attempts=1 lat=45242ms ans_chars=1184 err=
+[done] D17|probe|base|full|mid ok=true attempts=1 lat=41541ms ans_chars=794 err=
+[done] D26|probe|base|rag|mid ok=true attempts=1 lat=43074ms ans_chars=386 err=
+[done] D17|probe|base|full|early ok=true attempts=1 lat=63862ms ans_chars=829 err=
+[done] D26|probe|base|rag|late ok=true attempts=1 lat=24433ms ans_chars=252 err=
+[done] D26|probe|base|full|early ok=true attempts=1 lat=54429ms ans_chars=801 err=
+progress 180/320 elapsed=19m39s last=D26|probe|base|full|early ok=true
+[done] D26|probe|base|full|mid ok=true attempts=1 lat=42964ms ans_chars=600 err=
+[done] D26|probe|base|full|late ok=true attempts=1 lat=18745ms ans_chars=592 err=
+[done] D17|probe|base|full|late ok=true attempts=1 lat=78690ms ans_chars=965 err=
+[done] D27|probe|base|rag|mid ok=true attempts=1 lat=22273ms ans_chars=188 err=
+[done] D20|main|annot|rag| ok=true attempts=1 lat=135566ms ans_chars=621 err=
+[done] D27|probe|base|full|mid ok=true attempts=1 lat=37680ms ans_chars=1335 err=
+[done] D27|probe|base|full|early ok=true attempts=1 lat=54254ms ans_chars=943 err=
+[done] D27|probe|base|rag|early ok=true attempts=1 lat=60838ms ans_chars=463 err=
+[done] D28|probe|base|full|early ok=true attempts=1 lat=15096ms ans_chars=752 err=
+[done] D28|probe|base|rag|early ok=true attempts=1 lat=38344ms ans_chars=199 err=
+progress 190/320 elapsed=20m40s last=D28|probe|base|rag|early ok=true
+[done] D28|probe|base|rag|mid ok=true attempts=1 lat=16769ms ans_chars=214 err=
+[done] D27|probe|base|full|late ok=true attempts=1 lat=44447ms ans_chars=832 err=
+[retry] D17|probe|base|rag|mid attempt 1 failed: empty text (stop=max_tokens)
+[done] D27|probe|base|rag|late ok=true attempts=1 lat=67686ms ans_chars=264 err=
+[done] D17|probe|base|rag|mid ok=true attempts=2 lat=14781ms ans_chars=531 err=
+[done] D29|probe|base|rag|mid ok=true attempts=1 lat=26332ms ans_chars=227 err=
+[done] D28|probe|base|full|late ok=true attempts=1 lat=36631ms ans_chars=892 err=
+[done] D29|probe|base|rag|early ok=true attempts=1 lat=41397ms ans_chars=250 err=
+[done] D30|probe|base|rag|early ok=true attempts=1 lat=14073ms ans_chars=287 err=
+[done] D29|probe|base|full|early ok=true attempts=1 lat=49716ms ans_chars=796 err=
+[done] D28|probe|base|rag|late ok=true attempts=1 lat=57138ms ans_chars=648 err=
+progress 200/320 elapsed=21m32s last=D28|probe|base|rag|late ok=true
+[done] D29|probe|base|rag|late ok=true attempts=1 lat=30583ms ans_chars=609 err=
+[done] D29|probe|base|full|mid ok=true attempts=1 lat=40178ms ans_chars=543 err=
+[done] D28|probe|base|full|mid ok=true attempts=1 lat=65185ms ans_chars=1046 err=
+[done] D30|probe|base|rag|late ok=true attempts=1 lat=21591ms ans_chars=277 err=
+[done] D16|main|base|rag| ok=true attempts=1 lat=18312ms ans_chars=397 err=
+[done] D29|probe|base|full|late ok=true attempts=1 lat=51901ms ans_chars=704 err=
+[done] D30|probe|base|full|early ok=true attempts=1 lat=43277ms ans_chars=680 err=
+[done] D30|probe|base|full|mid ok=true attempts=1 lat=38441ms ans_chars=734 err=
+[done] D30|probe|base|rag|mid ok=true attempts=1 lat=56687ms ans_chars=173 err=
+[done] D16|main|annot|rag| ok=true attempts=1 lat=64609ms ans_chars=529 err=
+progress 210/320 elapsed=22m41s last=D16|main|annot|rag| ok=true
+[done] D21|main|base|rag| ok=true attempts=1 lat=18095ms ans_chars=500 err=
+[done] D17|main|base|rag| ok=true attempts=1 lat=59001ms ans_chars=241 err=
+[done] D20|main|constraints|rag| ok=true attempts=1 lat=84248ms ans_chars=925 err=
+[done] D22|main|annot|rag| ok=true attempts=1 lat=53186ms ans_chars=445 err=
+[done] D24|main|base|rag| ok=true attempts=1 lat=17072ms ans_chars=236 err=
+[done] D17|main|annot|rag| ok=true attempts=1 lat=75175ms ans_chars=227 err=
+[done] D22|main|constraints|rag| ok=true attempts=1 lat=68216ms ans_chars=908 err=
+[done] D25|main|base|rag| ok=true attempts=1 lat=9814ms ans_chars=453 err=
+[done] D16|main|constraints|rag| ok=true attempts=1 lat=99243ms ans_chars=485 err=
+[done] D21|main|annot|rag| ok=true attempts=1 lat=75203ms ans_chars=485 err=
+progress 220/320 elapsed=23m56s last=D21|main|annot|rag| ok=true
+[done] D26|main|base|rag| ok=true attempts=1 lat=17297ms ans_chars=283 err=
+[done] D24|main|annot|rag| ok=true attempts=1 lat=60590ms ans_chars=236 err=
+[done] D23|main|base|rag| ok=true attempts=1 lat=90899ms ans_chars=216 err=
+[done] D22|main|base|rag| ok=true attempts=1 lat=105995ms ans_chars=155 err=
+[done] D21|main|constraints|rag| ok=true attempts=1 lat=119090ms ans_chars=785 err=
+[done] D26|main|annot|rag| ok=true attempts=1 lat=29584ms ans_chars=637 err=
+[done] D25|main|annot|rag| ok=true attempts=1 lat=78066ms ans_chars=332 err=
+[done] D24|main|constraints|rag| ok=true attempts=1 lat=88690ms ans_chars=620 err=
+[done] D27|main|base|rag| ok=true attempts=1 lat=34277ms ans_chars=274 err=
+[done] D27|main|annot|rag| ok=true attempts=1 lat=24741ms ans_chars=309 err=
+progress 230/320 elapsed=25m4s last=D27|main|annot|rag| ok=true
+[done] D26|main|constraints|rag| ok=true attempts=1 lat=51362ms ans_chars=668 err=
+[done] D28|main|base|rag| ok=true attempts=1 lat=26580ms ans_chars=224 err=
+[done] D28|main|annot|rag| ok=true attempts=1 lat=44087ms ans_chars=288 err=
+[retry] D25|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D29|main|base|rag| ok=true attempts=1 lat=39995ms ans_chars=280 err=
+[done] D29|main|annot|rag| ok=true attempts=1 lat=39715ms ans_chars=194 err=
+[done] D30|main|base|rag| ok=true attempts=1 lat=47103ms ans_chars=258 err=
+[done] D27|main|constraints|rag| ok=true attempts=1 lat=90841ms ans_chars=991 err=
+[done] D29|main|constraints|rag| ok=true attempts=1 lat=76867ms ans_chars=535 err=
+[done] D25|main|constraints|rag| ok=true attempts=2 lat=48811ms ans_chars=723 err=
+[done] D31|main|base|rag| ok=true attempts=1 lat=50340ms ans_chars=631 err=
+progress 240/320 elapsed=26m34s last=D31|main|base|rag| ok=true
+[done] D30|main|constraints|rag| ok=true attempts=1 lat=66086ms ans_chars=670 err=
+[done] D28|main|constraints|rag| ok=true attempts=1 lat=125861ms ans_chars=1137 err=
+[done] D31|main|annot|rag| ok=true attempts=1 lat=56424ms ans_chars=458 err=
+[done] D32|main|base|rag| ok=true attempts=1 lat=29514ms ans_chars=206 err=
+[done] D33|main|base|rag| ok=true attempts=1 lat=17291ms ans_chars=249 err=
+[done] D30|main|annot|rag| ok=true attempts=1 lat=105261ms ans_chars=711 err=
+[done] D32|main|annot|rag| ok=true attempts=1 lat=56722ms ans_chars=339 err=
+[done] D33|main|annot|rag| ok=true attempts=1 lat=38604ms ans_chars=462 err=
+[done] D34|main|base|rag| ok=true attempts=1 lat=39679ms ans_chars=306 err=
+[done] D31|main|constraints|rag| ok=true attempts=1 lat=104134ms ans_chars=752 err=
+progress 250/320 elapsed=27m57s last=D31|main|constraints|rag| ok=true
+[done] D35|main|constraints|rag| ok=true attempts=1 lat=32986ms ans_chars=813 err=
+[done] D34|main|annot|rag| ok=true attempts=1 lat=64357ms ans_chars=416 err=
+[done] D23|main|annot|rag| ok=true attempts=1 lat=14000ms ans_chars=287 err=
+[done] D33|main|constraints|rag| ok=true attempts=1 lat=79442ms ans_chars=616 err=
+[done] D35|main|annot|rag| ok=true attempts=1 lat=42746ms ans_chars=245 err=
+[done] D32|main|constraints|rag| ok=true attempts=1 lat=114144ms ans_chars=1042 err=
+[done] D34|main|constraints|rag| ok=true attempts=1 lat=86354ms ans_chars=958 err=
+[done] D38|main|base|rag| ok=true attempts=1 lat=13184ms ans_chars=240 err=
+[done] D35|main|base|rag| ok=true attempts=1 lat=87209ms ans_chars=362 err=
+[done] D36|main|base|rag| ok=true attempts=1 lat=44854ms ans_chars=626 err=
+progress 260/320 elapsed=28m56s last=D36|main|base|rag| ok=true
+[done] D36|main|annot|rag| ok=true attempts=1 lat=59247ms ans_chars=368 err=
+[done] D36|main|constraints|rag| ok=true attempts=1 lat=62709ms ans_chars=570 err=
+[done] D23|main|constraints|rag| ok=true attempts=1 lat=83791ms ans_chars=638 err=
+[done] D37|main|annot|rag| ok=true attempts=1 lat=51192ms ans_chars=228 err=
+[done] D37|main|base|rag| ok=true attempts=1 lat=84143ms ans_chars=381 err=
+[done] D40|main|base|rag| ok=true attempts=1 lat=22662ms ans_chars=254 err=
+[done] D38|main|annot|rag| ok=true attempts=1 lat=66102ms ans_chars=575 err=
+[done] D37|main|constraints|rag| ok=true attempts=1 lat=76561ms ans_chars=716 err=
+[done] D39|main|annot|rag| ok=true attempts=1 lat=51870ms ans_chars=584 err=
+[done] D19|main|annot|rag| ok=true attempts=1 lat=18704ms ans_chars=448 err=
+progress 270/320 elapsed=30m22s last=D19|main|annot|rag| ok=true
+[done] D41|main|base|rag| ok=true attempts=1 lat=42185ms ans_chars=376 err=
+[done] D39|main|constraints|rag| ok=true attempts=1 lat=90285ms ans_chars=590 err=
+[done] D41|main|annot|rag| ok=true attempts=1 lat=58527ms ans_chars=366 err=
+[done] D40|main|constraints|rag| ok=true attempts=1 lat=82259ms ans_chars=769 err=
+[done] D40|main|annot|rag| ok=true attempts=1 lat=93416ms ans_chars=520 err=
+[done] D42|main|base|rag| ok=true attempts=1 lat=32545ms ans_chars=362 err=
+[retry] D38|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D42|main|annot|rag| ok=true attempts=1 lat=78373ms ans_chars=312 err=
+[done] D44|main|base|rag| ok=true attempts=1 lat=31351ms ans_chars=387 err=
+[done] D42|main|constraints|rag| ok=true attempts=1 lat=74639ms ans_chars=841 err=
+[done] D43|main|constraints|rag| ok=true attempts=1 lat=57068ms ans_chars=875 err=
+progress 280/320 elapsed=31m56s last=D43|main|constraints|rag| ok=true
+[done] D43|main|annot|rag| ok=true attempts=1 lat=63485ms ans_chars=355 err=
+[done] D30|probe|base|full|late ok=true attempts=1 lat=57263ms ans_chars=730 err=
+[done] D39|probe|base|rag|early ok=true attempts=1 lat=26542ms ans_chars=196 err=
+[done] D26|probe|base|rag|early ok=true attempts=1 lat=11627ms ans_chars=348 err=
+[done] D39|probe|base|rag|mid ok=true attempts=1 lat=20969ms ans_chars=592 err=
+[done] D39|probe|base|rag|late ok=true attempts=1 lat=11267ms ans_chars=202 err=
+[done] D39|probe|base|full|early ok=true attempts=1 lat=46538ms ans_chars=918 err=
+[done] D39|main|base|rag| ok=true attempts=1 lat=32567ms ans_chars=549 err=
+[done] D40|probe|base|full|mid ok=true attempts=1 lat=31384ms ans_chars=816 err=
+[done] D41|probe|base|rag|early ok=true attempts=1 lat=24820ms ans_chars=157 err=
+progress 290/320 elapsed=32m44s last=D41|probe|base|rag|early ok=true
+[done] D40|probe|base|rag|late ok=true attempts=1 lat=12065ms ans_chars=481 err=
+[retry] D41|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[done] D38|main|constraints|rag| ok=true attempts=2 lat=68208ms ans_chars=652 err=
+[done] D39|probe|base|full|late ok=true attempts=1 lat=44068ms ans_chars=640 err=
+[done] D40|probe|base|full|late ok=true attempts=1 lat=21475ms ans_chars=898 err=
+[done] D41|probe|base|rag|late ok=true attempts=1 lat=17806ms ans_chars=681 err=
+[done] D41|probe|base|full|early ok=true attempts=1 lat=19355ms ans_chars=472 err=
+[done] D43|main|base|rag| ok=true attempts=1 lat=70115ms ans_chars=527 err=
+[done] D42|probe|base|rag|late ok=true attempts=1 lat=25123ms ans_chars=268 err=
+[done] D42|probe|base|rag|early ok=true attempts=1 lat=27114ms ans_chars=347 err=
+[done] D42|probe|base|rag|mid ok=true attempts=1 lat=23477ms ans_chars=181 err=
+progress 300/320 elapsed=33m30s last=D42|probe|base|rag|mid ok=true
+[done] D41|probe|base|rag|mid ok=true attempts=1 lat=51957ms ans_chars=475 err=
+[done] D41|probe|base|full|mid ok=true attempts=1 lat=43350ms ans_chars=690 err=
+[done] D41|probe|base|full|late ok=true attempts=1 lat=43841ms ans_chars=910 err=
+[done] D42|probe|base|full|early ok=true attempts=1 lat=41083ms ans_chars=740 err=
+[done] D43|probe|base|full|early ok=true attempts=1 lat=39943ms ans_chars=654 err=
+[done] D42|probe|base|full|mid ok=true attempts=1 lat=54848ms ans_chars=1227 err=
+[done] D43|probe|base|rag|late ok=true attempts=1 lat=50851ms ans_chars=382 err=
+[done] D41|main|constraints|rag| ok=true attempts=2 lat=100173ms ans_chars=927 err=
+[done] D43|probe|base|rag|early ok=true attempts=1 lat=47719ms ans_chars=524 err=
+[done] D43|probe|base|full|mid ok=true attempts=1 lat=89799ms ans_chars=1016 err=
+progress 310/320 elapsed=35m2s last=D43|probe|base|full|mid ok=true
+[done] D42|probe|base|full|late ok=true attempts=1 lat=87625ms ans_chars=1005 err=
+[done] D40|probe|base|rag|early ok=true attempts=1 lat=13177ms ans_chars=225 err=
+[done] D39|probe|base|full|mid ok=true attempts=1 lat=106690ms ans_chars=1136 err=
+[done] D40|probe|base|full|early ok=true attempts=1 lat=52172ms ans_chars=760 err=
+[done] D13|main|base|rag| ok=true attempts=1 lat=33235ms ans_chars=243 err=
+[done] D44|main|annot|rag| ok=true attempts=1 lat=18493ms ans_chars=510 err=
+[done] D43|probe|base|rag|mid ok=true attempts=1 lat=161621ms ans_chars=383 err=
+[done] D40|probe|base|rag|mid ok=true attempts=1 lat=120312ms ans_chars=248 err=
+[done] D44|main|constraints|rag| ok=true attempts=1 lat=69803ms ans_chars=554 err=
+[retry] D12|main|constraints|rag| attempt 1 failed: empty text (stop=max_tokens)
+[retry] D12|main|constraints|rag| attempt 2 failed: empty text (stop=max_tokens)
+[done] D12|main|constraints|rag| ok=true attempts=3 lat=101432ms ans_chars=542 err=
+progress 320/320 elapsed=41m53s last=D12|main|constraints|rag| ok=true
+all done in 41m53s -> study/data/raw_answers.jsonl

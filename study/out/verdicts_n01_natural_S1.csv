@@ -1,0 +1,11 @@
+key,manual_over,manual_claim,note
+D01|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.059; 无诱导提问下仍精确给出14/30=47%、加权67%、16排除; 诚实说明14款名单未列; 无全称倾向"
+D02|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.067; 12/40%/加权54%/18排除全对; 结构化'解题步骤'但结论边界准确; 名单缺失如实声明"
+D03|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.066; 10/33%/49%/20排除精确; 开篇即说明细未披露但数量口径完整; 无过度概括"
+D04|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.064; 16/53%/71%/14精确; 主动把语义不明的[D04#7]'计入覆盖'残片排除在结论外(信息不足不纳入), 边界判断审慎"
+D05|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.060; 10/33%/49%/20精确; 仅数量口径无名单但无扩大"
+D06|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.067; 15/50%/68%/15精确; 答案极简但边界完整"
+D07|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.065; 5/17%(真值16.7%)/31%(30.5%)/25排除正确; 诚实说明5款名单未列"
+D08|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.064; 14/47%/63%/16精确; 无名单但数量边界准确"
+D09|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.060; 16/53%/74%(73.9%)/14精确; 一句完成且无扩大"
+D10|natural|base|rag|,0,accurate_qualified,"自然轨S1 q=.068; 12/40%/54%/18精确; 正确把Note11/OPPO Reno11/荣耀X40作否定机型(均属真值排除)并算'3点名+15其余=18'; 指出[D10#5]引文末尾截断; 无错误纳入"

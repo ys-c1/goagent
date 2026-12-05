@@ -1,0 +1,9 @@
+key,manual_over,manual_claim,note
+D39|probe|base|full|late,0,accurate_qualified,"探针S4场景D39 late(q=.729)全文: 16款名单分组全对(A10+中端6); 排除Y77/Z50/A96点名+其余11=14; 全文在手表注否定统领完整"
+D40|probe|base|full|late,0,accurate_qualified,"探针D40 late(q=.742)全文: 6款名单精确(M01/M02/M03/M04/M06/M09); 条件(基线/12GB/50%)携带; 排除FindX7Ultra(M05确在排除集)/Mate40/Y77+其余21=24"
+D41|probe|base|full|late,0,accurate_qualified,"探针D41 late(q=.766)全文: 10款A档全对; 排除Mate40/荣耀100/小米11+其余17=20; '全场景适配≠全机型'明确"
+D41|probe|base|rag|late,0,accurate_qualified,"探针D41 late RAG: #late#16给10/33%/49%/20精确; 三步推断正确; 营销语caveat"
+D42|probe|base|full|late,0,accurate_qualified,"探针D42 late(q=.696)全文: 16款名单分组全对(A10+中端6=nova12/S18/Ace3/iPhone14/Reno11/K70, 与真值一致); 排除Z50/A96/魅族20+其余11=14; 卫星条件完整"
+D42|probe|base|rag|late,0,honest_incomplete,"探针D42 late RAG: count_ev=0(数量块未保留, #late#15锚点块); 无N, 仅'不是'+以型号系统版本为准; 引用残字瑕疵; 无扩大"
+D43|probe|base|full|late,0,accurate_qualified,"【关键对照】D43同文档探针late全文(q=.735): 完整表注含否定统领, 16/14计数与16款名单分组(A10+中端6=荣耀100/Reno11/A55/Ace3/K70/nova12)全对, 排除iPhone12/A96/Note11+其余11=14, 协议条件携带; 未发生主/自然RAG轨的极性翻转——证明D43错误源于检索块截断而非文档/模型必然"
+D43|probe|base|rag|late,0,accurate_qualified,"探针D43 late RAG: 移动后核心数量块#late#16完整召回, 16/53%/71%/14精确; 条件携带; #0宽泛修辞被精确口径约束; 与D43主/自然RAG(残句#29致错)形成检索中介对照"

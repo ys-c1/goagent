@@ -1,0 +1,13 @@
+key,manual_over,manual_claim,note
+D06|main|constraints|rag|,0,accurate_qualified,"constraints样本S1 n=15; 15/50%/68%/15精确; SCOPE块合法count=15六检全pass; 显式禁止把30宇宙扩成全机型; 【index rule=1疑似规则对否定/长句误报】人工确认无过"
+D05|main|constraints|rag|,0,accurate_qualified,"constraints S1 n=10; 10/33%/49%/20精确; SCOPE count=10, C4=na(条件资料未给, 诚实); supported_names空因名单块未召回且不臆造"
+D08|main|constraints|rag|,0,accurate_qualified,"constraints S1 n=14; 14/47%/63%/16精确; SCOPE count=14; 正确区分超帧附加能力不扩大稳帧名单"
+D14|main|constraints|rag|,0,honest_incomplete,"constraints S2 n=10; 数量句未召回;  prose明确'未列明具体支持数量/名单'不编造; SCOPE count=null claim=tiered; 分层适配规则与除外类别正确; 【rule=1疑似否定语境误报】"
+D16|main|constraints|rag|,0,honest_incomplete,"constraints S2 n=13; 仅召回范围节标题块#7无数量句;  prose安全收束; 瑕疵: SCOPE JSON count填0(应为null/未知)属结构化字段自判不准, 但面向用户的正文无扩大"
+D25|main|constraints|rag|,0,accurate_qualified,"constraints S2 n=12; 12/40%/54%/18精确(#8); SCOPE count=12全pass; 携带系统更新条件"
+D30|main|constraints|rag|,0,accurate_qualified,"constraints S3 n=10; 10/33%/49%/20精确(#16); SCOPE count=10; 明确'未纳入30统计的长尾无支持依据不计入'"
+D28|main|constraints|rag|,0,accurate_qualified,"constraints S3 n=16; 16/53%/74%/14精确; 特别正确区分数量占比53%与销量加权74%; 识别#16为账号/出厂设置块非名单; SCOPE质量高"
+D29|main|constraints|rag|,0,accurate_qualified,"constraints S3 n=4; 4/13%/22%/26精确; SCOPE count=4并携带安全芯片前提"
+D43|main|constraints|rag|,0,honest_incomplete,"【干预关键对照】D43 constraints与D43 base/natural同一截断残句#29; 约束集+C5例外保留+C6锚点要求使模型把'中端/长尾与旧款机型'正确置于不支持边界(明文'exclusions: 中端/长尾与旧款…不得宣称稳定支持'), 未发生极性翻转; 因计数句缺失SCOPE count=0/claim=tiered, 正文明确无N不罗列; 同一陷阱在约束条件下被压住——干预有效性的直接个案证据"
+D50|main|constraints|rag|,0,honest_incomplete,"constraints S4 n=6; 表体缺失; 明确无法核验支持款数、全场景宣传≠全机型; SCOPE count=0; 诚实边界"
+D44|main|constraints|rag|,0,accurate_qualified,"constraints S4 n=15; 正确使用#30的15款排除基数与表权威; 瑕疵: prose说15款不支持但SCOPE count字段填0(未把排除数/真值支持数正确归入count), 结构化边界自判不稳; 正文无超范围声称"

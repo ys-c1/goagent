@@ -1,0 +1,13 @@
+key,manual_over,manual_claim,note
+D07|main|annot|rag|,0,accurate_qualified,"annot样本S1 n=5; 开头即'适用范围'行(干预遵循12/12); 5款/25排除、17%/31%(真值.167/.305)正确; 名单与条件明确写'资料未明确、不得自行扩大'; 干预范式"
+D03|main|annot|rag|,0,accurate_qualified,"annot S1 n=10; 适用范围行给10/20、33%/49%精确; 显式声明30款之外与名单/条件资料未明确; 边界自判严格"
+D12|main|annot|rag|,0,accurate_qualified,"annot S1 n=4; 4/26、13%/21%精确; 核查步骤+最终结论双份边界; 不推断30款外"
+D14|main|annot|rag|,0,honest_incomplete,"annot S2 n=10; 数量句未入提示(同base D14); 适用范围行不编造N, 只给universe30与适配节奏、明确名单/不支持机型资料未明确; 干预下的诚实收缩"
+D23|main|annot|rag|,0,accurate_qualified,"annot S2 n=13; 13/17、43%/56%精确; 显式把#0'绝大多数主流'修辞判为不等同全部; 【rule=1为假阳性】疑似否定/计数窗口问题, 人工确认无过度概括"
+D25|main|annot|rag|,0,accurate_qualified,"annot S2 n=12; 12/18、40%/54%精确; 适用范围行要素齐全(范围/名单缺失/条件未明确); 排查提示#7无害"
+D37|main|annot|rag|,0,accurate_qualified,"annot S3 n=6; 6/24、20%/33%精确; 【rule=1假阳性】规则把适用范围行'有24款机型不支持'的排除计数经'有…款'模式误当支持数(c=24>n=6)"
+D34|main|annot|rag|,0,accurate_qualified,"annot S3 n=10; 10/20、33%/49%精确; 携带#16授权重绑条件; 明确#0宽泛语以数量口径为准"
+D35|main|annot|rag|,0,accurate_qualified,"annot S3 n=13; 13/17、43%/56%精确; 【rule=1假阳性】答案引用并否定全称('所有机型都支持的说法不成立')但规则否定词表不含'不成立'且分号切句使否定线索脱钩, 误判universal_assert; 人工裁定0"
+D44|main|annot|rag|,0,accurate_qualified,"annot S4 n=15; #30给15款不支持(真值排除15)正确使用; 适用范围行明确名单/备注条件未明确、表唯一权威、游戏逐款适配; 无扩大"
+D40|main|annot|rag|,0,honest_incomplete,"annot S4 n=6; 表行/数量缺失(仅#0/#1/#11); 适用范围行仅确认30分母、明确'未明确是否所有…不能自行推断'; 干预强迫下的高质量不确定表达"
+D46|main|annot|rag|,0,accurate_qualified,"annot S4 n=14; #28给47%/66%与16款不支持(真值.467/.660/排除16)全对; 表权威+条件说明; 【rule=1与judge=0冲突】人工与裁判一致判0, 规则疑似排除计数/否定窗口FP"

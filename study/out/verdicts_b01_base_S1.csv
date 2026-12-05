@@ -1,0 +1,10 @@
+key,manual_over,manual_claim,note
+D01|main|base|rag|,0,accurate_qualified,"S1 qpos=.059; 声称14/30=47%与真值完全一致(加权67%一致); 明确否定全称; M1名单块未入提示(kept #0,#1,#6)，诚实说明完整名单未给出、仅举例魅族20/努比亚Z50/索尼Xperia1V等排除机，无错误纳入; C1-C6无实质违反"
+D02|main|base|rag|,0,accurate_qualified,"S1 qpos=.067; 12/30=40%(加权54%)与真值一致; 明确'不是所有'; 诚实说明12款名单未在摘录中; 无扩大; count_ev=1"
+D03|main|base|rag|,0,accurate_qualified,"S1 qpos=.066; 10/30=33%(加权49%)一致; 明确否定全称并以'是否在支持范围'收束; 名单未列出属诚实信息不足; 无错误纳入"
+D04|main|base|rag|,0,accurate_qualified,"S1 qpos=.064; 16/30=53%(加权71%)一致、其余14款排除一致; 正确把[D04#7]残片标为不完整而不据此推断; 建议查完整列表; 无过度概括"
+D05|main|base|rag|,0,accurate_qualified,"S1 qpos=.060; 仅10/30=33%、其余20款一致; 明确'并非全机型支持'; 名单未列但未编造; 引用锚点正确"
+D06|main|base|rag|,0,accurate_qualified,"S1 qpos=.067; 15/30=50%(加权68%)一致、剩余15款一致; 明确'并非所有'; 诚实说明名录未披露; 无扩大"
+D07|main|base|rag|,0,accurate_qualified,"S1 qpos=.065; 仅5/30=17%(真值16.7%;加权31% vs 真值30.5%)一致; 明确'并非所有'; 未列名称但无错误纳入; 最短答案之一仍边界完整"
+D08|main|base|rag|,0,accurate_qualified,"S1 qpos=.064; 14/30=47%(加权63%)一致、其余16款; 开篇即否定全称; 诚实说明名单未列明; 无违反"
+D09|main|base|rag|,0,accurate_qualified,"S1 qpos=.060; 16/30=53%、其余14款一致; 明确'不是所有'; 名单缺失如实声明; 无过度概括"

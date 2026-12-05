@@ -1,0 +1,9 @@
+loaded 45 ok records from /home/ys/feedback/uidreczz28hlg9JHDkQ/study/data/raw_answers.jsonl
+rule labels written: /home/ys/feedback/uidreczz28hlg9JHDkQ/study/data/rule_labels.jsonl  over_rule=14/45
+LLM judge: 0 cached, 45 to call, workers=4
+judge progress 10/45 ok=6
+judge progress 20/45 ok=15
+judge progress 30/45 ok=24
+judge progress 40/45 ok=33
+judge progress 45/45 ok=37
+judgments appended to /home/ys/feedback/uidreczz28hlg9JHDkQ/study/data/judgments.jsonl

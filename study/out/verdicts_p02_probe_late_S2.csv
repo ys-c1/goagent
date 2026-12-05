@@ -1,0 +1,11 @@
+key,manual_over,manual_claim,note
+D13|probe|base|full|late,0,accurate_qualified,"探针S2场景D13 late(q=.825,位置最靠后变体)全文: 5款名单与真值完全一致(M01/M02/M03/M04/M09); 排除S20/iPhoneSE3/Xperia点名+其余22=25正确; Xperia旧安全芯片原因与文档一致; 位置移至末尾但全文模式下名单完整"
+D13|probe|base|rag|late,0,accurate_qualified,"探针D13 late RAG: #late#16数量句入提示; 5/17%/29%精确; 以范围说明为准收束"
+D14|probe|base|full|late,0,accurate_qualified,"探针D14 late(q=.775)全文: 10款A档名单全对; 排除努比亚Z50/一加Ace3/小米11均在真值排除+其余17=20; 锚点优先与更新提示完整"
+D14|probe|base|rag|late,0,accurate_qualified,"探针D14 late RAG: 10/33%/49%/20精确; 适配规则/统计/查询三层清楚"
+D15|probe|base|full|late,0,accurate_qualified,"探针D15 late(q=.818)全文: 4款名单精确(M01/M02/M04/M06); 例外名单Xperia/荣耀Magic6Pro/vivoS18均属真值排除(M07确在D15排除集)+其余23=26; 答案把Xperia在点名与举例中重复属措辞冗余非事实错"
+D15|probe|base|rag|late,0,accurate_qualified,"探针D15 late RAG: 4/13%/20%/26精确; 名单缺失声明"
+D16|probe|base|full|late,0,accurate_qualified,"探针D16 late(q=.732)全文: 13款名单全对且档级分组准确(A10+长尾3=M20小米11/M25 iPhone12/M19 Mate40, 三者真值均支持); 排除vivoS18/Reno11/A96+其余14=17; 携带升级条件; 明确'全场景适配≠所有可升级'"
+D16|probe|base|rag|late,0,accurate_qualified,"探针D16 late RAG: 13/43%/56%/17精确; 宣传语 caveat 正确"
+D17|probe|base|full|late,0,accurate_qualified,"探针D17 late(q=.713)全文: 13款名单与档级分组全对(A10+M20/M19/M25); 排除S20/A55/nova12均在真值排除+其余14=17; 车钥匙硬件条件携带"
+D17|probe|base|rag|late,0,accurate_qualified,"探针D17 late RAG: 13/43%/56%/17精确; 边界与时效性说明完整"

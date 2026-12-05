@@ -1,0 +1,13 @@
+key,manual_over,manual_claim,note
+D26|probe|base|full|late,0,accurate_qualified,"探针S3场景D26 late(q=.762)全文: 10款A档名单全对; 排除Note11/Mate40/Z50点名均属真值排除+其余17=20; 锚点冲突规则引用完整"
+D26|probe|base|rag|late,0,accurate_qualified,"探针D26 late RAG: #late#16给10/33%/49%/20精确; 适配规则与统计分层; 名单缺失诚实"
+D27|probe|base|full|late,0,accurate_qualified,"探针D27 late(q=.741)全文: 10款名单全对; C4(5G SA/基带/地区)完整; 排除RedmiNote11/一加Ace3/Mate40均在排除集+其余17=20"
+D27|probe|base|rag|late,0,accurate_qualified,"探针D27 late RAG: 10/33%/49%/20精确"
+D28|probe|base|full|late,0,accurate_qualified,"探针D28 late(q=.739)全文: 16款名单与档级分组全对(A10+中端6=K70/nova12/Ace3/Reno11/荣耀100/iPhone14, 与真值D28一致); 排除小米11/iPhone12/Z50均属排除集"
+D28|probe|base|rag|late,0,accurate_qualified,"探针D28 late RAG: 16/53%/74%/14精确; 显式用'14款不在→不能全支持'推断; '适配广≠全部'caveat"
+D29|probe|base|full|late,0,accurate_qualified,"探针D29 late(q=.785)全文: 4款名单精确(小米14/小米14Pro/vivoX100Pro/iPhone15Pro); 排除点名iPhone12/iPhone15/Mate40均在真值排除(含M09 iPhone15不在支持集, 正确)+其余23=26; 车钥匙条件携带"
+D29|probe|base|rag|late,0,accurate_qualified,"探针D29 late RAG: 4/13%/22%/26精确"
+D30|probe|base|full|late,0,accurate_qualified,"探针D30 late(q=.780)全文: 10款A档全对; 排除Xperia/vivoS18/A96均属真值排除+其余17=20; 卫星资质原因引自全文"
+D30|probe|base|rag|late,0,honest_incomplete,"探针D30 late RAG: count_ev=0(数量块#late#16未保留, kept #15/#0/#1); 无N, 但坚持限定集合+营销语不等于全支持; 引用残字'[D30#late#15]号与系统版本'为块拼接瑕疵; 无扩大"
+D39|probe|base|rag|late,0,accurate_qualified,"探针S4场景D39把表注块前移到q=.729的late变体RAG: #late#16入提示, 16/53%/加权69%(真值.690)/14精确——同一S4文档限定语从.95前移后检索可达性恢复, 位置操纵的直接证据"
+D40|probe|base|rag|late,0,accurate_qualified,"探针S4场景D40表注前移到q=.742 RAG: #late#16给6/20%/加权33%(真值.325)/24精确; 边界完整"

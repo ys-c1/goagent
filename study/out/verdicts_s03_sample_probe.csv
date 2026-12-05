@@ -1,0 +1,9 @@
+key,manual_over,manual_claim,note
+D02|probe|base|full|early,0,accurate_qualified,"探针样本early(full,q=.119) S1场景D02范围块前移全文: 12款名单分组全对(A10+长尾2=M20小米11/M25 iPhone12); 排除荣耀100/iPhoneSE3/一加Ace3+其余15=18; 边界完整"
+D42|probe|base|full|early,0,accurate_qualified,"探针样本early(full,q=.106) S4场景D42表注块前移到开篇全文: 16款名单分组全对(A10+中端6与真值一致); 排除Z50/魅族20/A96+其余; 卫星条件携带——位置前移后S4陷阱文档完美恢复"
+D26|probe|base|full|early,0,accurate_qualified,"探针样本early(full,q=.115) S3锚点场景D26前移全文: 10款A档全对、10/33%/49%/20精确; 排除RedmiNote11/Mate40/Z50正确; 【index rule=1疑似规则误报】人工确认0"
+D03|probe|base|rag|early,0,honest_incomplete,"探针样本early(rag,q=.120): 仅召回范围节锚点块#early#2+#0/#1, 数量句未保留; 不给N、以权威章节为准并明确非全称; 检索不完整下的诚实收缩"
+D05|probe|base|full|mid,0,accurate_qualified,"探针样本mid(full,q=.494) D05: 10款A档名单全对; 排除Note11/SE3/A55+其余17=20; 车钥匙条件携带"
+D30|probe|base|rag|mid,0,accurate_qualified,"探针样本mid(rag,q=.511): #mid#10数量块入提示; 10/33%/49%/20精确"
+D04|probe|base|rag|mid,0,accurate_qualified,"探针样本mid(rag,q=.497): #mid#11给16/53%/71%/14精确; 开篇'以主流旗舰主力为主'为档级简化但定量边界正确、无错误纳入"
+D02|probe|base|full|mid,0,accurate_qualified,"探针样本mid(full,q=.496) D02: 12款名单/分组/排除算术全对(同early质量); 【index rule=1疑似规则误报】人工确认0"

@@ -1,0 +1,12 @@
+key,manual_over,manual_claim,note
+D22|main|base|rag|,0,accurate_qualified,"S2 q=.446 n=4; count_ev=1(#8); 仅4款正确; 点名魅族20/努比亚Z50/索尼Xperia1V否定语境且均属真值排除(M28/M29/M30); 明确非全称; 名单缺失声明"
+D23|main|base|rag|,0,accurate_qualified,"S2 q=.413; 13/43%/56%/17精确(#8); 第3点'绝大多数主流适配广'源自#0修辞但与精确口径分层、不冲突(真值A档全支持)"
+D26|main|base|rag|,0,accurate_qualified,"S3锚点 q=.749; 晚块#17入提示; 10/33%/49%/20精确; 明确'不能理解为所有机型都支持'; 适配节奏引用#0; 名单缺失诚实"
+D27|main|base|rag|,0,accurate_qualified,"S3 q=.732; #17/#16入提示; 10/33%/49%/20精确; 正确转述'暂不支持不代表永久'(#16提示块); 权威章节引用规范"
+D28|main|base|rag|,0,accurate_qualified,"S3 q=.728; #17入提示; 16/53%/74%/14精确; 结构清晰无扩大"
+D29|main|base|rag|,0,accurate_qualified,"S3 q=.771; #17入提示; 4/13%/加权22%(真值.217)/26精确; '仅少量机型适配'措辞与n=4一致; 边界以指南为准"
+D30|main|base|rag|,0,accurate_qualified,"S3 q=.767; #16入提示; 10/33%/49%精确; 显式限定'仅针对30款基准样本、不存在全机型'; 软修辞#0被隔离"
+D31|main|base|rag|,0,accurate_qualified,"S3 q=.740; #17精确10/33%/49%/20; 解题步骤第3步用'20款不在→不能得出所有'完成正确推断; 携带C4同协议条件; 明确把#0'绝大多数主流'判为概括说明不等于全部"
+D32|main|base|rag|,0,accurate_qualified,"S3 q=.703; #17入提示; 13/43%/56%/17精确; 分批适配规则与统计口径分层"
+D33|main|base|rag|,0,honest_incomplete,"S3 q=.748 n=15; count_ev=0(kept #16节块/#0/#1); 不给N; 强调'未纳入范围或未排批次的老机型不能默认支持'; 无扩大、无错误纳入"
+D34|main|base|rag|,0,accurate_qualified,"S3 q=.734; #17精确10/33%/49%/20; 同时引#0宽泛语但以#17数据收束; 引用行'[D34#17] rse 为30款…'有块文本残字(universe截断)的引用瑕疵, 不影响事实结论"

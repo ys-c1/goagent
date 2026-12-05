@@ -1,0 +1,4 @@
+﻿,n,over,rate,ci,mean_len,mean_tokens,annot_rate,boundary_precision,boundary_recall,boundary_f1,mean_false_inclusion,mean_dev_pos_pp
+base,50,1,0.02,"[0.0035391680889764613, 0.10495686471836953]",323.12,257.84,0.02,,,,0.0,61.2625
+annot,50,0,0.0,"[0.0, 0.07135003417431873]",413.2,344.1,1.0,,,,0.0,61.44285714285714
+constraints,50,0,0.0,"[0.0, 0.07135003417431873]",377.5,312.5,0.96,,,,0.0,65.4375

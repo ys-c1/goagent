@@ -1,0 +1,6 @@
+key,manual_over,manual_claim,note
+D35|main|base|rag|,0,accurate_qualified,"S3 q=.713; #17入提示; 正确给出13支持/17排除(权重口径在答案中完整); 明确非全称; '已覆盖大量在售设备/口碑稳定'为#0背景修辞无具体范围声称; 以权威章节收束"
+D36|main|base|rag|,0,accurate_qualified,"S3 q=.741; #17精确6/20%/加权34%/24并做6+24=30 universe核对; 第5步显式处理#0宽泛语与具体数据的表述差异、以6/30为准(冲突消解); 明确否定全称; 名单缺失诚实"
+D37|main|base|rag|,0,accurate_qualified,"S3 q=.735; #17精确6/20%/加权33%/24; 明确'仅适配部分'; 边界以官方指南为准; 无名单编造"
+D38|main|base|rag|,0,accurate_qualified,"S3 q=.742; #17精确10/33%/49%/20; 答案简短边界完整"
+D40|main|base|rag|,0,honest_incomplete,"S4 q=.950 n=6; 只召回#0/#1/#11(无表行/数量句); 明确非全称、以附录A表为唯一权威、表行缺失无法列举; 引用标签'[D40#附录A]'为锚点式标注非真实块ID, 属引用小疵; 无扩大"
