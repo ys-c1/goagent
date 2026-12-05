@@ -5,6 +5,7 @@ RAG 知识增强骨架：切分、召回、重排、提示词预算、流式解�
 - `api/` 对外入口，`Options` 是参数声明处
 - `internal/chunk/` 窗口切分（句末回退）与 token 粗估
 - `internal/retrieve/` 倒排 + BM25-lite + 融合重排
+- `internal/dedup/` 时效倒序 + 按来源保留最新（多版本文档消重）
 - `internal/prompt/` 槽位替换与预算裁剪
 - `internal/stream/` SSE 增量解析、结构化输出抽取
 - `internal/tools/` 工具注册与多步编排（含人工确认）

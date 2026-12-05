@@ -26,9 +26,10 @@ type Chunk struct {
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
-	Rerank float64
+	Chunk     Chunk
+	BM25      float64
+	Rerank    float64
+	Published int64 // 发布时间 Unix 秒，用于时效排序；0 表示未知
 }
 
 // Msg 是一条对话消息。
