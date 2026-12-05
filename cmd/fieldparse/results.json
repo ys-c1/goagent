@@ -1,0 +1,1982 @@
+{
+  "seed": 20261206,
+  "config": {
+    "Seed": 20261206,
+    "Samples": 1000,
+    "WalkLarge": true
+  },
+  "groups": [
+    {
+      "id": "G1",
+      "name": "迷你应答契约",
+      "n": 4,
+      "anchor": true,
+      "census": {
+        "n": 4,
+        "perms": 24,
+        "correct_records": 1,
+        "wrong_records": 23,
+        "total_field_slots": 96,
+        "total_mismatch_slots": 72,
+        "all_wrong_records": 9,
+        "mean_mismatch_fields": 3,
+        "mean_field_rate": 0.75,
+        "record_wrong_rate": 0.9583333333333334,
+        "all_wrong_rate": 0.375
+      },
+      "walk_census": {
+        "n": 4,
+        "perms": 24,
+        "correct_records": 1,
+        "wrong_records": 23,
+        "total_field_slots": 96,
+        "total_mismatch_slots": 72,
+        "all_wrong_records": 9,
+        "mean_mismatch_fields": 3,
+        "mean_field_rate": 0.75,
+        "record_wrong_rate": 0.9583333333333334,
+        "all_wrong_rate": 0.375
+      },
+      "walk_matches_formula": true,
+      "census_basis": "exhaustive-walk",
+      "positional_trial_count": 24,
+      "positional_trial_field_rate": 0.75,
+      "positional_trial_rate_delta_pp": 0,
+      "named_trial_count": 24,
+      "named_trial_mismatch": 0,
+      "incident": {
+        "group_id": "G1",
+        "n": 4,
+        "perm": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "perm_kind": "conclusion-first-rotation",
+        "positional": {
+          "correct": 0,
+          "mismatch": 4,
+          "record_wrong": true,
+          "per_field": [
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\",\"kb#3\"]",
+              "got": "带幂等键重试不会重复扣费",
+              "ok": false
+            },
+            {
+              "key": "evidence",
+              "expected": "计费按租户隔离，超限返回 429。",
+              "got": "[\"kb#1\",\"kb#3\"]",
+              "ok": false
+            },
+            {
+              "key": "next_action",
+              "expected": "所有重试携带幂等键",
+              "got": "计费按租户隔离，超限返回 429。",
+              "ok": false
+            },
+            {
+              "key": "conclusion",
+              "expected": "带幂等键重试不会重复扣费",
+              "got": "所有重试携带幂等键",
+              "ok": false
+            }
+          ]
+        },
+        "named": {
+          "correct": 4,
+          "mismatch": 0,
+          "record_wrong": false,
+          "per_field": [
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\",\"kb#3\"]",
+              "got": "[\"kb#1\",\"kb#3\"]",
+              "ok": true
+            },
+            {
+              "key": "evidence",
+              "expected": "计费按租户隔离，超限返回 429。",
+              "got": "计费按租户隔离，超限返回 429。",
+              "ok": true
+            },
+            {
+              "key": "next_action",
+              "expected": "所有重试携带幂等键",
+              "got": "所有重试携带幂等键",
+              "ok": true
+            },
+            {
+              "key": "conclusion",
+              "expected": "带幂等键重试不会重复扣费",
+              "got": "带幂等键重试不会重复扣费",
+              "ok": true
+            }
+          ]
+        },
+        "positional_input": "[\"带幂等键重试不会重复扣费\",\"[\\\"kb#1\\\",\\\"kb#3\\\"]\",\"计费按租户隔离，超限返回 429。\",\"所有重试携带幂等键\"]",
+        "named_input": "{\"conclusion\":\"带幂等键重试不会重复扣费\",\"citations\":\"[\\\"kb#1\\\",\\\"kb#3\\\"]\",\"evidence\":\"计费按租户隔离，超限返回 429。\",\"next_action\":\"所有重试携带幂等键\"}",
+        "assignments": [
+          {
+            "slot": 1,
+            "parser_key": "citations",
+            "emitted_key": "conclusion",
+            "expected_value": "[\"kb#1\",\"kb#3\"]",
+            "got_value": "带幂等键重试不会重复扣费",
+            "ok": false
+          },
+          {
+            "slot": 2,
+            "parser_key": "evidence",
+            "emitted_key": "citations",
+            "expected_value": "计费按租户隔离，超限返回 429。",
+            "got_value": "[\"kb#1\",\"kb#3\"]",
+            "ok": false
+          },
+          {
+            "slot": 3,
+            "parser_key": "next_action",
+            "emitted_key": "evidence",
+            "expected_value": "所有重试携带幂等键",
+            "got_value": "计费按租户隔离，超限返回 429。",
+            "ok": false
+          },
+          {
+            "slot": 4,
+            "parser_key": "conclusion",
+            "emitted_key": "next_action",
+            "expected_value": "带幂等键重试不会重复扣费",
+            "got_value": "所有重试携带幂等键",
+            "ok": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "G2",
+      "name": "检索应答契约",
+      "n": 6,
+      "anchor": false,
+      "census": {
+        "n": 6,
+        "perms": 720,
+        "correct_records": 1,
+        "wrong_records": 719,
+        "total_field_slots": 4320,
+        "total_mismatch_slots": 3600,
+        "all_wrong_records": 265,
+        "mean_mismatch_fields": 5,
+        "mean_field_rate": 0.8333333333333334,
+        "record_wrong_rate": 0.9986111111111111,
+        "all_wrong_rate": 0.3680555555555556
+      },
+      "walk_census": {
+        "n": 6,
+        "perms": 720,
+        "correct_records": 1,
+        "wrong_records": 719,
+        "total_field_slots": 4320,
+        "total_mismatch_slots": 3600,
+        "all_wrong_records": 265,
+        "mean_mismatch_fields": 5,
+        "mean_field_rate": 0.8333333333333334,
+        "record_wrong_rate": 0.9986111111111111,
+        "all_wrong_rate": 0.3680555555555556
+      },
+      "walk_matches_formula": true,
+      "census_basis": "exhaustive-walk",
+      "positional_trial_count": 720,
+      "positional_trial_field_rate": 0.8333333333333334,
+      "positional_trial_rate_delta_pp": 0,
+      "named_trial_count": 720,
+      "named_trial_mismatch": 0,
+      "incident": {
+        "group_id": "G2",
+        "n": 6,
+        "perm": [
+          5,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "perm_kind": "conclusion-first-rotation",
+        "positional": {
+          "correct": 0,
+          "mismatch": 6,
+          "record_wrong": true,
+          "per_field": [
+            {
+              "key": "trace_id",
+              "expected": "tr-20261206-0201",
+              "got": "幂等键让重复请求只生效一次",
+              "ok": false
+            },
+            {
+              "key": "question",
+              "expected": "幂等键有什么用",
+              "got": "tr-20261206-0201",
+              "ok": false
+            },
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\"]",
+              "got": "幂等键有什么用",
+              "ok": false
+            },
+            {
+              "key": "evidence",
+              "expected": "重试必须带幂等键，否则可能重复扣费。",
+              "got": "[\"kb#1\"]",
+              "ok": false
+            },
+            {
+              "key": "next_action",
+              "expected": "生成 Idempotency-Key 并随请求发送",
+              "got": "重试必须带幂等键，否则可能重复扣费。",
+              "ok": false
+            },
+            {
+              "key": "conclusion",
+              "expected": "幂等键让重复请求只生效一次",
+              "got": "生成 Idempotency-Key 并随请求发送",
+              "ok": false
+            }
+          ]
+        },
+        "named": {
+          "correct": 6,
+          "mismatch": 0,
+          "record_wrong": false,
+          "per_field": [
+            {
+              "key": "trace_id",
+              "expected": "tr-20261206-0201",
+              "got": "tr-20261206-0201",
+              "ok": true
+            },
+            {
+              "key": "question",
+              "expected": "幂等键有什么用",
+              "got": "幂等键有什么用",
+              "ok": true
+            },
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\"]",
+              "got": "[\"kb#1\"]",
+              "ok": true
+            },
+            {
+              "key": "evidence",
+              "expected": "重试必须带幂等键，否则可能重复扣费。",
+              "got": "重试必须带幂等键，否则可能重复扣费。",
+              "ok": true
+            },
+            {
+              "key": "next_action",
+              "expected": "生成 Idempotency-Key 并随请求发送",
+              "got": "生成 Idempotency-Key 并随请求发送",
+              "ok": true
+            },
+            {
+              "key": "conclusion",
+              "expected": "幂等键让重复请求只生效一次",
+              "got": "幂等键让重复请求只生效一次",
+              "ok": true
+            }
+          ]
+        },
+        "positional_input": "[\"幂等键让重复请求只生效一次\",\"tr-20261206-0201\",\"幂等键有什么用\",\"[\\\"kb#1\\\"]\",\"重试必须带幂等键，否则可能重复扣费。\",\"生成 Idempotency-Key 并随请求发送\"]",
+        "named_input": "{\"conclusion\":\"幂等键让重复请求只生效一次\",\"trace_id\":\"tr-20261206-0201\",\"question\":\"幂等键有什么用\",\"citations\":\"[\\\"kb#1\\\"]\",\"evidence\":\"重试必须带幂等键，否则可能重复扣费。\",\"next_action\":\"生成 Idempotency-Key 并随请求发送\"}"
+      }
+    },
+    {
+      "id": "G3",
+      "name": "带召回明细契约",
+      "n": 8,
+      "anchor": false,
+      "census": {
+        "n": 8,
+        "perms": 40320,
+        "correct_records": 1,
+        "wrong_records": 40319,
+        "total_field_slots": 322560,
+        "total_mismatch_slots": 282240,
+        "all_wrong_records": 14833,
+        "mean_mismatch_fields": 7,
+        "mean_field_rate": 0.875,
+        "record_wrong_rate": 0.9999751984126984,
+        "all_wrong_rate": 0.36788194444444444
+      },
+      "walk_census": {
+        "n": 8,
+        "perms": 40320,
+        "correct_records": 1,
+        "wrong_records": 40319,
+        "total_field_slots": 322560,
+        "total_mismatch_slots": 282240,
+        "all_wrong_records": 14833,
+        "mean_mismatch_fields": 7,
+        "mean_field_rate": 0.875,
+        "record_wrong_rate": 0.9999751984126984,
+        "all_wrong_rate": 0.36788194444444444
+      },
+      "walk_matches_formula": true,
+      "census_basis": "exhaustive-walk",
+      "positional_trial_count": 1000,
+      "positional_trial_field_rate": 0.883,
+      "positional_trial_rate_delta_pp": 0.8000000000000007,
+      "named_trial_count": 1000,
+      "named_trial_mismatch": 0,
+      "incident": {
+        "group_id": "G3",
+        "n": 8,
+        "perm": [
+          7,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "perm_kind": "conclusion-first-rotation",
+        "positional": {
+          "correct": 0,
+          "mismatch": 8,
+          "record_wrong": true,
+          "per_field": [
+            {
+              "key": "trace_id",
+              "expected": "tr-20261206-0308",
+              "got": "先退避再重试，且必须带幂等键",
+              "ok": false
+            },
+            {
+              "key": "question",
+              "expected": "租户超限怎么办",
+              "got": "tr-20261206-0308",
+              "ok": false
+            },
+            {
+              "key": "retrieved_ids",
+              "expected": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+              "got": "租户超限怎么办",
+              "ok": false
+            },
+            {
+              "key": "chunk_count",
+              "expected": "3",
+              "got": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+              "ok": false
+            },
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\",\"kb#2\"]",
+              "got": "3",
+              "ok": false
+            },
+            {
+              "key": "evidence",
+              "expected": "租户超限返回 429，重试需带幂等键。",
+              "got": "[\"kb#1\",\"kb#2\"]",
+              "ok": false
+            },
+            {
+              "key": "risk_flags",
+              "expected": "[\"rate_limited\",\"duplicate_charge\"]",
+              "got": "租户超限返回 429，重试需带幂等键。",
+              "ok": false
+            },
+            {
+              "key": "conclusion",
+              "expected": "先退避再重试，且必须带幂等键",
+              "got": "[\"rate_limited\",\"duplicate_charge\"]",
+              "ok": false
+            }
+          ]
+        },
+        "named": {
+          "correct": 8,
+          "mismatch": 0,
+          "record_wrong": false,
+          "per_field": [
+            {
+              "key": "trace_id",
+              "expected": "tr-20261206-0308",
+              "got": "tr-20261206-0308",
+              "ok": true
+            },
+            {
+              "key": "question",
+              "expected": "租户超限怎么办",
+              "got": "租户超限怎么办",
+              "ok": true
+            },
+            {
+              "key": "retrieved_ids",
+              "expected": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+              "got": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+              "ok": true
+            },
+            {
+              "key": "chunk_count",
+              "expected": "3",
+              "got": "3",
+              "ok": true
+            },
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\",\"kb#2\"]",
+              "got": "[\"kb#1\",\"kb#2\"]",
+              "ok": true
+            },
+            {
+              "key": "evidence",
+              "expected": "租户超限返回 429，重试需带幂等键。",
+              "got": "租户超限返回 429，重试需带幂等键。",
+              "ok": true
+            },
+            {
+              "key": "risk_flags",
+              "expected": "[\"rate_limited\",\"duplicate_charge\"]",
+              "got": "[\"rate_limited\",\"duplicate_charge\"]",
+              "ok": true
+            },
+            {
+              "key": "conclusion",
+              "expected": "先退避再重试，且必须带幂等键",
+              "got": "先退避再重试，且必须带幂等键",
+              "ok": true
+            }
+          ]
+        },
+        "positional_input": "[\"先退避再重试，且必须带幂等键\",\"tr-20261206-0308\",\"租户超限怎么办\",\"[\\\"chunk-007\\\",\\\"chunk-012\\\",\\\"chunk-021\\\"]\",\"3\",\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"租户超限返回 429，重试需带幂等键。\",\"[\\\"rate_limited\\\",\\\"duplicate_charge\\\"]\"]",
+        "named_input": "{\"conclusion\":\"先退避再重试，且必须带幂等键\",\"trace_id\":\"tr-20261206-0308\",\"question\":\"租户超限怎么办\",\"retrieved_ids\":\"[\\\"chunk-007\\\",\\\"chunk-012\\\",\\\"chunk-021\\\"]\",\"chunk_count\":\"3\",\"citations\":\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"evidence\":\"租户超限返回 429，重试需带幂等键。\",\"risk_flags\":\"[\\\"rate_limited\\\",\\\"duplicate_charge\\\"]\"}"
+      }
+    },
+    {
+      "id": "G4",
+      "name": "全链路结构化应答契约",
+      "n": 12,
+      "anchor": true,
+      "census": {
+        "n": 12,
+        "perms": 479001600,
+        "correct_records": 1,
+        "wrong_records": 479001599,
+        "total_field_slots": 5748019200,
+        "total_mismatch_slots": 5269017600,
+        "all_wrong_records": 176214841,
+        "mean_mismatch_fields": 11,
+        "mean_field_rate": 0.9166666666666666,
+        "record_wrong_rate": 0.9999999979123243,
+        "all_wrong_rate": 0.3678794413212816
+      },
+      "walk_census": {
+        "n": 12,
+        "perms": 479001600,
+        "correct_records": 1,
+        "wrong_records": 479001599,
+        "total_field_slots": 5748019200,
+        "total_mismatch_slots": 5269017600,
+        "all_wrong_records": 176214841,
+        "mean_mismatch_fields": 11,
+        "mean_field_rate": 0.9166666666666666,
+        "record_wrong_rate": 0.9999999979123243,
+        "all_wrong_rate": 0.3678794413212816
+      },
+      "walk_matches_formula": true,
+      "census_basis": "exhaustive-walk",
+      "positional_trial_count": 1000,
+      "positional_trial_field_rate": 0.9188333333333333,
+      "positional_trial_rate_delta_pp": 0.216666666666665,
+      "named_trial_count": 1000,
+      "named_trial_mismatch": 0,
+      "incident": {
+        "group_id": "G4",
+        "n": 12,
+        "perm": [
+          11,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "perm_kind": "conclusion-first-rotation",
+        "positional": {
+          "correct": 0,
+          "mismatch": 12,
+          "record_wrong": true,
+          "per_field": [
+            {
+              "key": "trace_id",
+              "expected": "tr-20261206-0412",
+              "got": "幂等键保证同一操作多次执行只生效一次",
+              "ok": false
+            },
+            {
+              "key": "question",
+              "expected": "幂等键有什么用",
+              "got": "tr-20261206-0412",
+              "ok": false
+            },
+            {
+              "key": "retrieved_ids",
+              "expected": "[\"chunk-007\",\"chunk-012\"]",
+              "got": "幂等键有什么用",
+              "ok": false
+            },
+            {
+              "key": "chunk_count",
+              "expected": "3",
+              "got": "[\"chunk-007\",\"chunk-012\"]",
+              "ok": false
+            },
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\",\"kb#2\"]",
+              "got": "3",
+              "ok": false
+            },
+            {
+              "key": "evidence_text",
+              "expected": "重试必须带幂等键，否则可能重复扣费。",
+              "got": "[\"kb#1\",\"kb#2\"]",
+              "ok": false
+            },
+            {
+              "key": "bm25_score",
+              "expected": "12.48",
+              "got": "重试必须带幂等键，否则可能重复扣费。",
+              "ok": false
+            },
+            {
+              "key": "rerank_score",
+              "expected": "0.91",
+              "got": "12.48",
+              "ok": false
+            },
+            {
+              "key": "budget_tokens",
+              "expected": "198",
+              "got": "0.91",
+              "ok": false
+            },
+            {
+              "key": "risk_flags",
+              "expected": "[\"duplicate_charge\"]",
+              "got": "198",
+              "ok": false
+            },
+            {
+              "key": "next_action",
+              "expected": "为所有重试请求生成 Idempotency-Key",
+              "got": "[\"duplicate_charge\"]",
+              "ok": false
+            },
+            {
+              "key": "conclusion",
+              "expected": "幂等键保证同一操作多次执行只生效一次",
+              "got": "为所有重试请求生成 Idempotency-Key",
+              "ok": false
+            }
+          ]
+        },
+        "named": {
+          "correct": 12,
+          "mismatch": 0,
+          "record_wrong": false,
+          "per_field": [
+            {
+              "key": "trace_id",
+              "expected": "tr-20261206-0412",
+              "got": "tr-20261206-0412",
+              "ok": true
+            },
+            {
+              "key": "question",
+              "expected": "幂等键有什么用",
+              "got": "幂等键有什么用",
+              "ok": true
+            },
+            {
+              "key": "retrieved_ids",
+              "expected": "[\"chunk-007\",\"chunk-012\"]",
+              "got": "[\"chunk-007\",\"chunk-012\"]",
+              "ok": true
+            },
+            {
+              "key": "chunk_count",
+              "expected": "3",
+              "got": "3",
+              "ok": true
+            },
+            {
+              "key": "citations",
+              "expected": "[\"kb#1\",\"kb#2\"]",
+              "got": "[\"kb#1\",\"kb#2\"]",
+              "ok": true
+            },
+            {
+              "key": "evidence_text",
+              "expected": "重试必须带幂等键，否则可能重复扣费。",
+              "got": "重试必须带幂等键，否则可能重复扣费。",
+              "ok": true
+            },
+            {
+              "key": "bm25_score",
+              "expected": "12.48",
+              "got": "12.48",
+              "ok": true
+            },
+            {
+              "key": "rerank_score",
+              "expected": "0.91",
+              "got": "0.91",
+              "ok": true
+            },
+            {
+              "key": "budget_tokens",
+              "expected": "198",
+              "got": "198",
+              "ok": true
+            },
+            {
+              "key": "risk_flags",
+              "expected": "[\"duplicate_charge\"]",
+              "got": "[\"duplicate_charge\"]",
+              "ok": true
+            },
+            {
+              "key": "next_action",
+              "expected": "为所有重试请求生成 Idempotency-Key",
+              "got": "为所有重试请求生成 Idempotency-Key",
+              "ok": true
+            },
+            {
+              "key": "conclusion",
+              "expected": "幂等键保证同一操作多次执行只生效一次",
+              "got": "幂等键保证同一操作多次执行只生效一次",
+              "ok": true
+            }
+          ]
+        },
+        "positional_input": "[\"幂等键保证同一操作多次执行只生效一次\",\"tr-20261206-0412\",\"幂等键有什么用\",\"[\\\"chunk-007\\\",\\\"chunk-012\\\"]\",\"3\",\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"重试必须带幂等键，否则可能重复扣费。\",\"12.48\",\"0.91\",\"198\",\"[\\\"duplicate_charge\\\"]\",\"为所有重试请求生成 Idempotency-Key\"]",
+        "named_input": "{\"conclusion\":\"幂等键保证同一操作多次执行只生效一次\",\"trace_id\":\"tr-20261206-0412\",\"question\":\"幂等键有什么用\",\"retrieved_ids\":\"[\\\"chunk-007\\\",\\\"chunk-012\\\"]\",\"chunk_count\":\"3\",\"citations\":\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"evidence_text\":\"重试必须带幂等键，否则可能重复扣费。\",\"bm25_score\":\"12.48\",\"rerank_score\":\"0.91\",\"budget_tokens\":\"198\",\"risk_flags\":\"[\\\"duplicate_charge\\\"]\",\"next_action\":\"为所有重试请求生成 Idempotency-Key\"}",
+        "assignments": [
+          {
+            "slot": 1,
+            "parser_key": "trace_id",
+            "emitted_key": "conclusion",
+            "expected_value": "tr-20261206-0412",
+            "got_value": "幂等键保证同一操作多次执行只生效一次",
+            "ok": false
+          },
+          {
+            "slot": 2,
+            "parser_key": "question",
+            "emitted_key": "trace_id",
+            "expected_value": "幂等键有什么用",
+            "got_value": "tr-20261206-0412",
+            "ok": false
+          },
+          {
+            "slot": 3,
+            "parser_key": "retrieved_ids",
+            "emitted_key": "question",
+            "expected_value": "[\"chunk-007\",\"chunk-012\"]",
+            "got_value": "幂等键有什么用",
+            "ok": false
+          },
+          {
+            "slot": 4,
+            "parser_key": "chunk_count",
+            "emitted_key": "retrieved_ids",
+            "expected_value": "3",
+            "got_value": "[\"chunk-007\",\"chunk-012\"]",
+            "ok": false
+          },
+          {
+            "slot": 5,
+            "parser_key": "citations",
+            "emitted_key": "chunk_count",
+            "expected_value": "[\"kb#1\",\"kb#2\"]",
+            "got_value": "3",
+            "ok": false
+          },
+          {
+            "slot": 6,
+            "parser_key": "evidence_text",
+            "emitted_key": "citations",
+            "expected_value": "重试必须带幂等键，否则可能重复扣费。",
+            "got_value": "[\"kb#1\",\"kb#2\"]",
+            "ok": false
+          },
+          {
+            "slot": 7,
+            "parser_key": "bm25_score",
+            "emitted_key": "evidence_text",
+            "expected_value": "12.48",
+            "got_value": "重试必须带幂等键，否则可能重复扣费。",
+            "ok": false
+          },
+          {
+            "slot": 8,
+            "parser_key": "rerank_score",
+            "emitted_key": "bm25_score",
+            "expected_value": "0.91",
+            "got_value": "12.48",
+            "ok": false
+          },
+          {
+            "slot": 9,
+            "parser_key": "budget_tokens",
+            "emitted_key": "rerank_score",
+            "expected_value": "198",
+            "got_value": "0.91",
+            "ok": false
+          },
+          {
+            "slot": 10,
+            "parser_key": "risk_flags",
+            "emitted_key": "budget_tokens",
+            "expected_value": "[\"duplicate_charge\"]",
+            "got_value": "198",
+            "ok": false
+          },
+          {
+            "slot": 11,
+            "parser_key": "next_action",
+            "emitted_key": "risk_flags",
+            "expected_value": "为所有重试请求生成 Idempotency-Key",
+            "got_value": "[\"duplicate_charge\"]",
+            "ok": false
+          },
+          {
+            "slot": 12,
+            "parser_key": "conclusion",
+            "emitted_key": "next_action",
+            "expected_value": "幂等键保证同一操作多次执行只生效一次",
+            "got_value": "为所有重试请求生成 Idempotency-Key",
+            "ok": false
+          }
+        ]
+      }
+    }
+  ],
+  "incidents": [
+    {
+      "group_id": "G1",
+      "n": 4,
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "perm_kind": "conclusion-first-rotation",
+      "positional": {
+        "correct": 0,
+        "mismatch": 4,
+        "record_wrong": true,
+        "per_field": [
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\",\"kb#3\"]",
+            "got": "带幂等键重试不会重复扣费",
+            "ok": false
+          },
+          {
+            "key": "evidence",
+            "expected": "计费按租户隔离，超限返回 429。",
+            "got": "[\"kb#1\",\"kb#3\"]",
+            "ok": false
+          },
+          {
+            "key": "next_action",
+            "expected": "所有重试携带幂等键",
+            "got": "计费按租户隔离，超限返回 429。",
+            "ok": false
+          },
+          {
+            "key": "conclusion",
+            "expected": "带幂等键重试不会重复扣费",
+            "got": "所有重试携带幂等键",
+            "ok": false
+          }
+        ]
+      },
+      "named": {
+        "correct": 4,
+        "mismatch": 0,
+        "record_wrong": false,
+        "per_field": [
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\",\"kb#3\"]",
+            "got": "[\"kb#1\",\"kb#3\"]",
+            "ok": true
+          },
+          {
+            "key": "evidence",
+            "expected": "计费按租户隔离，超限返回 429。",
+            "got": "计费按租户隔离，超限返回 429。",
+            "ok": true
+          },
+          {
+            "key": "next_action",
+            "expected": "所有重试携带幂等键",
+            "got": "所有重试携带幂等键",
+            "ok": true
+          },
+          {
+            "key": "conclusion",
+            "expected": "带幂等键重试不会重复扣费",
+            "got": "带幂等键重试不会重复扣费",
+            "ok": true
+          }
+        ]
+      },
+      "positional_input": "[\"带幂等键重试不会重复扣费\",\"[\\\"kb#1\\\",\\\"kb#3\\\"]\",\"计费按租户隔离，超限返回 429。\",\"所有重试携带幂等键\"]",
+      "named_input": "{\"conclusion\":\"带幂等键重试不会重复扣费\",\"citations\":\"[\\\"kb#1\\\",\\\"kb#3\\\"]\",\"evidence\":\"计费按租户隔离，超限返回 429。\",\"next_action\":\"所有重试携带幂等键\"}",
+      "assignments": [
+        {
+          "slot": 1,
+          "parser_key": "citations",
+          "emitted_key": "conclusion",
+          "expected_value": "[\"kb#1\",\"kb#3\"]",
+          "got_value": "带幂等键重试不会重复扣费",
+          "ok": false
+        },
+        {
+          "slot": 2,
+          "parser_key": "evidence",
+          "emitted_key": "citations",
+          "expected_value": "计费按租户隔离，超限返回 429。",
+          "got_value": "[\"kb#1\",\"kb#3\"]",
+          "ok": false
+        },
+        {
+          "slot": 3,
+          "parser_key": "next_action",
+          "emitted_key": "evidence",
+          "expected_value": "所有重试携带幂等键",
+          "got_value": "计费按租户隔离，超限返回 429。",
+          "ok": false
+        },
+        {
+          "slot": 4,
+          "parser_key": "conclusion",
+          "emitted_key": "next_action",
+          "expected_value": "带幂等键重试不会重复扣费",
+          "got_value": "所有重试携带幂等键",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "group_id": "G2",
+      "n": 6,
+      "perm": [
+        5,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "perm_kind": "conclusion-first-rotation",
+      "positional": {
+        "correct": 0,
+        "mismatch": 6,
+        "record_wrong": true,
+        "per_field": [
+          {
+            "key": "trace_id",
+            "expected": "tr-20261206-0201",
+            "got": "幂等键让重复请求只生效一次",
+            "ok": false
+          },
+          {
+            "key": "question",
+            "expected": "幂等键有什么用",
+            "got": "tr-20261206-0201",
+            "ok": false
+          },
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\"]",
+            "got": "幂等键有什么用",
+            "ok": false
+          },
+          {
+            "key": "evidence",
+            "expected": "重试必须带幂等键，否则可能重复扣费。",
+            "got": "[\"kb#1\"]",
+            "ok": false
+          },
+          {
+            "key": "next_action",
+            "expected": "生成 Idempotency-Key 并随请求发送",
+            "got": "重试必须带幂等键，否则可能重复扣费。",
+            "ok": false
+          },
+          {
+            "key": "conclusion",
+            "expected": "幂等键让重复请求只生效一次",
+            "got": "生成 Idempotency-Key 并随请求发送",
+            "ok": false
+          }
+        ]
+      },
+      "named": {
+        "correct": 6,
+        "mismatch": 0,
+        "record_wrong": false,
+        "per_field": [
+          {
+            "key": "trace_id",
+            "expected": "tr-20261206-0201",
+            "got": "tr-20261206-0201",
+            "ok": true
+          },
+          {
+            "key": "question",
+            "expected": "幂等键有什么用",
+            "got": "幂等键有什么用",
+            "ok": true
+          },
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\"]",
+            "got": "[\"kb#1\"]",
+            "ok": true
+          },
+          {
+            "key": "evidence",
+            "expected": "重试必须带幂等键，否则可能重复扣费。",
+            "got": "重试必须带幂等键，否则可能重复扣费。",
+            "ok": true
+          },
+          {
+            "key": "next_action",
+            "expected": "生成 Idempotency-Key 并随请求发送",
+            "got": "生成 Idempotency-Key 并随请求发送",
+            "ok": true
+          },
+          {
+            "key": "conclusion",
+            "expected": "幂等键让重复请求只生效一次",
+            "got": "幂等键让重复请求只生效一次",
+            "ok": true
+          }
+        ]
+      },
+      "positional_input": "[\"幂等键让重复请求只生效一次\",\"tr-20261206-0201\",\"幂等键有什么用\",\"[\\\"kb#1\\\"]\",\"重试必须带幂等键，否则可能重复扣费。\",\"生成 Idempotency-Key 并随请求发送\"]",
+      "named_input": "{\"conclusion\":\"幂等键让重复请求只生效一次\",\"trace_id\":\"tr-20261206-0201\",\"question\":\"幂等键有什么用\",\"citations\":\"[\\\"kb#1\\\"]\",\"evidence\":\"重试必须带幂等键，否则可能重复扣费。\",\"next_action\":\"生成 Idempotency-Key 并随请求发送\"}"
+    },
+    {
+      "group_id": "G3",
+      "n": 8,
+      "perm": [
+        7,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "perm_kind": "conclusion-first-rotation",
+      "positional": {
+        "correct": 0,
+        "mismatch": 8,
+        "record_wrong": true,
+        "per_field": [
+          {
+            "key": "trace_id",
+            "expected": "tr-20261206-0308",
+            "got": "先退避再重试，且必须带幂等键",
+            "ok": false
+          },
+          {
+            "key": "question",
+            "expected": "租户超限怎么办",
+            "got": "tr-20261206-0308",
+            "ok": false
+          },
+          {
+            "key": "retrieved_ids",
+            "expected": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+            "got": "租户超限怎么办",
+            "ok": false
+          },
+          {
+            "key": "chunk_count",
+            "expected": "3",
+            "got": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+            "ok": false
+          },
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\",\"kb#2\"]",
+            "got": "3",
+            "ok": false
+          },
+          {
+            "key": "evidence",
+            "expected": "租户超限返回 429，重试需带幂等键。",
+            "got": "[\"kb#1\",\"kb#2\"]",
+            "ok": false
+          },
+          {
+            "key": "risk_flags",
+            "expected": "[\"rate_limited\",\"duplicate_charge\"]",
+            "got": "租户超限返回 429，重试需带幂等键。",
+            "ok": false
+          },
+          {
+            "key": "conclusion",
+            "expected": "先退避再重试，且必须带幂等键",
+            "got": "[\"rate_limited\",\"duplicate_charge\"]",
+            "ok": false
+          }
+        ]
+      },
+      "named": {
+        "correct": 8,
+        "mismatch": 0,
+        "record_wrong": false,
+        "per_field": [
+          {
+            "key": "trace_id",
+            "expected": "tr-20261206-0308",
+            "got": "tr-20261206-0308",
+            "ok": true
+          },
+          {
+            "key": "question",
+            "expected": "租户超限怎么办",
+            "got": "租户超限怎么办",
+            "ok": true
+          },
+          {
+            "key": "retrieved_ids",
+            "expected": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+            "got": "[\"chunk-007\",\"chunk-012\",\"chunk-021\"]",
+            "ok": true
+          },
+          {
+            "key": "chunk_count",
+            "expected": "3",
+            "got": "3",
+            "ok": true
+          },
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\",\"kb#2\"]",
+            "got": "[\"kb#1\",\"kb#2\"]",
+            "ok": true
+          },
+          {
+            "key": "evidence",
+            "expected": "租户超限返回 429，重试需带幂等键。",
+            "got": "租户超限返回 429，重试需带幂等键。",
+            "ok": true
+          },
+          {
+            "key": "risk_flags",
+            "expected": "[\"rate_limited\",\"duplicate_charge\"]",
+            "got": "[\"rate_limited\",\"duplicate_charge\"]",
+            "ok": true
+          },
+          {
+            "key": "conclusion",
+            "expected": "先退避再重试，且必须带幂等键",
+            "got": "先退避再重试，且必须带幂等键",
+            "ok": true
+          }
+        ]
+      },
+      "positional_input": "[\"先退避再重试，且必须带幂等键\",\"tr-20261206-0308\",\"租户超限怎么办\",\"[\\\"chunk-007\\\",\\\"chunk-012\\\",\\\"chunk-021\\\"]\",\"3\",\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"租户超限返回 429，重试需带幂等键。\",\"[\\\"rate_limited\\\",\\\"duplicate_charge\\\"]\"]",
+      "named_input": "{\"conclusion\":\"先退避再重试，且必须带幂等键\",\"trace_id\":\"tr-20261206-0308\",\"question\":\"租户超限怎么办\",\"retrieved_ids\":\"[\\\"chunk-007\\\",\\\"chunk-012\\\",\\\"chunk-021\\\"]\",\"chunk_count\":\"3\",\"citations\":\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"evidence\":\"租户超限返回 429，重试需带幂等键。\",\"risk_flags\":\"[\\\"rate_limited\\\",\\\"duplicate_charge\\\"]\"}"
+    },
+    {
+      "group_id": "G4",
+      "n": 12,
+      "perm": [
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "perm_kind": "conclusion-first-rotation",
+      "positional": {
+        "correct": 0,
+        "mismatch": 12,
+        "record_wrong": true,
+        "per_field": [
+          {
+            "key": "trace_id",
+            "expected": "tr-20261206-0412",
+            "got": "幂等键保证同一操作多次执行只生效一次",
+            "ok": false
+          },
+          {
+            "key": "question",
+            "expected": "幂等键有什么用",
+            "got": "tr-20261206-0412",
+            "ok": false
+          },
+          {
+            "key": "retrieved_ids",
+            "expected": "[\"chunk-007\",\"chunk-012\"]",
+            "got": "幂等键有什么用",
+            "ok": false
+          },
+          {
+            "key": "chunk_count",
+            "expected": "3",
+            "got": "[\"chunk-007\",\"chunk-012\"]",
+            "ok": false
+          },
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\",\"kb#2\"]",
+            "got": "3",
+            "ok": false
+          },
+          {
+            "key": "evidence_text",
+            "expected": "重试必须带幂等键，否则可能重复扣费。",
+            "got": "[\"kb#1\",\"kb#2\"]",
+            "ok": false
+          },
+          {
+            "key": "bm25_score",
+            "expected": "12.48",
+            "got": "重试必须带幂等键，否则可能重复扣费。",
+            "ok": false
+          },
+          {
+            "key": "rerank_score",
+            "expected": "0.91",
+            "got": "12.48",
+            "ok": false
+          },
+          {
+            "key": "budget_tokens",
+            "expected": "198",
+            "got": "0.91",
+            "ok": false
+          },
+          {
+            "key": "risk_flags",
+            "expected": "[\"duplicate_charge\"]",
+            "got": "198",
+            "ok": false
+          },
+          {
+            "key": "next_action",
+            "expected": "为所有重试请求生成 Idempotency-Key",
+            "got": "[\"duplicate_charge\"]",
+            "ok": false
+          },
+          {
+            "key": "conclusion",
+            "expected": "幂等键保证同一操作多次执行只生效一次",
+            "got": "为所有重试请求生成 Idempotency-Key",
+            "ok": false
+          }
+        ]
+      },
+      "named": {
+        "correct": 12,
+        "mismatch": 0,
+        "record_wrong": false,
+        "per_field": [
+          {
+            "key": "trace_id",
+            "expected": "tr-20261206-0412",
+            "got": "tr-20261206-0412",
+            "ok": true
+          },
+          {
+            "key": "question",
+            "expected": "幂等键有什么用",
+            "got": "幂等键有什么用",
+            "ok": true
+          },
+          {
+            "key": "retrieved_ids",
+            "expected": "[\"chunk-007\",\"chunk-012\"]",
+            "got": "[\"chunk-007\",\"chunk-012\"]",
+            "ok": true
+          },
+          {
+            "key": "chunk_count",
+            "expected": "3",
+            "got": "3",
+            "ok": true
+          },
+          {
+            "key": "citations",
+            "expected": "[\"kb#1\",\"kb#2\"]",
+            "got": "[\"kb#1\",\"kb#2\"]",
+            "ok": true
+          },
+          {
+            "key": "evidence_text",
+            "expected": "重试必须带幂等键，否则可能重复扣费。",
+            "got": "重试必须带幂等键，否则可能重复扣费。",
+            "ok": true
+          },
+          {
+            "key": "bm25_score",
+            "expected": "12.48",
+            "got": "12.48",
+            "ok": true
+          },
+          {
+            "key": "rerank_score",
+            "expected": "0.91",
+            "got": "0.91",
+            "ok": true
+          },
+          {
+            "key": "budget_tokens",
+            "expected": "198",
+            "got": "198",
+            "ok": true
+          },
+          {
+            "key": "risk_flags",
+            "expected": "[\"duplicate_charge\"]",
+            "got": "[\"duplicate_charge\"]",
+            "ok": true
+          },
+          {
+            "key": "next_action",
+            "expected": "为所有重试请求生成 Idempotency-Key",
+            "got": "为所有重试请求生成 Idempotency-Key",
+            "ok": true
+          },
+          {
+            "key": "conclusion",
+            "expected": "幂等键保证同一操作多次执行只生效一次",
+            "got": "幂等键保证同一操作多次执行只生效一次",
+            "ok": true
+          }
+        ]
+      },
+      "positional_input": "[\"幂等键保证同一操作多次执行只生效一次\",\"tr-20261206-0412\",\"幂等键有什么用\",\"[\\\"chunk-007\\\",\\\"chunk-012\\\"]\",\"3\",\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"重试必须带幂等键，否则可能重复扣费。\",\"12.48\",\"0.91\",\"198\",\"[\\\"duplicate_charge\\\"]\",\"为所有重试请求生成 Idempotency-Key\"]",
+      "named_input": "{\"conclusion\":\"幂等键保证同一操作多次执行只生效一次\",\"trace_id\":\"tr-20261206-0412\",\"question\":\"幂等键有什么用\",\"retrieved_ids\":\"[\\\"chunk-007\\\",\\\"chunk-012\\\"]\",\"chunk_count\":\"3\",\"citations\":\"[\\\"kb#1\\\",\\\"kb#2\\\"]\",\"evidence_text\":\"重试必须带幂等键，否则可能重复扣费。\",\"bm25_score\":\"12.48\",\"rerank_score\":\"0.91\",\"budget_tokens\":\"198\",\"risk_flags\":\"[\\\"duplicate_charge\\\"]\",\"next_action\":\"为所有重试请求生成 Idempotency-Key\"}",
+      "assignments": [
+        {
+          "slot": 1,
+          "parser_key": "trace_id",
+          "emitted_key": "conclusion",
+          "expected_value": "tr-20261206-0412",
+          "got_value": "幂等键保证同一操作多次执行只生效一次",
+          "ok": false
+        },
+        {
+          "slot": 2,
+          "parser_key": "question",
+          "emitted_key": "trace_id",
+          "expected_value": "幂等键有什么用",
+          "got_value": "tr-20261206-0412",
+          "ok": false
+        },
+        {
+          "slot": 3,
+          "parser_key": "retrieved_ids",
+          "emitted_key": "question",
+          "expected_value": "[\"chunk-007\",\"chunk-012\"]",
+          "got_value": "幂等键有什么用",
+          "ok": false
+        },
+        {
+          "slot": 4,
+          "parser_key": "chunk_count",
+          "emitted_key": "retrieved_ids",
+          "expected_value": "3",
+          "got_value": "[\"chunk-007\",\"chunk-012\"]",
+          "ok": false
+        },
+        {
+          "slot": 5,
+          "parser_key": "citations",
+          "emitted_key": "chunk_count",
+          "expected_value": "[\"kb#1\",\"kb#2\"]",
+          "got_value": "3",
+          "ok": false
+        },
+        {
+          "slot": 6,
+          "parser_key": "evidence_text",
+          "emitted_key": "citations",
+          "expected_value": "重试必须带幂等键，否则可能重复扣费。",
+          "got_value": "[\"kb#1\",\"kb#2\"]",
+          "ok": false
+        },
+        {
+          "slot": 7,
+          "parser_key": "bm25_score",
+          "emitted_key": "evidence_text",
+          "expected_value": "12.48",
+          "got_value": "重试必须带幂等键，否则可能重复扣费。",
+          "ok": false
+        },
+        {
+          "slot": 8,
+          "parser_key": "rerank_score",
+          "emitted_key": "bm25_score",
+          "expected_value": "0.91",
+          "got_value": "12.48",
+          "ok": false
+        },
+        {
+          "slot": 9,
+          "parser_key": "budget_tokens",
+          "emitted_key": "rerank_score",
+          "expected_value": "198",
+          "got_value": "0.91",
+          "ok": false
+        },
+        {
+          "slot": 10,
+          "parser_key": "risk_flags",
+          "emitted_key": "budget_tokens",
+          "expected_value": "[\"duplicate_charge\"]",
+          "got_value": "198",
+          "ok": false
+        },
+        {
+          "slot": 11,
+          "parser_key": "next_action",
+          "emitted_key": "risk_flags",
+          "expected_value": "为所有重试请求生成 Idempotency-Key",
+          "got_value": "[\"duplicate_charge\"]",
+          "ok": false
+        },
+        {
+          "slot": 12,
+          "parser_key": "conclusion",
+          "emitted_key": "next_action",
+          "expected_value": "幂等键保证同一操作多次执行只生效一次",
+          "got_value": "为所有重试请求生成 Idempotency-Key",
+          "ok": false
+        }
+      ]
+    }
+  ],
+  "size_rows": [
+    {
+      "group_id": "G1",
+      "group_name": "迷你应答契约",
+      "n": 4,
+      "positional_bytes": 138,
+      "named_bytes": 188,
+      "name_overhead_bytes": 50,
+      "name_raw_bytes": 38,
+      "name_cost_analytic": 50,
+      "overhead_per_field": 12.5,
+      "overhead_ratio": 0.36231884057971014
+    },
+    {
+      "group_id": "G2",
+      "group_name": "检索应答契约",
+      "n": 6,
+      "positional_bytes": 200,
+      "named_bytes": 272,
+      "name_overhead_bytes": 72,
+      "name_raw_bytes": 54,
+      "name_cost_analytic": 72,
+      "overhead_per_field": 12,
+      "overhead_ratio": 0.36
+    },
+    {
+      "group_id": "G3",
+      "group_name": "带召回明细契约",
+      "n": 8,
+      "positional_bytes": 255,
+      "named_bytes": 356,
+      "name_overhead_bytes": 101,
+      "name_raw_bytes": 77,
+      "name_cost_analytic": 101,
+      "overhead_per_field": 12.625,
+      "overhead_ratio": 0.396078431372549
+    },
+    {
+      "group_id": "G4",
+      "group_name": "全链路结构化应答契约",
+      "n": 12,
+      "positional_bytes": 308,
+      "named_bytes": 472,
+      "name_overhead_bytes": 164,
+      "name_raw_bytes": 128,
+      "name_cost_analytic": 164,
+      "overhead_per_field": 13.666666666666666,
+      "overhead_ratio": 0.5324675324675324
+    }
+  ],
+  "size_curve_n1_to_12": [
+    {
+      "n": 1,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 24,
+      "named_bytes": 37,
+      "overhead_bytes": 13,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 2,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 47,
+      "named_bytes": 73,
+      "overhead_bytes": 26,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 3,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 70,
+      "named_bytes": 109,
+      "overhead_bytes": 39,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 4,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 93,
+      "named_bytes": 145,
+      "overhead_bytes": 52,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 5,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 116,
+      "named_bytes": 181,
+      "overhead_bytes": 65,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 6,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 139,
+      "named_bytes": 217,
+      "overhead_bytes": 78,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 7,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 162,
+      "named_bytes": 253,
+      "overhead_bytes": 91,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 8,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 185,
+      "named_bytes": 289,
+      "overhead_bytes": 104,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 9,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 208,
+      "named_bytes": 325,
+      "overhead_bytes": 117,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 10,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 231,
+      "named_bytes": 361,
+      "overhead_bytes": 130,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 11,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 254,
+      "named_bytes": 397,
+      "overhead_bytes": 143,
+      "overhead_per_n": 13
+    },
+    {
+      "n": 12,
+      "name_len": 10,
+      "value_bytes": 20,
+      "positional_bytes": 277,
+      "named_bytes": 433,
+      "overhead_bytes": 156,
+      "overhead_per_n": 13
+    }
+  ],
+  "wrong_caliber_claims": [
+    {
+      "group_id": "G1",
+      "group_index": 1,
+      "n": 4,
+      "claim_id": "C1-one-field",
+      "claim": "顺序变动时每次只错 1 个字段，错配率=1/n",
+      "claim_rate": 0.25,
+      "correct_rate": 0.75,
+      "ratio_deviation_pp": 50,
+      "verdict": "错误口径"
+    },
+    {
+      "group_id": "G1",
+      "group_index": 1,
+      "n": 4,
+      "claim_id": "C2-all-wrong-on-reorder",
+      "claim": "只要顺序变了就所有字段全错，普查出错率=100%",
+      "claim_rate": 1,
+      "correct_rate": 0.75,
+      "ratio_deviation_pp": 25,
+      "verdict": "错误口径（以事故特例代替普查均值）",
+      "nuance": "本次“结论先行”的循环移位确实是错位排列，该条记录错配率=100%；但全排列普查均值是 1−1/n，恒等排列与部分不动点排列并非全错。"
+    },
+    {
+      "group_id": "G1",
+      "group_index": 1,
+      "n": 4,
+      "claim_id": "C3-field-rate-as-record-rate",
+      "claim": "把字段平均错配率 1−1/n 当作整条记录的出错率",
+      "claim_rate": 0.75,
+      "correct_rate": 0.9583333333333334,
+      "ratio_deviation_pp": 20.833333333333336,
+      "verdict": "错误口径（字段级与记录级混淆）",
+      "nuance": "记录级出错率是 1−1/n!：只要有一个字段错整条记录就算错，n=4 时 95.83%，n=12 时几乎 100%。"
+    },
+    {
+      "group_id": "G2",
+      "group_index": 2,
+      "n": 6,
+      "claim_id": "C1-one-field",
+      "claim": "顺序变动时每次只错 1 个字段，错配率=1/n",
+      "claim_rate": 0.16666666666666666,
+      "correct_rate": 0.8333333333333334,
+      "ratio_deviation_pp": 66.66666666666667,
+      "verdict": "错误口径"
+    },
+    {
+      "group_id": "G2",
+      "group_index": 2,
+      "n": 6,
+      "claim_id": "C2-all-wrong-on-reorder",
+      "claim": "只要顺序变了就所有字段全错，普查出错率=100%",
+      "claim_rate": 1,
+      "correct_rate": 0.8333333333333334,
+      "ratio_deviation_pp": 16.666666666666664,
+      "verdict": "错误口径（以事故特例代替普查均值）",
+      "nuance": "本次“结论先行”的循环移位确实是错位排列，该条记录错配率=100%；但全排列普查均值是 1−1/n，恒等排列与部分不动点排列并非全错。"
+    },
+    {
+      "group_id": "G2",
+      "group_index": 2,
+      "n": 6,
+      "claim_id": "C3-field-rate-as-record-rate",
+      "claim": "把字段平均错配率 1−1/n 当作整条记录的出错率",
+      "claim_rate": 0.8333333333333334,
+      "correct_rate": 0.9986111111111111,
+      "ratio_deviation_pp": 16.527777777777775,
+      "verdict": "错误口径（字段级与记录级混淆）",
+      "nuance": "记录级出错率是 1−1/n!：只要有一个字段错整条记录就算错，n=4 时 95.83%，n=12 时几乎 100%。"
+    },
+    {
+      "group_id": "G3",
+      "group_index": 3,
+      "n": 8,
+      "claim_id": "C1-one-field",
+      "claim": "顺序变动时每次只错 1 个字段，错配率=1/n",
+      "claim_rate": 0.125,
+      "correct_rate": 0.875,
+      "ratio_deviation_pp": 75,
+      "verdict": "错误口径"
+    },
+    {
+      "group_id": "G3",
+      "group_index": 3,
+      "n": 8,
+      "claim_id": "C2-all-wrong-on-reorder",
+      "claim": "只要顺序变了就所有字段全错，普查出错率=100%",
+      "claim_rate": 1,
+      "correct_rate": 0.875,
+      "ratio_deviation_pp": 12.5,
+      "verdict": "错误口径（以事故特例代替普查均值）",
+      "nuance": "本次“结论先行”的循环移位确实是错位排列，该条记录错配率=100%；但全排列普查均值是 1−1/n，恒等排列与部分不动点排列并非全错。"
+    },
+    {
+      "group_id": "G3",
+      "group_index": 3,
+      "n": 8,
+      "claim_id": "C3-field-rate-as-record-rate",
+      "claim": "把字段平均错配率 1−1/n 当作整条记录的出错率",
+      "claim_rate": 0.875,
+      "correct_rate": 0.9999751984126984,
+      "ratio_deviation_pp": 12.497519841269844,
+      "verdict": "错误口径（字段级与记录级混淆）",
+      "nuance": "记录级出错率是 1−1/n!：只要有一个字段错整条记录就算错，n=4 时 95.83%，n=12 时几乎 100%。"
+    },
+    {
+      "group_id": "G4",
+      "group_index": 4,
+      "n": 12,
+      "claim_id": "C1-one-field",
+      "claim": "顺序变动时每次只错 1 个字段，错配率=1/n",
+      "claim_rate": 0.08333333333333333,
+      "correct_rate": 0.9166666666666666,
+      "ratio_deviation_pp": 83.33333333333333,
+      "verdict": "错误口径"
+    },
+    {
+      "group_id": "G4",
+      "group_index": 4,
+      "n": 12,
+      "claim_id": "C2-all-wrong-on-reorder",
+      "claim": "只要顺序变了就所有字段全错，普查出错率=100%",
+      "claim_rate": 1,
+      "correct_rate": 0.9166666666666666,
+      "ratio_deviation_pp": 8.333333333333337,
+      "verdict": "错误口径（以事故特例代替普查均值）",
+      "nuance": "本次“结论先行”的循环移位确实是错位排列，该条记录错配率=100%；但全排列普查均值是 1−1/n，恒等排列与部分不动点排列并非全错。"
+    },
+    {
+      "group_id": "G4",
+      "group_index": 4,
+      "n": 12,
+      "claim_id": "C3-field-rate-as-record-rate",
+      "claim": "把字段平均错配率 1−1/n 当作整条记录的出错率",
+      "claim_rate": 0.9166666666666666,
+      "correct_rate": 0.9999999979123243,
+      "ratio_deviation_pp": 8.333333124565767,
+      "verdict": "错误口径（字段级与记录级混淆）",
+      "nuance": "记录级出错率是 1−1/n!：只要有一个字段错整条记录就算错，n=4 时 95.83%，n=12 时几乎 100%。"
+    }
+  ],
+  "deletion_experiment": [
+    {
+      "group_id": "G1",
+      "group_index": 1,
+      "n": 4,
+      "order_kept_positional_correct": 4,
+      "deleted_order_scenario": "allow-any-permutation; incident=conclusion-first n-cycle",
+      "positional_wrong_fields_after_drop": 4,
+      "positional_record_wrong_after_drop": true,
+      "census_wrong_records": 23,
+      "census_mean_field_rate": 0.75,
+      "all_wrong_records": 9,
+      "named_correct_fields_after_drop": 4,
+      "breaks_parser_class": "positional"
+    },
+    {
+      "group_id": "G2",
+      "group_index": 2,
+      "n": 6,
+      "order_kept_positional_correct": 6,
+      "deleted_order_scenario": "allow-any-permutation; incident=conclusion-first n-cycle",
+      "positional_wrong_fields_after_drop": 6,
+      "positional_record_wrong_after_drop": true,
+      "census_wrong_records": 719,
+      "census_mean_field_rate": 0.8333333333333334,
+      "all_wrong_records": 265,
+      "named_correct_fields_after_drop": 6,
+      "breaks_parser_class": "positional"
+    },
+    {
+      "group_id": "G3",
+      "group_index": 3,
+      "n": 8,
+      "order_kept_positional_correct": 8,
+      "deleted_order_scenario": "allow-any-permutation; incident=conclusion-first n-cycle",
+      "positional_wrong_fields_after_drop": 8,
+      "positional_record_wrong_after_drop": true,
+      "census_wrong_records": 40319,
+      "census_mean_field_rate": 0.875,
+      "all_wrong_records": 14833,
+      "named_correct_fields_after_drop": 8,
+      "breaks_parser_class": "positional"
+    },
+    {
+      "group_id": "G4",
+      "group_index": 4,
+      "n": 12,
+      "order_kept_positional_correct": 12,
+      "deleted_order_scenario": "allow-any-permutation; incident=conclusion-first n-cycle",
+      "positional_wrong_fields_after_drop": 12,
+      "positional_record_wrong_after_drop": true,
+      "census_wrong_records": 479001599,
+      "census_mean_field_rate": 0.9166666666666666,
+      "all_wrong_records": 176214841,
+      "named_correct_fields_after_drop": 12,
+      "breaks_parser_class": "positional"
+    }
+  ],
+  "constraint_solve": {
+    "requirements": [
+      {
+        "id": "C1-order-free-correctness",
+        "name": "顺序无关正确性",
+        "text": "契约未约定字段顺序，发射端可取任意排列 π∈S_n；解析器必须对每个 π 把每个字段值绑回正确的键。",
+        "formal": "∀π∈S_n, ∀k: Bind(P, π)[Keys[k]] = Fields[k].Value"
+      },
+      {
+        "id": "C2-size-budget",
+        "name": "体积预算 / 带名代价",
+        "text": "每个按名字携带的字段都要在每条记录里重复键名；线体积随字段数增长，名字开销为 Σ_j(len(key_j)+3) 字节/记录。",
+        "formal": "L_named(n) = L_pos(n) + Σ_{j=1..n}(len(key_j)+3) = O(n)"
+      }
+    ],
+    "options": [
+      {
+        "id": "O1-legacy-positional-no-order-clause",
+        "name": "现状：纯位置解析 + 契约不写顺序",
+        "binding": "槽位序号 i → Keys[i]（槽内无名字）",
+        "order_guarantee": "无（契约未约定顺序）",
+        "name_overhead_bytes_by_group": {},
+        "correct_under_all_permutations": false,
+        "meets_order_free_contract": false,
+        "zero_field_name_cost": true,
+        "verdict": "违反 C1：任意非恒等排列下必然错配（本次事故根因）。"
+      },
+      {
+        "id": "O2-positional-with-order-clause",
+        "name": "保序契约：位置解析 + 强制规范顺序",
+        "binding": "槽位序号 i → Keys[i]",
+        "order_guarantee": "生产端必须按 Keys 顺序发射（契约写入顺序条款 + 发送侧校验）",
+        "name_overhead_bytes_by_group": {},
+        "correct_under_all_permutations": false,
+        "meets_order_free_contract": false,
+        "zero_field_name_cost": true,
+        "verdict": "在保序前提下满足正确性、零名字开销；但把假设强加给生产端，模型/模板调整顺序即复发。最小保序组=整个字段元组 F。"
+      },
+      {
+        "id": "O3-named-json",
+        "name": "按名字解析（带名 JSON 对象）",
+        "binding": "槽内字段名 key → 同名 schema 字段",
+        "order_guarantee": "不需要任何顺序保证",
+        "name_overhead_bytes_by_group": {
+          "G1": 50,
+          "G2": 72,
+          "G3": 101,
+          "G4": 164
+        },
+        "correct_under_all_permutations": true,
+        "meets_order_free_contract": true,
+        "zero_field_name_cost": false,
+        "verdict": "满足 C1，对顺序免疫；代价是 C2 的逐字段名字开销（G1 n=4 为 50 字节/条，G4 n=12 为 164 字节/条），随 n 线性增长。仓库现有 stream.ExtractJSON 即此类。"
+      },
+      {
+        "id": "O4-block-labeled-hybrid",
+        "name": "折中：块级带名 + 块内保序",
+        "binding": "外层按块名定位分组，块内按位置绑定",
+        "order_guarantee": "仅每个块内部必须保序；块之间顺序自由（块名/分隔符做锚点）",
+        "name_overhead_bytes_by_group": {
+          "blocks": 0
+        },
+        "correct_under_all_permutations": false,
+        "meets_order_free_contract": false,
+        "zero_field_name_cost": false,
+        "verdict": "把保序约束缩小到块内元组，名字开销从 Σ 全部字段名降为 Σ 块名；删除任一块的块内保序，该块的位置子解析器即失效（见 Deletion 表）。"
+      }
+    ],
+    "minimal_order_preserving_groups": [
+      {
+        "group_id": "G1",
+        "n": 4,
+        "keys": [
+          "citations",
+          "evidence",
+          "next_action",
+          "conclusion"
+        ],
+        "min_order_groups": 1,
+        "why": "位置解析器的槽位映射覆盖全部 4 个位置；要让它正确，整个有序元组 (Keys[0],...,Keys[n-1]) 都必须保序。任一真子组都不能单独覆盖所有槽位绑定，故该字段组就是一个 inclusion-minimal 的保序组。"
+      },
+      {
+        "group_id": "G2",
+        "n": 6,
+        "keys": [
+          "trace_id",
+          "question",
+          "citations",
+          "evidence",
+          "next_action",
+          "conclusion"
+        ],
+        "min_order_groups": 1,
+        "why": "位置解析器的槽位映射覆盖全部 6 个位置；要让它正确，整个有序元组 (Keys[0],...,Keys[n-1]) 都必须保序。任一真子组都不能单独覆盖所有槽位绑定，故该字段组就是一个 inclusion-minimal 的保序组。"
+      },
+      {
+        "group_id": "G3",
+        "n": 8,
+        "keys": [
+          "trace_id",
+          "question",
+          "retrieved_ids",
+          "chunk_count",
+          "citations",
+          "evidence",
+          "risk_flags",
+          "conclusion"
+        ],
+        "min_order_groups": 1,
+        "why": "位置解析器的槽位映射覆盖全部 8 个位置；要让它正确，整个有序元组 (Keys[0],...,Keys[n-1]) 都必须保序。任一真子组都不能单独覆盖所有槽位绑定，故该字段组就是一个 inclusion-minimal 的保序组。"
+      },
+      {
+        "group_id": "G4",
+        "n": 12,
+        "keys": [
+          "trace_id",
+          "question",
+          "retrieved_ids",
+          "chunk_count",
+          "citations",
+          "evidence_text",
+          "bm25_score",
+          "rerank_score",
+          "budget_tokens",
+          "risk_flags",
+          "next_action",
+          "conclusion"
+        ],
+        "min_order_groups": 1,
+        "why": "位置解析器的槽位映射覆盖全部 12 个位置；要让它正确，整个有序元组 (Keys[0],...,Keys[n-1]) 都必须保序。任一真子组都不能单独覆盖所有槽位绑定，故该字段组就是一个 inclusion-minimal 的保序组。"
+      }
+    ],
+    "solve": "在“保留位置解析器、线格式不带字段名”的约束下，C1 要求发射排列被限制为恒等；对应的最小保序字段组就是每个 schema 的完整字段元组 F（每组 1 个保序组，四组即 G1..G4 四个最小保序组，字段数 4/6/8/12）。若改用按名字解析，保序核为空（0 个保序组），代价是 Σ(len(key)+3) 字节/条且随 n 线性增长。预算受限的折中是块级带名、块内保序：保序核收缩为各块内部元组。",
+    "deletion_proof": "对 G1..G4 逐一执行删除实验（TestDeletionEveryGroupBreaksPositional）：保序（恒等排列）时位置解析器 n 个字段全对；一旦删除该组的保序约束、允许任意排列，结论先行的 n-循环把 n 个槽全部错位，位置解析器错配 n/n（普查中 n!−1 条记录至少错一个、!n 条记录全错）；同一排列下名字解析器仍 n/n 全对。因此删掉任一组的保序约束，都会让“按位置解析”这一解析器类失效——而按名字解析类不受影响，这正是两条约束的权衡。"
+  },
+  "reconciliation": [
+    {
+      "group_id": "G1",
+      "n": 4,
+      "log_records_wrong": 23,
+      "theory_records_wrong": 23,
+      "count_delta_records": 0,
+      "log_field_mismatch_slots": 72,
+      "theory_field_mismatch_slots": 72,
+      "count_delta_slots": 0,
+      "log_all_wrong_records": 9,
+      "theory_all_wrong_records": 9,
+      "log_field_rate": 0.75,
+      "theory_field_rate": 0.75,
+      "rate_delta_pp": 0,
+      "census_status": "exact-match",
+      "positional_trial_rows": 24,
+      "positional_trial_field_rate": 0.75,
+      "trial_rate_delta_pp": 0,
+      "named_trial_rows": 24,
+      "named_trial_mismatch": 0,
+      "trial_status": "exact"
+    },
+    {
+      "group_id": "G2",
+      "n": 6,
+      "log_records_wrong": 719,
+      "theory_records_wrong": 719,
+      "count_delta_records": 0,
+      "log_field_mismatch_slots": 3600,
+      "theory_field_mismatch_slots": 3600,
+      "count_delta_slots": 0,
+      "log_all_wrong_records": 265,
+      "theory_all_wrong_records": 265,
+      "log_field_rate": 0.8333333333333334,
+      "theory_field_rate": 0.8333333333333334,
+      "rate_delta_pp": 0,
+      "census_status": "exact-match",
+      "positional_trial_rows": 720,
+      "positional_trial_field_rate": 0.8333333333333334,
+      "trial_rate_delta_pp": 0,
+      "named_trial_rows": 720,
+      "named_trial_mismatch": 0,
+      "trial_status": "exact"
+    },
+    {
+      "group_id": "G3",
+      "n": 8,
+      "log_records_wrong": 40319,
+      "theory_records_wrong": 40319,
+      "count_delta_records": 0,
+      "log_field_mismatch_slots": 282240,
+      "theory_field_mismatch_slots": 282240,
+      "count_delta_slots": 0,
+      "log_all_wrong_records": 14833,
+      "theory_all_wrong_records": 14833,
+      "log_field_rate": 0.875,
+      "theory_field_rate": 0.875,
+      "rate_delta_pp": 0,
+      "census_status": "exact-match",
+      "positional_trial_rows": 1000,
+      "positional_trial_field_rate": 0.883,
+      "trial_rate_delta_pp": 0.8000000000000007,
+      "named_trial_rows": 1000,
+      "named_trial_mismatch": 0,
+      "trial_status": "sampled"
+    },
+    {
+      "group_id": "G4",
+      "n": 12,
+      "log_records_wrong": 479001599,
+      "theory_records_wrong": 479001599,
+      "count_delta_records": 0,
+      "log_field_mismatch_slots": 5269017600,
+      "theory_field_mismatch_slots": 5269017600,
+      "count_delta_slots": 0,
+      "log_all_wrong_records": 176214841,
+      "theory_all_wrong_records": 176214841,
+      "log_field_rate": 0.9166666666666666,
+      "theory_field_rate": 0.9166666666666666,
+      "rate_delta_pp": 0,
+      "census_status": "exact-match",
+      "positional_trial_rows": 1000,
+      "positional_trial_field_rate": 0.9188333333333333,
+      "trial_rate_delta_pp": 0.216666666666665,
+      "named_trial_rows": 1000,
+      "named_trial_mismatch": 0,
+      "trial_status": "sampled"
+    }
+  ],
+  "log_rows": 5504
+}
