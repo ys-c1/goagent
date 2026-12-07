@@ -26,9 +26,11 @@ type Chunk struct {
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
-	Rerank float64
+	Chunk   Chunk
+	BM25    float64 // 词法路原始分
+	Keyword float64 // 精确路原始分：查询词项覆盖率，[0,1]
+	Cosine  float64 // 模糊路原始分：idf 加权词项向量余弦，[-1,1]
+	Rerank  float64
 }
 
 // Msg 是一条对话消息。
