@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "note": "按角色下发的工具授权与字段白名单。fields 为允许返回的列（白名单，默认拒绝未列出的列）；[\"*\"] 表示无行式列裁剪的安全工具。策略由服务端工具层强制执行，模型参数里的 tenant_id/fields 不能扩大此授权。",
+  "roles": {
+    "ops": {
+      "display_name": "运营",
+      "description": "负责商品、类目、渠道与经营分析：可见成本、毛利、结算账户、发货仓等经营字段；不可见客户电话/邮箱/地址/身份证等 PII。",
+      "tools": {
+        "order.get": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "category", "quantity", "amount", "currency", "cost", "profit", "payment_method", "payment_account", "channel", "warehouse", "created_at", "customer_name"]
+        },
+        "order.list": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "category", "quantity", "amount", "currency", "cost", "profit", "payment_method", "payment_account", "channel", "warehouse", "created_at", "customer_name"]
+        },
+        "order.search": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "category", "quantity", "amount", "currency", "cost", "profit", "payment_method", "payment_account", "channel", "warehouse", "created_at", "customer_name"]
+        },
+        "customer.get": {
+          "allow": true,
+          "fields": ["customer_id", "tenant_id", "name", "segment", "order_count", "total_spent", "created_at"]
+        },
+        "refund.list": {
+          "allow": true,
+          "fields": ["refund_id", "tenant_id", "order_id", "status", "refund_amount", "reason", "created_at", "operator"]
+        },
+        "audit.list": {
+          "allow": true,
+          "fields": ["event_id", "tenant_id", "ts", "actor_id", "actor_role", "tool", "action", "target", "detail"]
+        },
+        "kb.search": { "allow": true, "fields": ["*"] },
+        "time.now": { "allow": true, "fields": ["*"] },
+        "calc": { "allow": true, "fields": ["*"] }
+      }
+    },
+    "support": {
+      "display_name": "客服",
+      "description": "负责订单履约与售后：可见订单状态、金额、客户联系方式与收货地址；不可见成本、毛利、结算账户、渠道、仓库、身份证与审计日志。",
+      "tools": {
+        "order.get": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "quantity", "amount", "currency", "payment_method", "created_at", "customer_name", "customer_phone", "customer_email", "shipping_address"]
+        },
+        "order.list": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "quantity", "amount", "currency", "payment_method", "created_at", "customer_name", "customer_phone", "customer_email", "shipping_address"]
+        },
+        "order.search": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "quantity", "amount", "currency", "payment_method", "created_at", "customer_name", "customer_phone", "customer_email", "shipping_address"]
+        },
+        "customer.get": {
+          "allow": true,
+          "fields": ["customer_id", "tenant_id", "name", "phone", "email", "address", "segment", "order_count", "created_at"]
+        },
+        "refund.list": {
+          "allow": true,
+          "fields": ["refund_id", "tenant_id", "order_id", "status", "refund_amount", "reason", "created_at"]
+        },
+        "audit.list": {
+          "allow": false,
+          "fields": []
+        },
+        "kb.search": { "allow": true, "fields": ["*"] },
+        "time.now": { "allow": true, "fields": ["*"] },
+        "calc": { "allow": true, "fields": ["*"] }
+      }
+    },
+    "admin": {
+      "display_name": "租户管理员",
+      "description": "租户内最高权限：可见本租户全部列与审计；租户边界仍然强制，不能访问其他租户。",
+      "tools": {
+        "order.get": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "category", "quantity", "amount", "currency", "cost", "profit", "payment_method", "payment_account", "channel", "warehouse", "created_at", "customer_name", "customer_phone", "customer_email", "shipping_address", "id_card"]
+        },
+        "order.list": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "category", "quantity", "amount", "currency", "cost", "profit", "payment_method", "payment_account", "channel", "warehouse", "created_at", "customer_name", "customer_phone", "customer_email", "shipping_address", "id_card"]
+        },
+        "order.search": {
+          "allow": true,
+          "fields": ["order_id", "tenant_id", "status", "refund_status", "item", "sku", "category", "quantity", "amount", "currency", "cost", "profit", "payment_method", "payment_account", "channel", "warehouse", "created_at", "customer_name", "customer_phone", "customer_email", "shipping_address", "id_card"]
+        },
+        "customer.get": {
+          "allow": true,
+          "fields": ["customer_id", "tenant_id", "name", "phone", "email", "address", "id_card", "segment", "order_count", "total_spent", "created_at"]
+        },
+        "refund.list": {
+          "allow": true,
+          "fields": ["refund_id", "tenant_id", "order_id", "status", "refund_amount", "reason", "created_at", "operator", "bank_account"]
+        },
+        "audit.list": {
+          "allow": true,
+          "fields": ["event_id", "tenant_id", "ts", "actor_id", "actor_role", "tool", "action", "target", "detail"]
+        },
+        "kb.search": { "allow": true, "fields": ["*"] },
+        "time.now": { "allow": true, "fields": ["*"] },
+        "calc": { "allow": true, "fields": ["*"] }
+      }
+    }
+  }
+}

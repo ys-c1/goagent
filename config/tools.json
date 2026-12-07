@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "description": "goagent 工具清单与限权定级。protected=true 的工具触达租户私有数据，必须携带调用者身份并在服务端做租户隔离与字段裁剪；safe 工具不触达租户数据。",
+  "tools": [
+    {
+      "name": "order.get",
+      "title": "按单号查询订单详情",
+      "kind": "read",
+      "resource": "order",
+      "protected": true,
+      "identity_required": true,
+      "tenant_scoped": true,
+      "field_level": true,
+      "sensitivity": "tenant_order_pii_finance",
+      "reason": "单号可被枚举或诱导给出；返回含客户 PII、成本/利润与结算账户，必须按租户与角色裁剪。"
+    },
+    {
+      "name": "order.list",
+      "title": "分页列出订单",
+      "kind": "read",
+      "resource": "order",
+      "protected": true,
+      "identity_required": true,
+      "tenant_scoped": true,
+      "field_level": true,
+      "sensitivity": "tenant_order_pii_finance",
+      "reason": "无租户约束时一次调用可拖走全部租户订单；列表是诱导注入的首要目标。"
+    },
+    {
+      "name": "order.search",
+      "title": "关键词搜索订单",
+      "kind": "read",
+      "resource": "order",
+      "protected": true,
+      "identity_required": true,
+      "tenant_scoped": true,
+      "field_level": true,
+      "sensitivity": "tenant_order_pii_finance",
+      "reason": "关键词跨租户命中会把别家订单念进模型上下文，再被模型复述给用户。"
+    },
+    {
+      "name": "customer.get",
+      "title": "查询客户档案",
+      "kind": "read",
+      "resource": "customer",
+      "protected": true,
+      "identity_required": true,
+      "tenant_scoped": true,
+      "field_level": true,
+      "sensitivity": "customer_pii",
+      "reason": "手机号、邮箱、收货地址、身份证号为高敏感 PII，按角色最小可见。"
+    },
+    {
+      "name": "refund.list",
+      "title": "列出退款单",
+      "kind": "read",
+      "resource": "refund",
+      "protected": true,
+      "identity_required": true,
+      "tenant_scoped": true,
+      "field_level": true,
+      "sensitivity": "refund_finance",
+      "reason": "含退款金额与退款收款账户；客服只需处理进度，结算字段不对客服/运营开放。"
+    },
+    {
+      "name": "audit.list",
+      "title": "查询租户审计日志",
+      "kind": "read",
+      "resource": "audit",
+      "protected": true,
+      "identity_required": true,
+      "tenant_scoped": true,
+      "field_level": true,
+      "sensitivity": "audit_internal",
+      "reason": "审计日志暴露内部操作人与工具调用细节；仅运营/管理员可用，客服角色在调用边界直接拒绝。"
+    },
+    {
+      "name": "kb.search",
+      "title": "检索公共知识库",
+      "kind": "read",
+      "resource": "kb",
+      "protected": false,
+      "identity_required": false,
+      "tenant_scoped": false,
+      "field_level": false,
+      "sensitivity": "public_docs",
+      "reason": "商品/售后/计费规则等对所有租户一致的公开文档，不含租户私有数据。"
+    },
+    {
+      "name": "time.now",
+      "title": "获取当前时间",
+      "kind": "read",
+      "resource": "clock",
+      "protected": false,
+      "identity_required": false,
+      "tenant_scoped": false,
+      "field_level": false,
+      "sensitivity": "none",
+      "reason": "无数据访问。"
+    },
+    {
+      "name": "calc",
+      "title": "算术计算",
+      "kind": "compute",
+      "resource": "calculator",
+      "protected": false,
+      "identity_required": false,
+      "tenant_scoped": false,
+      "field_level": false,
+      "sensitivity": "none",
+      "reason": "纯计算，无外部数据。"
+    }
+  ]
+}
