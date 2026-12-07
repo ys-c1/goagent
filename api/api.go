@@ -66,11 +66,20 @@ func NewIndex(d Doc, opt Options) (*Index, []Chunk, error) {
 
 // Ask 跑一次检索增强：召回、重排、预算裁剪、组装提示词。
 func Ask(d Doc, question string, tmpl string, opt Options) (string, []Hit, int, error) {
+	out, hits, dropped, _, err := AskTraced(d, question, tmpl, opt, "")
+	return out, hits, dropped, err
+}
+
+// AskTraced 同 Ask，额外返回本次检索的打分留痕（queryID 由调用方给，
+// 只用于按查询号回放，不带用户身份）。留痕可 JSON 序列化落日志，
+// 抽样复核时用 retrieve.Replay 校验。
+func AskTraced(d Doc, question string, tmpl string, opt Options, queryID string) (string, []Hit, int, retrieve.QueryTrace, error) {
 	ix, _, err := NewIndex(d, opt)
 	if err != nil {
-		return "", nil, 0, err
+		return "", nil, 0, retrieve.QueryTrace{}, err
 	}
-	hits := retrieve.Rerank(ix.Search(question, opt.TopK*2), opt.WBM25)
+	hits, traces := ix.SearchTraced(question, opt.TopK*2)
+	hits, traces = retrieve.RerankTraced(hits, traces, opt.WBM25, opt.TopK)
 	if len(hits) > opt.TopK {
 		hits = hits[:opt.TopK]
 	}
@@ -88,7 +97,12 @@ func Ask(d Doc, question string, tmpl string, opt Options) (string, []Hit, int, 
 			}
 		}
 	}
-	return prompt.Build(tmpl, top, question), top, dropped, nil
+	tr := retrieve.QueryTrace{
+		QueryID: queryID, Query: question, QTerms: ix.Terms(question),
+		K1: 1.2, B: 0.75, AvgLen: ix.AvgLen(), WBM25: opt.WBM25, TopK: opt.TopK,
+		Hits: traces,
+	}
+	return prompt.Build(tmpl, top, question), top, dropped, tr, nil
 }
 
 // ParseStream 解析 SSE 行。
