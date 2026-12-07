@@ -13,30 +13,12 @@ func ParseSSE(lines []string) []model.Delta {
 	out := make([]model.Delta, 0, len(lines))
 	idx := 0
 	for _, ln := range lines {
-		ln = strings.TrimSpace(ln)
-		if !strings.HasPrefix(ln, "data:") {
+		d, ok := ParseSSELine(ln)
+		if !ok {
 			continue
 		}
-		payload := strings.TrimSpace(strings.TrimPrefix(ln, "data:"))
-		if payload == "[DONE]" {
-			out = append(out, model.Delta{Index: idx, Final: true})
-			idx++
-			continue
-		}
-		var obj struct {
-			Choices []struct {
-				Delta struct {
-					Content string `json:"content"`
-				} `json:"delta"`
-			} `json:"choices"`
-		}
-		if err := json.Unmarshal([]byte(payload), &obj); err != nil {
-			continue
-		}
-		if len(obj.Choices) == 0 {
-			continue
-		}
-		out = append(out, model.Delta{Index: idx, Text: obj.Choices[0].Delta.Content})
+		d.Index = idx
+		out = append(out, d)
 		idx++
 	}
 	return out
