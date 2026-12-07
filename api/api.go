@@ -14,14 +14,21 @@ import (
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
+	Doc      = model.Doc
+	Chunk    = model.Chunk
+	Hit      = model.Hit
+	Call     = model.Call
+	Result   = model.Result
+	Index    = retrieve.Index
 	Registry = tools.Registry
-	Context = prompt.Context
+	Context  = prompt.Context
+
+	Segment     = stream.Segment
+	Boundary    = stream.Boundary
+	Segmenter   = stream.Segmenter
+	StreamEvent = stream.Event
+	FlatStats   = stream.FlatStats
+	SegStats    = stream.SegStats
 )
 
 // Options 是所有可调参数的唯一入口。
@@ -93,6 +100,23 @@ func Ask(d Doc, question string, tmpl string, opt Options) (string, []Hit, int, 
 
 // ParseStream 解析 SSE 行。
 func ParseStream(lines []string) string { return stream.Join(stream.ParseSSE(lines)) }
+
+// NewSegmenter 建按段缓冲器：答案按段缓冲，工具结果只在段边界插入。
+// answerCap 是答案缓冲上限（触顶强制冲段），toolCap 是工具结果上限（超限先摘要）。
+func NewSegmenter(answerCap, toolCap int) *Segmenter {
+	return stream.NewSegmenter(answerCap, toolCap)
+}
+
+// RenderMarked 给答案段/工具段套独立标记，前端按标记分流渲染。
+func RenderMarked(segs []Segment) string { return stream.RenderMarked(segs) }
+
+// MeasureFlat 统计不分段平铺渲染的断句情况（改造前基线）。
+func MeasureFlat(events []StreamEvent) FlatStats { return stream.MeasureFlat(events) }
+
+// MeasureSegmented 统计按段缓冲渲染的断句情况（改造后）。
+func MeasureSegmented(events []StreamEvent, answerCap, toolCap int) SegStats {
+	return stream.MeasureSegmented(events, answerCap, toolCap)
+}
 
 // ParseJSON 取结构化输出。
 func ParseJSON(s string) (map[string]any, error) { return stream.ExtractJSON(s) }
