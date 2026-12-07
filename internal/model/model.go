@@ -26,8 +26,8 @@ type Chunk struct {
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
+	Chunk  Chunk
+	BM25   float64
 	Rerank float64
 }
 

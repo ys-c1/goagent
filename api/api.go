@@ -3,6 +3,7 @@ package api
 
 import (
 	"fmt"
+	"time"
 
 	"goagent/internal/chunk"
 	"goagent/internal/model"
@@ -14,14 +15,21 @@ import (
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
+	Doc      = model.Doc
+	Chunk    = model.Chunk
+	Hit      = model.Hit
+	Call     = model.Call
+	Result   = model.Result
+	Index    = retrieve.Index
 	Registry = tools.Registry
-	Context = prompt.Context
+	Context  = prompt.Context
+
+	Tool     = tools.Tool
+	Dep      = tools.Dep
+	Plan     = tools.Plan
+	RunStats = tools.RunStats
+	SimTask  = tools.SimTask
+	SimStats = tools.SimStats
 )
 
 // Options 是所有可调参数的唯一入口。
@@ -99,3 +107,29 @@ func ParseJSON(s string) (map[string]any, error) { return stream.ExtractJSON(s) 
 
 // CountTokens 估 token。
 func CountTokens(s string) int { return chunk.EstimateTokens(s) }
+
+// NewRegistry 建工具注册表。
+func NewRegistry() *Registry { return tools.NewRegistry() }
+
+// BuildPlan 在加载期编译工具调用计划：校验版本固定、检测依赖环、
+// 计算并行度上界（最大独立集）与拓扑指纹。有环不报错，计划内带告警，
+// RunPlan 会自动退回串行。
+func BuildPlan(r *Registry, calls []Call) (*Plan, error) {
+	return r.BuildPlan(calls)
+}
+
+// RunPlan 按依赖并行执行计划；maxParallel<=0 表示取并行度上界。
+// 计划含环时退回注册顺序串行。
+func RunPlan(r *Registry, p *Plan, maxParallel int, confirm func(name string) bool, opt Options) ([]Result, RunStats, error) {
+	return r.RunDAG(p, opt.MaxSteps, maxParallel, confirm)
+}
+
+// SimSerial / SimDAG 用虚拟时钟核算串行与并行两端的耗时、峰值并发，
+// 不真正起 goroutine、不 sleep。
+func SimSerial(tasks []SimTask, perCallOverhead time.Duration) SimStats {
+	return tools.SimSerial(tasks, perCallOverhead)
+}
+
+func SimDAG(p *Plan, tasks []SimTask, maxParallel int, perWaveOverhead time.Duration) SimStats {
+	return tools.SimDAG(p, tasks, maxParallel, perWaveOverhead)
+}

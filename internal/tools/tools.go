@@ -12,7 +12,16 @@ import (
 type Tool struct {
 	Name    string
 	Confirm bool
+	Version string // 语义化版本；被其他工具依赖时按精确值固定
+	Deps    []Dep  // 前置工具声明，只表达拓扑，不改变注册顺序
 	Fn      func(arg string) (string, error)
+}
+
+// Dep 声明一条工具依赖：当前工具只能在 Name 跑完后启动，
+// Require 是 Name 的精确版本，版本漂移会在加载期直接报错。
+type Dep struct {
+	Name    string
+	Require string
 }
 
 // Registry 存工具。
@@ -48,17 +57,20 @@ func (r *Registry) Orchestrate(calls []model.Call, maxSteps int, confirm func(na
 	}
 	out := make([]model.Result, 0, len(calls))
 	for _, c := range calls {
-		t, ok := r.tools[c.Tool]
-		if !ok {
-			out = append(out, model.Result{Tool: c.Tool, Err: fmt.Errorf("未注册工具 %s", c.Tool)})
-			continue
-		}
-		if t.Confirm && confirm != nil && !confirm(t.Name) {
-			out = append(out, model.Result{Tool: c.Tool, Out: "skipped"})
-			continue
-		}
-		res, err := t.Fn(c.Arg)
-		out = append(out, model.Result{Tool: c.Tool, Out: strings.TrimSpace(res), Err: err})
+		out = append(out, r.execute(c, confirm))
 	}
 	return out, nil
+}
+
+// execute 跑一次工具调用；未注册、人工否决的处理在串行与并行路径里完全一致。
+func (r *Registry) execute(c model.Call, confirm func(name string) bool) model.Result {
+	t, ok := r.tools[c.Tool]
+	if !ok {
+		return model.Result{Tool: c.Tool, Err: fmt.Errorf("未注册工具 %s", c.Tool)}
+	}
+	if t.Confirm && confirm != nil && !confirm(t.Name) {
+		return model.Result{Tool: c.Tool, Out: "skipped"}
+	}
+	res, err := t.Fn(c.Arg)
+	return model.Result{Tool: c.Tool, Out: strings.TrimSpace(res), Err: err}
 }
