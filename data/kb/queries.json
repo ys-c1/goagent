@@ -1,0 +1,20 @@
+{
+  "description": "检索评估查询。expect 为 gold 相关文档 ID（切分后块 ID 为 <doc>#0）。每条查询至少包含一个可被别名词典 spotting 到的实体写法。",
+  "topk": 5,
+  "queries": [
+    {"id": "Q01", "lang": "zh", "q": "幂等键有什么作用", "expect": ["D01", "D02", "D03", "D08", "D23", "D24"]},
+    {"id": "Q02", "lang": "zh", "q": "幂等 Key 怎么去重", "expect": ["D01", "D02", "D03", "D08", "D23", "D24"]},
+    {"id": "Q03", "lang": "en", "q": "What does the Idempotency-Key header do", "expect": ["D01", "D02", "D03", "D08", "D23", "D24"]},
+    {"id": "Q04", "lang": "zh", "q": "限流和 429 是什么关系", "expect": ["D04", "D05", "D06", "D22"]},
+    {"id": "Q05", "lang": "en", "q": "How does Rate Limiting trigger 429 Too Many Requests", "expect": ["D04", "D05", "D06", "D22"]},
+    {"id": "Q06", "lang": "zh", "q": "重试机制和指数退避怎么配置", "expect": ["D01", "D07", "D08", "D23"]},
+    {"id": "Q07", "lang": "zh", "q": "租户账号的配额超限怎么办", "expect": ["D04", "D09", "D10", "D11", "D21", "D22"]},
+    {"id": "Q08", "lang": "zh", "q": "计费规则如何计算账单", "expect": ["D01", "D02", "D11", "D12"]},
+    {"id": "Q09", "lang": "zh", "q": "日志保留多久，日志留存策略是什么", "expect": ["D13", "D14"]},
+    {"id": "Q10", "lang": "zh", "q": "API 网关的职责是什么", "expect": ["D04", "D15", "D16", "D24"]},
+    {"id": "Q11", "lang": "zh", "q": "回调通知失败怎么处理", "expect": ["D17", "D18"]},
+    {"id": "Q12", "lang": "en", "q": "How does webhook callback handle failures", "expect": ["D17", "D18"]},
+    {"id": "Q13", "lang": "zh", "q": "数据版本和回填是什么关系", "expect": ["D19"]},
+    {"id": "Q14", "lang": "zh", "q": "订单支付时如何校验签名", "expect": ["D20"]}
+  ]
+}

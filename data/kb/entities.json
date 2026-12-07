@@ -1,0 +1,14 @@
+{
+  "description": "金标实体簇：抽取图谱中被拆成多个节点的同一可证明实体。writings 是这些实体在链接数据里实际出现过的全部写法；alias 分表是它按语种的最小投影。",
+  "entities": [
+    {"id": "ent.idempotency-key", "anchor": "幂等键", "writings": ["幂等键", "幂等 Key", "Idempotency-Key"]},
+    {"id": "ent.rate-limit", "anchor": "限流", "writings": ["限流", "速率限制", "Rate Limiting"]},
+    {"id": "ent.status-429", "anchor": "429", "writings": ["429", "429 状态码", "429 Too Many Requests", "HTTP 429"]},
+    {"id": "ent.retry", "anchor": "重试", "writings": ["重试", "重试机制", "Retry", "retry policy"]},
+    {"id": "ent.tenant", "anchor": "租户", "writings": ["租户", "租户账号", "Tenant"]},
+    {"id": "ent.billing", "anchor": "计费", "writings": ["计费", "计费规则", "Billing", "billing rule"]},
+    {"id": "ent.log-retention", "anchor": "日志保留", "writings": ["日志保留", "日志留存", "Log Retention"]},
+    {"id": "ent.api-gateway", "anchor": "API 网关", "writings": ["API 网关", "网关", "API Gateway"]},
+    {"id": "ent.webhook", "anchor": "回调", "writings": ["回调", "回调通知", "Webhook", "webhook callback"]}
+  ]
+}

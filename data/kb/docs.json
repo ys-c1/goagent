@@ -1,0 +1,29 @@
+{
+  "description": "知识库文档，全部使用与别名词典一致的写法词汇；同一实体的中文规范名、中文混写别名、英文写法分布在不同文档中。",
+  "docs": [
+    {"id": "D01", "lang": "zh", "text": "幂等键是计费接口防重复扣费的唯一凭证。客户端每次重试都必须携带同一个幂等键，服务端据此去重。"},
+    {"id": "D02", "lang": "zh", "text": "调用计费接口时，请在请求头中带上 幂等 Key；服务端按 幂等 Key 与幂等键做幂等判断，避免重复扣费。"},
+    {"id": "D03", "lang": "en", "text": "Every write request must carry an Idempotency-Key header. The server dedupes retries by the same Idempotency-Key value."},
+    {"id": "D04", "lang": "zh", "text": "限流策略按租户配置，API 网关在入口执行限流；超限请求由网关返回 429。"},
+    {"id": "D05", "lang": "zh", "text": "速率限制由网关与配额服务共同执行，触发阈值后返回 429 状态码。"},
+    {"id": "D06", "lang": "en", "text": "Rate Limiting protects the billing API. When the limit is exceeded the gateway returns 429 Too Many Requests together with HTTP 429."},
+    {"id": "D07", "lang": "zh", "text": "失败重试要遵循重试机制：自动重试采用指数退避，最多重试三次。"},
+    {"id": "D08", "lang": "en", "text": "The Retry policy uses exponential backoff. The retry policy applies only to calls that carry an Idempotency-Key."},
+    {"id": "D09", "lang": "zh", "text": "租户账号与配额绑定，租户超限时配额服务拒绝新请求并触发告警。"},
+    {"id": "D10", "lang": "en", "text": "Each Tenant has a shared quota. When the Tenant quota is exhausted the gateway throttles requests and returns 429."},
+    {"id": "D11", "lang": "zh", "text": "计费规则按租户与用量计算账单，账单经对账后进入结算，退款会回写账单。"},
+    {"id": "D12", "lang": "en", "text": "Billing rules compute the bill. The billing rule engine reconciles settlements and records refunds."},
+    {"id": "D13", "lang": "zh", "text": "日志保留三十天，日志留存策略决定审计日志的存储周期；审计日志上报监控并触发告警。"},
+    {"id": "D14", "lang": "en", "text": "Log Retention is set to thirty days. The Log Retention job archives audit logs to cold storage."},
+    {"id": "D15", "lang": "zh", "text": "API 网关鉴权后把请求路由到后端；网关依赖权限与角色校验，非法请求被直接拦截。"},
+    {"id": "D16", "lang": "en", "text": "The API Gateway authenticates every call and enforces permission and role checks before routing."},
+    {"id": "D17", "lang": "zh", "text": "支付回调由回调通知服务接收；回调失败进入死信队列并触发告警。"},
+    {"id": "D18", "lang": "en", "text": "Webhook delivery is handled by the webhook callback service. Failed Webhook events enter the dead-letter queue."},
+    {"id": "D19", "lang": "zh", "text": "数据版本驱动回填任务，回填读取旧数据并按新版本写入，全过程记录审计日志。"},
+    {"id": "D20", "lang": "zh", "text": "订单创建后进入支付流程，支付前校验签名与令牌；调用超时则触发熔断。"},
+    {"id": "D21", "lang": "zh", "text": "发票与账单按月生成，对账差异进入风控审核，白名单租户可申请放宽配额。"},
+    {"id": "D22", "lang": "zh", "text": "配额超限与限流共同作用：租户在时间窗口内超过配额即被 429 拦截。"},
+    {"id": "D23", "lang": "zh", "text": "幂等记录保存幂等键与请求指纹；重试命中同一幂等键时直接返回首次结果。"},
+    {"id": "D24", "lang": "en", "text": "The API Gateway routes Idempotency-Key requests to the billing service and applies Rate Limiting per Tenant."}
+  ]
+}

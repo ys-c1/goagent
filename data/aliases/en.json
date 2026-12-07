@@ -1,0 +1,52 @@
+{
+  "lang": "en",
+  "name": "English alias table",
+  "note": "English surface forms only; lookups are scoped to this table. The shared id joins the Chinese table by canonical entity id, never by mixing zh/en surfaces in one map.",
+  "entries": [
+    {
+      "id": "ent.idempotency-key",
+      "canonical": "Idempotency-Key",
+      "aliases": []
+    },
+    {
+      "id": "ent.rate-limit",
+      "canonical": "Rate Limiting",
+      "aliases": []
+    },
+    {
+      "id": "ent.status-429",
+      "canonical": "429 Too Many Requests",
+      "aliases": ["HTTP 429"]
+    },
+    {
+      "id": "ent.retry",
+      "canonical": "Retry",
+      "aliases": ["retry policy"]
+    },
+    {
+      "id": "ent.tenant",
+      "canonical": "Tenant",
+      "aliases": []
+    },
+    {
+      "id": "ent.billing",
+      "canonical": "Billing",
+      "aliases": ["billing rule"]
+    },
+    {
+      "id": "ent.log-retention",
+      "canonical": "Log Retention",
+      "aliases": []
+    },
+    {
+      "id": "ent.api-gateway",
+      "canonical": "API Gateway",
+      "aliases": []
+    },
+    {
+      "id": "ent.webhook",
+      "canonical": "Webhook",
+      "aliases": ["webhook callback"]
+    }
+  ]
+}

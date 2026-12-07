@@ -1,0 +1,52 @@
+{
+  "lang": "zh",
+  "name": "中文别名分表",
+  "note": "只收录中文写法；查询只在本表内进行。id 是跨语种共享的规范实体标识，英文写法见 en.json，两表不混查。",
+  "entries": [
+    {
+      "id": "ent.idempotency-key",
+      "canonical": "幂等键",
+      "aliases": ["幂等 Key"]
+    },
+    {
+      "id": "ent.rate-limit",
+      "canonical": "限流",
+      "aliases": ["速率限制"]
+    },
+    {
+      "id": "ent.status-429",
+      "canonical": "429",
+      "aliases": ["429 状态码"]
+    },
+    {
+      "id": "ent.retry",
+      "canonical": "重试",
+      "aliases": ["重试机制"]
+    },
+    {
+      "id": "ent.tenant",
+      "canonical": "租户",
+      "aliases": ["租户账号"]
+    },
+    {
+      "id": "ent.billing",
+      "canonical": "计费",
+      "aliases": ["计费规则"]
+    },
+    {
+      "id": "ent.log-retention",
+      "canonical": "日志保留",
+      "aliases": ["日志留存"]
+    },
+    {
+      "id": "ent.api-gateway",
+      "canonical": "API 网关",
+      "aliases": ["网关"]
+    },
+    {
+      "id": "ent.webhook",
+      "canonical": "回调",
+      "aliases": ["回调通知"]
+    }
+  ]
+}
