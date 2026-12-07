@@ -9,19 +9,21 @@ import (
 	"goagent/internal/prompt"
 	"goagent/internal/retrieve"
 	"goagent/internal/stream"
+	"goagent/internal/timeidx"
 	"goagent/internal/tools"
 )
 
 // 类型别名。
 type (
-	Doc     = model.Doc
-	Chunk   = model.Chunk
-	Hit     = model.Hit
-	Call    = model.Call
-	Result  = model.Result
-	Index   = retrieve.Index
-	Registry = tools.Registry
-	Context = prompt.Context
+	Doc       = model.Doc
+	Chunk     = model.Chunk
+	Hit       = model.Hit
+	Call      = model.Call
+	Result    = model.Result
+	Index     = retrieve.Index
+	Registry  = tools.Registry
+	Context   = prompt.Context
+	TimeRange = model.TimeRange
 )
 
 // Options 是所有可调参数的唯一入口。
@@ -62,6 +64,65 @@ func NewIndex(d Doc, opt Options) (*Index, []Chunk, error) {
 		return nil, nil, err
 	}
 	return retrieve.NewIndex(cs), cs, nil
+}
+
+// NewTimeIndex 切分并按发布时间建月分片索引；Doc.Published 必须非零。
+func NewTimeIndex(docs []Doc, opt Options) (*timeidx.Index, []Chunk, error) {
+	if err := opt.validate(); err != nil {
+		return nil, nil, err
+	}
+	cs, err := chunk.SplitAll(docs, opt.ChunkSize, opt.Overlap)
+	if err != nil {
+		return nil, nil, err
+	}
+	ix, err := timeidx.Build(cs)
+	if err != nil {
+		return nil, nil, err
+	}
+	return ix, cs, nil
+}
+
+// NewTimeStore 建可增量重建的分片库。
+func NewTimeStore(docs []Doc, opt Options) (*timeidx.Store, []Chunk, error) {
+	if err := opt.validate(); err != nil {
+		return nil, nil, err
+	}
+	cs, err := chunk.SplitAll(docs, opt.ChunkSize, opt.Overlap)
+	if err != nil {
+		return nil, nil, err
+	}
+	st, err := timeidx.NewStore(cs)
+	if err != nil {
+		return nil, nil, err
+	}
+	return st, cs, nil
+}
+
+// AskRange 在给定时间区间内检索；区间外块不进入打分，也不会出现在引用里。
+func AskRange(docs []Doc, question string, tmpl string, opt Options, r TimeRange) (string, []Hit, int, error) {
+	ix, _, err := NewTimeIndex(docs, opt)
+	if err != nil {
+		return "", nil, 0, err
+	}
+	hits := retrieve.Rerank(ix.Search(question, opt.TopK*2, r), opt.WBM25)
+	if len(hits) > opt.TopK {
+		hits = hits[:opt.TopK]
+	}
+	ctxs := make([]Context, 0, len(hits))
+	for i, h := range hits {
+		ctxs = append(ctxs, Context{Text: h.Chunk.Text, Priority: len(hits) - i})
+	}
+	kept, dropped := prompt.Trim(ctxs, opt.Budget)
+	top := make([]Hit, 0, len(kept))
+	for _, k := range kept {
+		for _, h := range hits {
+			if h.Chunk.Text == k.Text {
+				top = append(top, h)
+				break
+			}
+		}
+	}
+	return prompt.Build(tmpl, top, question), top, dropped, nil
 }
 
 // Ask 跑一次检索增强：召回、重排、预算裁剪、组装提示词。

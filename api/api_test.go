@@ -47,3 +47,43 @@ func TestStreamAndJSON(t *testing.T) {
 		t.Fatalf("结构化解析失败：%v %v", obj, err)
 	}
 }
+
+func TestNewTimeIndexRejectsMissingTime(t *testing.T) {
+	_, _, err := NewTimeIndex([]Doc{{ID: "d", Text: "计费规则"}}, DefaultOptions())
+	if err == nil {
+		t.Fatal("缺 Published 的文档应拒绝入时间索引")
+	}
+}
+
+func TestAskRangeExcludesOutOfRange(t *testing.T) {
+	base := int64(1735689600) // 2025-01-01 UTC
+	docs := []Doc{
+		{ID: "old", Text: "计费规则 配额上限 v-old。", Published: base},
+		{ID: "new", Text: "计费规则 配额上限 v-new。", Published: base + 40*86400},
+	}
+	out, hits, _, err := AskRange(docs, "配额上限", "引用 {{context}}；问题 {{question}}", DefaultOptions(),
+		TimeRange{From: base + 30*86400, To: base + 70*86400})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(hits) == 0 {
+		t.Fatal("区间内应有命中")
+	}
+	for _, h := range hits {
+		if h.Chunk.DocID != "new" {
+			t.Fatalf("越界引用：%s", h.Chunk.ID)
+		}
+	}
+	if !contains(out, "v-new") {
+		t.Fatalf("输出应只含区间内取值：%s", out)
+	}
+}
+
+func contains(s, sub string) bool {
+	for i := 0; i+len(sub) <= len(s); i++ {
+		if s[i:i+len(sub)] == sub {
+			return true
+		}
+	}
+	return false
+}

@@ -8,6 +8,19 @@ import (
 	"goagent/internal/model"
 )
 
+// SplitAll 按给定顺序切分多篇文档，供批量入库。
+func SplitAll(docs []model.Doc, size, overlap int) ([]model.Chunk, error) {
+	var out []model.Chunk
+	for _, d := range docs {
+		cs, err := Split(d, size, overlap)
+		if err != nil {
+			return nil, err
+		}
+		out = append(out, cs...)
+	}
+	return out, nil
+}
+
 // Split 把文档切成窗口大小 size、相邻重叠 overlap 的块。
 // 窗口末端若不是句末（。！？\n），向前回退到最近的句末，但不短于 size/2。
 func Split(d model.Doc, size, overlap int) ([]model.Chunk, error) {
@@ -35,11 +48,12 @@ func Split(d model.Doc, size, overlap int) ([]model.Chunk, error) {
 			end = cut
 		}
 		out = append(out, model.Chunk{
-			ID:    fmt.Sprintf("%s#%d", d.ID, len(out)),
-			DocID: d.ID,
-			Text:  string(r[start:end]),
-			Start: start,
-			End:   end,
+			ID:        fmt.Sprintf("%s#%d", d.ID, len(out)),
+			DocID:     d.ID,
+			Text:      string(r[start:end]),
+			Start:     start,
+			End:       end,
+			Published: d.Published,
 		})
 		if end == len(r) {
 			break

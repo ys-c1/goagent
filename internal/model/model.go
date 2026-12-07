@@ -11,23 +11,45 @@ var (
 
 // Doc 是一篇原始文档。
 type Doc struct {
-	ID   string
-	Text string
+	ID        string
+	Text      string
+	Published int64 // 发布时间 Unix 秒；0 表示未知（入库时必须显式给出）
 }
 
 // Chunk 是切分后的一段。
 type Chunk struct {
-	ID    string
-	DocID string
-	Text  string
-	Start int // 字节偏移
-	End   int
+	ID        string
+	DocID     string
+	Text      string
+	Start     int // 字节偏移
+	End       int
+	Published int64 // 继承自 Doc，索引层按此字段做时间过滤与分片
 }
+
+// TimeRange 是左闭右开的时间区间 [From, To)，单位 Unix 秒；零值字段不设限。
+type TimeRange struct {
+	From int64
+	To   int64
+}
+
+// Contains 判断 t 是否落在区间内。
+func (r TimeRange) Contains(t int64) bool {
+	if r.From != 0 && t < r.From {
+		return false
+	}
+	if r.To != 0 && t >= r.To {
+		return false
+	}
+	return true
+}
+
+// Empty 表示两端都不设限。
+func (r TimeRange) Empty() bool { return r.From == 0 && r.To == 0 }
 
 // Hit 是一条召回结果。
 type Hit struct {
-	Chunk Chunk
-	BM25  float64
+	Chunk  Chunk
+	BM25   float64
 	Rerank float64
 }
 
